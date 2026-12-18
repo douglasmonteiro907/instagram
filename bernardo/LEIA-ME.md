@@ -19,4 +19,5 @@ Gerar um lote novo de 12 seguindo os padrões da pasta do projeto (`/mnt/project
 ## Lotes
 - Lote 01: 12 posts (07/10 a 12/11/2026). Ilustrações em `ilustracoes/lote_01`.
 - Lote 02: 12 posts, gerado em 05/11/2026 (pesquisa em `/mnt/project-files/bernardo/pesquisa/temas_em_alta_2026-11.md`). Ilustrações em `ilustracoes/lote_02` (design Canva DAHaFek1tFY). Textos em `hq_data_lote02.py` e `story_data_lote02.py`.
+- Lote 03: 12 posts, gerado em 17/12/2026 (pesquisa em `/mnt/project-files/bernardo/pesquisa/temas_em_alta_2026-12.md`). Ilustrações em `ilustracoes/lote_03` (design Canva DAHeBmCU8vE). Textos em `hq_data_lote03.py` e `story_data_lote03.py`.
 - Para montar: `HQ_DATA=hq_data_lote02 python3 render_hq.py <artes> <saida>` e `STORY_DATA=story_data_lote02 python3 render_story.py <saida>` (os scripts ficam em `/mnt/project-files/bernardo/automacao/`).

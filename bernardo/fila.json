@@ -145,6 +145,78 @@
       "lote": "02",
       "pasta": "bernardo/posts/HQ12_coluna_cabeleireira_cervical",
       "slides": 5
+    },
+    {
+      "id": "HQ13_joelho_trilha_ferias",
+      "lote": "03",
+      "pasta": "bernardo/posts/HQ13_joelho_trilha_ferias",
+      "slides": 5
+    },
+    {
+      "id": "ST14_coluna_5_erros_ferias",
+      "lote": "03",
+      "pasta": "bernardo/posts/ST14_coluna_5_erros_ferias",
+      "slides": 8
+    },
+    {
+      "id": "HQ15_joelho_diarista_ajoelhada",
+      "lote": "03",
+      "pasta": "bernardo/posts/HQ15_joelho_diarista_ajoelhada",
+      "slides": 5
+    },
+    {
+      "id": "ST16_coluna_radiofrequencia_5_duvidas",
+      "lote": "03",
+      "pasta": "bernardo/posts/ST16_coluna_radiofrequencia_5_duvidas",
+      "slides": 8
+    },
+    {
+      "id": "HQ17_joelho_skate_tendinite",
+      "lote": "03",
+      "pasta": "bernardo/posts/HQ17_joelho_skate_tendinite",
+      "slides": 5
+    },
+    {
+      "id": "ST18_coluna_historia_roberto",
+      "lote": "03",
+      "pasta": "bernardo/posts/ST18_coluna_historia_roberto",
+      "slides": 8
+    },
+    {
+      "id": "ST13_joelho_dor_lateral_treino",
+      "lote": "03",
+      "pasta": "bernardo/posts/ST13_joelho_dor_lateral_treino",
+      "slides": 6
+    },
+    {
+      "id": "HQ14_coluna_mala_viagem",
+      "lote": "03",
+      "pasta": "bernardo/posts/HQ14_coluna_mala_viagem",
+      "slides": 5
+    },
+    {
+      "id": "ST15_joelho_historia_jorge",
+      "lote": "03",
+      "pasta": "bernardo/posts/ST15_joelho_historia_jorge",
+      "slides": 8
+    },
+    {
+      "id": "HQ16_coluna_surfe_lombar",
+      "lote": "03",
+      "pasta": "bernardo/posts/HQ16_coluna_surfe_lombar",
+      "slides": 5
+    },
+    {
+      "id": "ST17_joelho_acido_hialuronico",
+      "lote": "03",
+      "pasta": "bernardo/posts/ST17_joelho_acido_hialuronico",
+      "slides": 6
+    },
+    {
+      "id": "HQ18_coluna_estenose_caminhar",
+      "lote": "03",
+      "pasta": "bernardo/posts/HQ18_coluna_estenose_caminhar",
+      "slides": 5
     }
   ]
 }
