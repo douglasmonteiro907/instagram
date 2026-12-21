@@ -12,3 +12,7 @@
 19-fisio-dor-costas-foto
 20-lesao-que-volta-foto
 21-lombar-erros
+22-mao-formigando
+23-quadril-dor
+24-hernia-mito
+25-tornozelo-entorse
