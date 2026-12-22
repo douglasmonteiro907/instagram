@@ -1,0 +1,660 @@
+{
+ "fonte": "drive 1gdSpxxS1EHBzHuDzW3sFkuY8lWXtXXjL (IMG_0718.MOV)",
+ "palavras": "palavras.json",
+ "semente": 21,
+ "segmentos": [
+  [
+   1.76,
+   4.75
+  ],
+  [
+   32.52,
+   48.98
+  ],
+  [
+   52.84,
+   56.74
+  ],
+  [
+   57.14,
+   59.06
+  ],
+  [
+   59.28,
+   61.5
+  ],
+  [
+   62.54,
+   63.58
+  ],
+  [
+   64.94,
+   71.1
+  ],
+  [
+   72.32,
+   72.8
+  ],
+  [
+   99.44,
+   101.08
+  ],
+  [
+   101.66,
+   105.48
+  ],
+  [
+   106.02,
+   108.2
+  ],
+  [
+   108.26,
+   110.9
+  ],
+  [
+   116.36,
+   121.86
+  ]
+ ],
+ "rosto": [
+  640,
+  820,
+  300
+ ],
+ "titulo": {
+  "rotulo": "Anúncios para médicos",
+  "linhas": [
+   "Por que seu anúncio",
+   "está caro"
+  ],
+  "destaque": [
+   "caro"
+  ],
+  "ate": 4.0
+ },
+ "enfase": [
+  4.2,
+  33.4,
+  40.0,
+  46.1,
+  58.4,
+  60.8,
+  63.0,
+  70.2,
+  104.7,
+  117.8
+ ],
+ "overlays": [],
+ "legendas": [
+  {
+   "src": [
+    1.82,
+    2.62
+   ],
+   "texto": "o que faz",
+   "destaque": []
+  },
+  {
+   "src": [
+    2.62,
+    3.7
+   ],
+   "texto": "o meu criativo",
+   "destaque": [
+    "criativo"
+   ]
+  },
+  {
+   "src": [
+    3.7,
+    4.75
+   ],
+   "texto": "ficar caro?",
+   "destaque": [
+    "caro?"
+   ]
+  },
+  {
+   "src": [
+    32.58,
+    33.66
+   ],
+   "texto": "o gancho ruim",
+   "destaque": [
+    "gancho"
+   ]
+  },
+  {
+   "src": [
+    34.02,
+    35.0
+   ],
+   "texto": "porque o gancho",
+   "destaque": [
+    "gancho"
+   ]
+  },
+  {
+   "src": [
+    35.0,
+    36.04
+   ],
+   "texto": "é o início",
+   "destaque": []
+  },
+  {
+   "src": [
+    36.04,
+    36.66
+   ],
+   "texto": "do meu vídeo",
+   "destaque": []
+  },
+  {
+   "src": [
+    36.76,
+    36.96
+   ],
+   "texto": "se eu não",
+   "destaque": []
+  },
+  {
+   "src": [
+    36.96,
+    37.64
+   ],
+   "texto": "prendo as pessoas",
+   "destaque": []
+  },
+  {
+   "src": [
+    37.64,
+    38.04
+   ],
+   "texto": "no início",
+   "destaque": []
+  },
+  {
+   "src": [
+    38.04,
+    38.66
+   ],
+   "texto": "do meu vídeo",
+   "destaque": []
+  },
+  {
+   "src": [
+    38.66,
+    39.64
+   ],
+   "texto": "o que elas fazem?",
+   "destaque": []
+  },
+  {
+   "src": [
+    39.86,
+    40.5
+   ],
+   "texto": "elas pulam",
+   "destaque": [
+    "pulam"
+   ]
+  },
+  {
+   "src": [
+    40.96,
+    42.26
+   ],
+   "texto": "se elas pulam",
+   "destaque": [
+    "pulam"
+   ]
+  },
+  {
+   "src": [
+    42.58,
+    43.26
+   ],
+   "texto": "meu vídeo",
+   "destaque": []
+  },
+  {
+   "src": [
+    43.26,
+    43.76
+   ],
+   "texto": "ele vai ficar",
+   "destaque": []
+  },
+  {
+   "src": [
+    43.76,
+    44.36
+   ],
+   "texto": "mais caro",
+   "destaque": [
+    "caro"
+   ]
+  },
+  {
+   "src": [
+    44.44,
+    45.32
+   ],
+   "texto": "então meu criativo",
+   "destaque": [
+    "criativo"
+   ]
+  },
+  {
+   "src": [
+    45.32,
+    45.8
+   ],
+   "texto": "ele vai ficar",
+   "destaque": []
+  },
+  {
+   "src": [
+    45.8,
+    46.44
+   ],
+   "texto": "mais caro",
+   "destaque": [
+    "caro"
+   ]
+  },
+  {
+   "src": [
+    46.44,
+    46.82
+   ],
+   "texto": "por conta",
+   "destaque": []
+  },
+  {
+   "src": [
+    46.82,
+    47.7
+   ],
+   "texto": "do meu gancho",
+   "destaque": [
+    "gancho"
+   ]
+  },
+  {
+   "src": [
+    47.7,
+    48.24
+   ],
+   "texto": "e da minha",
+   "destaque": []
+  },
+  {
+   "src": [
+    48.24,
+    48.84
+   ],
+   "texto": "retenção",
+   "destaque": [
+    "retenção"
+   ]
+  },
+  {
+   "src": [
+    52.9,
+    53.24
+   ],
+   "texto": "a primeira coisa",
+   "destaque": []
+  },
+  {
+   "src": [
+    53.24,
+    53.6
+   ],
+   "texto": "que eu preciso",
+   "destaque": []
+  },
+  {
+   "src": [
+    53.6,
+    54.84
+   ],
+   "texto": "analisar no gráfico",
+   "destaque": []
+  },
+  {
+   "src": [
+    54.84,
+    55.24
+   ],
+   "texto": "do vídeo",
+   "destaque": []
+  },
+  {
+   "src": [
+    55.44,
+    55.6
+   ],
+   "texto": "que a gente",
+   "destaque": []
+  },
+  {
+   "src": [
+    55.6,
+    56.0
+   ],
+   "texto": "tem lá",
+   "destaque": []
+  },
+  {
+   "src": [
+    56.0,
+    56.6
+   ],
+   "texto": "no gerenciador",
+   "destaque": []
+  },
+  {
+   "src": [
+    57.2,
+    58.26
+   ],
+   "texto": "a linha dele",
+   "destaque": []
+  },
+  {
+   "src": [
+    58.26,
+    58.92
+   ],
+   "texto": "de retenção",
+   "destaque": [
+    "retenção"
+   ]
+  },
+  {
+   "src": [
+    59.34,
+    59.64
+   ],
+   "texto": "se a linha",
+   "destaque": []
+  },
+  {
+   "src": [
+    59.64,
+    60.44
+   ],
+   "texto": "ele faz assim",
+   "destaque": []
+  },
+  {
+   "src": [
+    60.44,
+    61.36
+   ],
+   "texto": "e despenca",
+   "destaque": [
+    "despenca"
+   ]
+  },
+  {
+   "src": [
+    62.6,
+    62.88
+   ],
+   "texto": "o meu gancho",
+   "destaque": [
+    "gancho"
+   ]
+  },
+  {
+   "src": [
+    62.88,
+    63.44
+   ],
+   "texto": "tá horrível",
+   "destaque": [
+    "horrível"
+   ]
+  },
+  {
+   "src": [
+    65.0,
+    65.74
+   ],
+   "texto": "se ele faz",
+   "destaque": []
+  },
+  {
+   "src": [
+    65.74,
+    67.4
+   ],
+   "texto": "assim e despenca",
+   "destaque": [
+    "despenca"
+   ]
+  },
+  {
+   "src": [
+    67.9,
+    68.48
+   ],
+   "texto": "o meu gancho",
+   "destaque": [
+    "gancho"
+   ]
+  },
+  {
+   "src": [
+    68.48,
+    69.12
+   ],
+   "texto": "ficou bom",
+   "destaque": []
+  },
+  {
+   "src": [
+    69.28,
+    69.7
+   ],
+   "texto": "mas o meu",
+   "destaque": []
+  },
+  {
+   "src": [
+    69.7,
+    70.96
+   ],
+   "texto": "conteúdo ficou ruim",
+   "destaque": [
+    "conteúdo"
+   ]
+  },
+  {
+   "src": [
+    72.38,
+    72.66
+   ],
+   "texto": "entendeu?",
+   "destaque": []
+  },
+  {
+   "src": [
+    99.5,
+    100.38
+   ],
+   "texto": "então encontrei",
+   "destaque": []
+  },
+  {
+   "src": [
+    100.38,
+    100.94
+   ],
+   "texto": "um gancho",
+   "destaque": [
+    "gancho"
+   ]
+  },
+  {
+   "src": [
+    101.72,
+    101.96
+   ],
+   "texto": "eu preciso",
+   "destaque": []
+  },
+  {
+   "src": [
+    101.96,
+    102.42
+   ],
+   "texto": "identificar",
+   "destaque": []
+  },
+  {
+   "src": [
+    102.42,
+    103.02
+   ],
+   "texto": "o que prendeu",
+   "destaque": []
+  },
+  {
+   "src": [
+    103.14,
+    103.26
+   ],
+   "texto": "se foi",
+   "destaque": []
+  },
+  {
+   "src": [
+    103.26,
+    103.94
+   ],
+   "texto": "um gancho visual",
+   "destaque": [
+    "gancho",
+    "visual"
+   ]
+  },
+  {
+   "src": [
+    104.12,
+    104.22
+   ],
+   "texto": "se foi",
+   "destaque": []
+  },
+  {
+   "src": [
+    104.22,
+    105.34
+   ],
+   "texto": "um gancho falado",
+   "destaque": [
+    "gancho",
+    "falado"
+   ]
+  },
+  {
+   "src": [
+    106.08,
+    106.38
+   ],
+   "texto": "entendeu",
+   "destaque": []
+  },
+  {
+   "src": [
+    106.58,
+    108.2
+   ],
+   "texto": "foi o formato do criativo",
+   "destaque": [
+    "formato"
+   ]
+  },
+  {
+   "src": [
+    108.32,
+    109.4
+   ],
+   "texto": "então preciso",
+   "destaque": []
+  },
+  {
+   "src": [
+    109.4,
+    110.36
+   ],
+   "texto": "entender isso",
+   "destaque": []
+  },
+  {
+   "src": [
+    110.36,
+    110.76
+   ],
+   "texto": "pra quê?",
+   "destaque": []
+  },
+  {
+   "src": [
+    116.42,
+    117.06
+   ],
+   "texto": "entender aquele",
+   "destaque": []
+  },
+  {
+   "src": [
+    117.06,
+    118.5
+   ],
+   "texto": "padrão e replicar",
+   "destaque": [
+    "padrão"
+   ]
+  },
+  {
+   "src": [
+    118.5,
+    120.34
+   ],
+   "texto": "aquele padrão ali",
+   "destaque": [
+    "padrão"
+   ]
+  },
+  {
+   "src": [
+    120.34,
+    120.76
+   ],
+   "texto": "com o que?",
+   "destaque": []
+  },
+  {
+   "src": [
+    120.88,
+    121.14
+   ],
+   "texto": "Com outros",
+   "destaque": []
+  },
+  {
+   "src": [
+    121.14,
+    121.72
+   ],
+   "texto": "conteúdos",
+   "destaque": []
+  }
+ ]
+}
