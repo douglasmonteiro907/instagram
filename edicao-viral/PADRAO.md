@@ -43,6 +43,9 @@ Arquivos novos nas pastas de Takes e Prova Social: olhar a imagem/frames, descre
 8. Duração: usar a fala com contexto completo (tipicamente 30–45 s), sem cortar a ponto de a ideia ficar sem sentido. O vídeo precisa fechar a ideia: terminar numa frase conclusiva (pode repetir o gancho como fechamento, com legenda via "out").
 8. Salvar em `videos/<slug>/` (reel.mp4, legenda.txt, mapa.json), registrar em `estado.json` e `fila.tsv` (status `pronto`, hora da entrega) e mandar o MP4 na conversa do Douglas.
 
+## Público e tom (Douglas, 22/12)
+- Atrair MÉDICOS, não gestores de tráfego. Nada técnico de tráfego (CPM, gerenciador, criativo, retenção de anúncio). Falar da realidade do médico: consulta, paciente, agenda, secretária, faturamento, clínica.
+
 ## Publicação
 - Dias sem post (pedido do Douglas em 22/12): 24/12, 25/12, 31/12 e 01/01. O publicar_viral.py pula esses dias e o vídeo da vez sai no próximo dia liberado.
 
