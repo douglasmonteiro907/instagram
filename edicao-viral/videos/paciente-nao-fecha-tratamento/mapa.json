@@ -1,0 +1,592 @@
+{
+ "fonte": "drive 1Fw5luA_bduvM6vdHy25v6yABvLelZOoN (copy_9528)",
+ "palavras": "palavras.json",
+ "semente": 47,
+ "segmentos": [
+  [
+   0.0,
+   4.68
+  ],
+  [
+   5.0,
+   8.38
+  ],
+  [
+   28.84,
+   37.92
+  ],
+  [
+   38.48,
+   41.8
+  ],
+  [
+   52.88,
+   61.48
+  ],
+  [
+   61.64,
+   70.9
+  ],
+  [
+   71.26,
+   72.86
+  ],
+  [
+   86.06,
+   91.14
+  ]
+ ],
+ "titulo": {
+  "rotulo": "Plano de tratamento",
+  "linhas": [
+   "Por que o paciente",
+   "não fecha o tratamento"
+  ],
+  "destaque": [
+   "não",
+   "fecha"
+  ],
+  "ate": 4.0
+ },
+ "enfase": [
+  3.46,
+  7.8,
+  34.52,
+  36.5,
+  41.26,
+  60.08,
+  63.84,
+  72.16,
+  90.62
+ ],
+ "overlays": [
+  {
+   "tipo": "prova",
+   "arquivo": "prova 1Z2tTIDR1pjB2QZR6MJcF19Fxk5wN4k0_",
+   "src": [
+    56.8,
+    61.5
+   ],
+   "y": 0.42,
+   "largura": 900,
+   "rotulo": "Vale o que custa?"
+  },
+  {
+   "tipo": "prova",
+   "arquivo": "prova 1TtL1_I05bG-HavLp5dlLJo-kK_gjZtmb",
+   "src": [
+    68.26,
+    73.0
+   ],
+   "y": 0.4,
+   "largura": 880,
+   "rotulo": "Objeção quebrada"
+  }
+ ],
+ "legendas": [
+  {
+   "src": [
+    0.0,
+    1.08
+   ],
+   "texto": "O paciente chega",
+   "destaque": [
+    "paciente"
+   ]
+  },
+  {
+   "src": [
+    1.08,
+    1.9
+   ],
+   "texto": "no seu consultório",
+   "destaque": []
+  },
+  {
+   "src": [
+    1.96,
+    2.66
+   ],
+   "texto": "mas por algum",
+   "destaque": []
+  },
+  {
+   "src": [
+    2.66,
+    3.46
+   ],
+   "texto": "motivo ele não",
+   "destaque": []
+  },
+  {
+   "src": [
+    3.46,
+    4.02
+   ],
+   "texto": "fecha o plano",
+   "destaque": []
+  },
+  {
+   "src": [
+    4.02,
+    4.54
+   ],
+   "texto": "de tratamento",
+   "destaque": [
+    "tratamento"
+   ]
+  },
+  {
+   "src": [
+    5.06,
+    5.52
+   ],
+   "texto": "Se isso está",
+   "destaque": []
+  },
+  {
+   "src": [
+    5.52,
+    5.94
+   ],
+   "texto": "acontecendo",
+   "destaque": []
+  },
+  {
+   "src": [
+    5.94,
+    6.38
+   ],
+   "texto": "com você",
+   "destaque": []
+  },
+  {
+   "src": [
+    6.46,
+    6.8
+   ],
+   "texto": "é por causa",
+   "destaque": []
+  },
+  {
+   "src": [
+    6.8,
+    7.32
+   ],
+   "texto": "de um motivo",
+   "destaque": []
+  },
+  {
+   "src": [
+    7.32,
+    8.24
+   ],
+   "texto": "bem simples",
+   "destaque": []
+  },
+  {
+   "src": [
+    28.9,
+    29.64
+   ],
+   "texto": "se o paciente",
+   "destaque": [
+    "paciente"
+   ]
+  },
+  {
+   "src": [
+    29.64,
+    31.02
+   ],
+   "texto": "chega na consulta",
+   "destaque": []
+  },
+  {
+   "src": [
+    31.02,
+    31.86
+   ],
+   "texto": "e não fecha",
+   "destaque": []
+  },
+  {
+   "src": [
+    31.86,
+    32.14
+   ],
+   "texto": "o plano",
+   "destaque": []
+  },
+  {
+   "src": [
+    32.14,
+    32.78
+   ],
+   "texto": "de tratamento",
+   "destaque": [
+    "tratamento"
+   ]
+  },
+  {
+   "src": [
+    33.2,
+    33.96
+   ],
+   "texto": "não é porque",
+   "destaque": []
+  },
+  {
+   "src": [
+    33.96,
+    34.52
+   ],
+   "texto": "ele não tem",
+   "destaque": []
+  },
+  {
+   "src": [
+    34.52,
+    34.94
+   ],
+   "texto": "dinheiro",
+   "destaque": [
+    "dinheiro"
+   ]
+  },
+  {
+   "src": [
+    35.04,
+    35.38
+   ],
+   "texto": "é porque",
+   "destaque": []
+  },
+  {
+   "src": [
+    35.38,
+    36.84
+   ],
+   "texto": "você está errando",
+   "destaque": [
+    "errando"
+   ]
+  },
+  {
+   "src": [
+    36.84,
+    37.3
+   ],
+   "texto": "em um desses",
+   "destaque": []
+  },
+  {
+   "src": [
+    37.3,
+    37.78
+   ],
+   "texto": "pontos",
+   "destaque": []
+  },
+  {
+   "src": [
+    38.54,
+    40.26
+   ],
+   "texto": "Ou você não",
+   "destaque": []
+  },
+  {
+   "src": [
+    40.26,
+    40.54
+   ],
+   "texto": "está",
+   "destaque": []
+  },
+  {
+   "src": [
+    40.54,
+    41.26
+   ],
+   "texto": "com uma boa",
+   "destaque": []
+  },
+  {
+   "src": [
+    41.26,
+    41.66
+   ],
+   "texto": "oferta",
+   "destaque": [
+    "oferta"
+   ]
+  },
+  {
+   "src": [
+    52.94,
+    53.66
+   ],
+   "texto": "Quando a oferta",
+   "destaque": [
+    "oferta"
+   ]
+  },
+  {
+   "src": [
+    53.66,
+    54.28
+   ],
+   "texto": "não é boa",
+   "destaque": []
+  },
+  {
+   "src": [
+    54.28,
+    54.76
+   ],
+   "texto": "o suficiente",
+   "destaque": []
+  },
+  {
+   "src": [
+    54.76,
+    55.22
+   ],
+   "texto": "para a gente",
+   "destaque": []
+  },
+  {
+   "src": [
+    55.22,
+    56.48
+   ],
+   "texto": "muitas vezes mesmo",
+   "destaque": []
+  },
+  {
+   "src": [
+    56.48,
+    57.16
+   ],
+   "texto": "tendo o dinheiro",
+   "destaque": [
+    "dinheiro"
+   ]
+  },
+  {
+   "src": [
+    57.36,
+    58.38
+   ],
+   "texto": "ele não compra",
+   "destaque": []
+  },
+  {
+   "src": [
+    58.38,
+    59.04
+   ],
+   "texto": "porque ele não",
+   "destaque": []
+  },
+  {
+   "src": [
+    59.04,
+    59.9
+   ],
+   "texto": "entende que aquilo",
+   "destaque": []
+  },
+  {
+   "src": [
+    59.9,
+    60.38
+   ],
+   "texto": "ali vale",
+   "destaque": [
+    "vale"
+   ]
+  },
+  {
+   "src": [
+    60.38,
+    60.6
+   ],
+   "texto": "o",
+   "destaque": []
+  },
+  {
+   "src": [
+    60.6,
+    60.98
+   ],
+   "texto": "que você está",
+   "destaque": []
+  },
+  {
+   "src": [
+    60.98,
+    61.34
+   ],
+   "texto": "cobrando",
+   "destaque": []
+  },
+  {
+   "src": [
+    61.7,
+    62.92
+   ],
+   "texto": "Ou você está",
+   "destaque": []
+  },
+  {
+   "src": [
+    62.92,
+    63.2
+   ],
+   "texto": "errando",
+   "destaque": [
+    "errando"
+   ]
+  },
+  {
+   "src": [
+    63.2,
+    64.34
+   ],
+   "texto": "com o pitch",
+   "destaque": [
+    "pitch"
+   ]
+  },
+  {
+   "src": [
+    64.62,
+    65.16
+   ],
+   "texto": "O pitch",
+   "destaque": [
+    "pitch"
+   ]
+  },
+  {
+   "src": [
+    65.16,
+    66.3
+   ],
+   "texto": "é como",
+   "destaque": []
+  },
+  {
+   "src": [
+    66.3,
+    67.82
+   ],
+   "texto": "você conduz",
+   "destaque": []
+  },
+  {
+   "src": [
+    67.82,
+    69.58
+   ],
+   "texto": "na consulta",
+   "destaque": []
+  },
+  {
+   "src": [
+    69.66,
+    70.22
+   ],
+   "texto": "como você está",
+   "destaque": []
+  },
+  {
+   "src": [
+    70.22,
+    70.76
+   ],
+   "texto": "vendendo",
+   "destaque": []
+  },
+  {
+   "src": [
+    71.32,
+    72.16
+   ],
+   "texto": "como você quebra",
+   "destaque": []
+  },
+  {
+   "src": [
+    72.16,
+    72.72
+   ],
+   "texto": "objeção",
+   "destaque": [
+    "objeção"
+   ]
+  },
+  {
+   "src": [
+    86.02,
+    87.06
+   ],
+   "texto": "Aqui eu ensino",
+   "destaque": []
+  },
+  {
+   "src": [
+    87.06,
+    87.4
+   ],
+   "texto": "o médico",
+   "destaque": []
+  },
+  {
+   "src": [
+    87.4,
+    88.14
+   ],
+   "texto": "a faturar mais",
+   "destaque": []
+  },
+  {
+   "src": [
+    88.3,
+    88.74
+   ],
+   "texto": "sem depender",
+   "destaque": []
+  },
+  {
+   "src": [
+    88.74,
+    89.26
+   ],
+   "texto": "da sorte",
+   "destaque": [
+    "sorte"
+   ]
+  },
+  {
+   "src": [
+    89.56,
+    90.08
+   ],
+   "texto": "sem viral",
+   "destaque": []
+  },
+  {
+   "src": [
+    90.08,
+    91.0
+   ],
+   "texto": "e sem dancinha",
+   "destaque": [
+    "dancinha"
+   ]
+  }
+ ]
+}
