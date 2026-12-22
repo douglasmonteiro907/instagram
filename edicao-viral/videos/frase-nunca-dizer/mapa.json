@@ -1,0 +1,253 @@
+{
+ "fonte": "drive 1c3C7ALw2KdUJljHZBA-wRrXWzb8fLRGf (IMG_9338.MOV)",
+ "palavras": "palavras.json",
+ "semente": 13,
+ "segmentos": [
+  [
+   11.0,
+   16.5
+  ],
+  [
+   16.5,
+   24.46
+  ],
+  [
+   24.7,
+   29.22
+  ],
+  [
+   29.82,
+   33.48
+  ],
+  [
+   33.72,
+   35.62
+  ]
+ ],
+ "rosto": [
+  520,
+  500,
+  300
+ ],
+ "titulo": {
+  "rotulo": "Consulta que converte",
+  "linhas": [
+   "A frase que você",
+   "nunca deve dizer"
+  ],
+  "destaque": [
+   "nunca"
+  ],
+  "ate": 4.0
+ },
+ "enfase": [
+  11.96,
+  15.62,
+  20.02,
+  23.0,
+  26.64,
+  30.22,
+  34.48
+ ],
+ "overlays": [
+  {
+   "tipo": "prova",
+   "arquivo": "prova 1Va4W3SFGS0aHsiHyJlWIlZR9qDHq_mMc",
+   "src": [
+    25.74,
+    29.08
+   ],
+   "y": 0.4,
+   "largura": 900,
+   "rotulo": "Oferta apresentada, oferta fechada"
+  }
+ ],
+ "legendas": [
+  {
+   "src": [
+    11.0,
+    13.04
+   ],
+   "texto": "eu não posso jamais",
+   "destaque": [
+    "jamais"
+   ]
+  },
+  {
+   "src": [
+    13.04,
+    14.14
+   ],
+   "texto": "falar assim",
+   "destaque": []
+  },
+  {
+   "src": [
+    14.22,
+    15.24
+   ],
+   "texto": "\"não vou tentar",
+   "destaque": []
+  },
+  {
+   "src": [
+    15.24,
+    16.36
+   ],
+   "texto": "te vender nada\"",
+   "destaque": [
+    "vender"
+   ]
+  },
+  {
+   "src": [
+    16.36,
+    17.44
+   ],
+   "texto": "como uma forma",
+   "destaque": []
+  },
+  {
+   "src": [
+    17.44,
+    18.2
+   ],
+   "texto": "de eu querer",
+   "destaque": []
+  },
+  {
+   "src": [
+    18.2,
+    19.36
+   ],
+   "texto": "alinhar com ele",
+   "destaque": []
+  },
+  {
+   "src": [
+    19.36,
+    19.7
+   ],
+   "texto": "que eu não",
+   "destaque": []
+  },
+  {
+   "src": [
+    19.7,
+    20.54
+   ],
+   "texto": "sou um vendedor",
+   "destaque": [
+    "vendedor"
+   ]
+  },
+  {
+   "src": [
+    20.66,
+    22.62
+   ],
+   "texto": "porque eu vou",
+   "destaque": []
+  },
+  {
+   "src": [
+    22.62,
+    23.74
+   ],
+   "texto": "quebrar a expectativa",
+   "destaque": [
+    "expectativa"
+   ]
+  },
+  {
+   "src": [
+    23.74,
+    24.32
+   ],
+   "texto": "dele no final",
+   "destaque": []
+  },
+  {
+   "src": [
+    24.76,
+    25.36
+   ],
+   "texto": "porque no final",
+   "destaque": []
+  },
+  {
+   "src": [
+    25.36,
+    26.28
+   ],
+   "texto": "eu vou apresentar",
+   "destaque": []
+  },
+  {
+   "src": [
+    26.28,
+    27.1
+   ],
+   "texto": "para ele uma oferta",
+   "destaque": [
+    "oferta"
+   ]
+  },
+  {
+   "src": [
+    27.1,
+    29.08
+   ],
+   "texto": "que é para ele comprar",
+   "destaque": [
+    "comprar"
+   ]
+  },
+  {
+   "src": [
+    29.88,
+    30.88
+   ],
+   "texto": "eu não vou empurrar nada",
+   "destaque": [
+    "empurrar"
+   ]
+  },
+  {
+   "src": [
+    30.88,
+    31.4
+   ],
+   "texto": "para ele",
+   "destaque": []
+  },
+  {
+   "src": [
+    31.74,
+    33.34
+   ],
+   "texto": "que não faça sentido",
+   "destaque": [
+    "sentido"
+   ]
+  },
+  {
+   "src": [
+    33.78,
+    34.48
+   ],
+   "texto": "mas eu não posso",
+   "destaque": []
+  },
+  {
+   "src": [
+    34.48,
+    35.48
+   ],
+   "texto": "jamais falar isso",
+   "destaque": [
+    "jamais"
+   ]
+  }
+ ]
+}
