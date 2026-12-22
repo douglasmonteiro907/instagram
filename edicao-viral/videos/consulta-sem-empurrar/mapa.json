@@ -1,0 +1,567 @@
+{
+ "fonte": "drive 13pTOzsMTAJuvxAR0WWN1HPTMjVK0FcUM (IMG_9333.MOV)",
+ "palavras": "palavras.json",
+ "semente": 9,
+ "segmentos": [
+  [
+   0.66,
+   9.94
+  ],
+  [
+   11.42,
+   12.24
+  ],
+  [
+   12.86,
+   19.5
+  ],
+  [
+   20.12,
+   22.84
+  ],
+  [
+   23.16,
+   33.72
+  ],
+  [
+   36.6,
+   39.96
+  ],
+  [
+   42.88,
+   44.46
+  ],
+  [
+   3.82,
+   9.04
+  ]
+ ],
+ "rosto": [
+  552,
+  470,
+  300
+ ],
+ "titulo": {
+  "rotulo": "Consulta que converte",
+  "linhas": [
+   "Como fechar tratamento",
+   "sem empurrar nada"
+  ],
+  "destaque": [
+   "sem",
+   "empurrar"
+  ],
+  "ate": 4.0
+ },
+ "enfase": [
+  4.44,
+  6.5,
+  13.32,
+  19.0,
+  22.22,
+  30.92,
+  39.22
+ ],
+ "overlays": [
+  {
+   "tipo": "take",
+   "arquivo": "take 57 (1X5ItjVEaOQ7-TemjX32qhXNGDyZe8arB)",
+   "src": [
+    15.3,
+    18.12
+   ],
+   "take_ini": 3.0
+  },
+  {
+   "tipo": "prova",
+   "arquivo": "prova 1txOUQjj9HALJSGE4xjTEfVZN8gq2tspl censurada: nomes [[238,40,300,95],[480,30,890,100]], borrar cidade [150,245,345,310]",
+   "src": [
+    30.4,
+    33.58
+   ],
+   "y": 0.4,
+   "largura": 900,
+   "rotulo": "4 de 6 fecharam protocolo"
+  }
+ ],
+ "legendas": [
+  {
+   "src": [
+    0.72,
+    1.6
+   ],
+   "texto": "quando você chegar",
+   "destaque": []
+  },
+  {
+   "src": [
+    1.6,
+    2.48
+   ],
+   "texto": "lá na frente",
+   "destaque": []
+  },
+  {
+   "src": [
+    2.7,
+    3.06
+   ],
+   "texto": "lá no final",
+   "destaque": []
+  },
+  {
+   "src": [
+    3.06,
+    3.86
+   ],
+   "texto": "da consulta",
+   "destaque": [
+    "consulta"
+   ]
+  },
+  {
+   "src": [
+    3.88,
+    4.44
+   ],
+   "texto": "você não está",
+   "destaque": []
+  },
+  {
+   "src": [
+    4.44,
+    5.16
+   ],
+   "texto": "empurrando nada",
+   "destaque": [
+    "empurrando"
+   ]
+  },
+  {
+   "src": [
+    5.34,
+    6.44
+   ],
+   "texto": "você está cumprindo",
+   "destaque": []
+  },
+  {
+   "src": [
+    6.5,
+    7.04
+   ],
+   "texto": "o combinado",
+   "destaque": [
+    "combinado"
+   ]
+  },
+  {
+   "src": [
+    7.04,
+    7.42
+   ],
+   "texto": "com ele",
+   "destaque": []
+  },
+  {
+   "src": [
+    7.42,
+    8.0
+   ],
+   "texto": "que você fez",
+   "destaque": []
+  },
+  {
+   "src": [
+    8.0,
+    8.72
+   ],
+   "texto": "lá no começo",
+   "destaque": []
+  },
+  {
+   "src": [
+    8.72,
+    9.8
+   ],
+   "texto": "da consulta",
+   "destaque": [
+    "consulta"
+   ]
+  },
+  {
+   "src": [
+    11.48,
+    12.1
+   ],
+   "texto": "repare uma coisa",
+   "destaque": []
+  },
+  {
+   "src": [
+    12.92,
+    13.78
+   ],
+   "texto": "você não prometeu",
+   "destaque": [
+    "prometeu"
+   ]
+  },
+  {
+   "src": [
+    13.78,
+    14.76
+   ],
+   "texto": "tratamento nenhum",
+   "destaque": []
+  },
+  {
+   "src": [
+    14.76,
+    15.8
+   ],
+   "texto": "e você só",
+   "destaque": []
+  },
+  {
+   "src": [
+    15.8,
+    16.6
+   ],
+   "texto": "explicou como",
+   "destaque": []
+  },
+  {
+   "src": [
+    16.6,
+    18.12
+   ],
+   "texto": "funciona a consulta",
+   "destaque": [
+    "consulta"
+   ]
+  },
+  {
+   "src": [
+    18.26,
+    18.54
+   ],
+   "texto": "ou seja",
+   "destaque": []
+  },
+  {
+   "src": [
+    18.7,
+    18.86
+   ],
+   "texto": "eu fiz",
+   "destaque": []
+  },
+  {
+   "src": [
+    18.86,
+    19.36
+   ],
+   "texto": "o rapport",
+   "destaque": [
+    "rapport"
+   ]
+  },
+  {
+   "src": [
+    20.18,
+    21.3
+   ],
+   "texto": "encorajei ele",
+   "destaque": []
+  },
+  {
+   "src": [
+    21.3,
+    21.88
+   ],
+   "texto": "e alinhei com",
+   "destaque": []
+  },
+  {
+   "src": [
+    21.88,
+    22.7
+   ],
+   "texto": "ele a expectativa",
+   "destaque": [
+    "expectativa"
+   ]
+  },
+  {
+   "src": [
+    23.22,
+    23.7
+   ],
+   "texto": "Isso aqui",
+   "destaque": []
+  },
+  {
+   "src": [
+    23.7,
+    24.34
+   ],
+   "texto": "é coisa",
+   "destaque": []
+  },
+  {
+   "src": [
+    24.34,
+    25.08
+   ],
+   "texto": "de dois",
+   "destaque": []
+  },
+  {
+   "src": [
+    25.16,
+    25.8
+   ],
+   "texto": "três minutos",
+   "destaque": []
+  },
+  {
+   "src": [
+    26.16,
+    26.98
+   ],
+   "texto": "cinco no máximo",
+   "destaque": []
+  },
+  {
+   "src": [
+    27.34,
+    27.52
+   ],
+   "texto": "tá?",
+   "destaque": []
+  },
+  {
+   "src": [
+    27.52,
+    28.04
+   ],
+   "texto": "Então",
+   "destaque": []
+  },
+  {
+   "src": [
+    28.14,
+    28.66
+   ],
+   "texto": "não vai tomar",
+   "destaque": []
+  },
+  {
+   "src": [
+    28.66,
+    29.34
+   ],
+   "texto": "muito tempo",
+   "destaque": []
+  },
+  {
+   "src": [
+    29.34,
+    30.4
+   ],
+   "texto": "na consulta",
+   "destaque": [
+    "consulta"
+   ]
+  },
+  {
+   "src": [
+    30.4,
+    30.64
+   ],
+   "texto": "só",
+   "destaque": []
+  },
+  {
+   "src": [
+    30.64,
+    31.64
+   ],
+   "texto": "que é estratégico",
+   "destaque": [
+    "estratégico"
+   ]
+  },
+  {
+   "src": [
+    31.64,
+    32.18
+   ],
+   "texto": "porque alinhei",
+   "destaque": []
+  },
+  {
+   "src": [
+    32.18,
+    32.82
+   ],
+   "texto": "a expectativa",
+   "destaque": [
+    "expectativa"
+   ]
+  },
+  {
+   "src": [
+    32.82,
+    33.58
+   ],
+   "texto": "com o paciente",
+   "destaque": []
+  },
+  {
+   "src": [
+    36.66,
+    37.0
+   ],
+   "texto": "E aí",
+   "destaque": []
+  },
+  {
+   "src": [
+    37.1,
+    37.88
+   ],
+   "texto": "você abre espaço",
+   "destaque": []
+  },
+  {
+   "src": [
+    37.88,
+    38.5
+   ],
+   "texto": "para o paciente",
+   "destaque": []
+  },
+  {
+   "src": [
+    38.5,
+    39.46
+   ],
+   "texto": "contar a história",
+   "destaque": [
+    "história"
+   ]
+  },
+  {
+   "src": [
+    39.46,
+    39.82
+   ],
+   "texto": "dele",
+   "destaque": []
+  },
+  {
+   "src": [
+    42.94,
+    43.34
+   ],
+   "texto": "me conta",
+   "destaque": []
+  },
+  {
+   "src": [
+    43.34,
+    43.9
+   ],
+   "texto": "um pouco sobre",
+   "destaque": []
+  },
+  {
+   "src": [
+    43.9,
+    44.32
+   ],
+   "texto": "o seu momento",
+   "destaque": [
+    "momento"
+   ]
+  },
+  {
+   "src": [
+    3.88,
+    4.84
+   ],
+   "out": [
+    35.02,
+    35.98
+   ],
+   "texto": "você não está empurrando",
+   "destaque": [
+    "empurrando"
+   ]
+  },
+  {
+   "src": [
+    4.84,
+    5.16
+   ],
+   "out": [
+    35.98,
+    36.3
+   ],
+   "texto": "nada",
+   "destaque": []
+  },
+  {
+   "src": [
+    5.34,
+    6.44
+   ],
+   "out": [
+    36.48,
+    37.58
+   ],
+   "texto": "você está cumprindo",
+   "destaque": []
+  },
+  {
+   "src": [
+    6.5,
+    7.42
+   ],
+   "out": [
+    37.64,
+    38.56
+   ],
+   "texto": "o combinado com ele",
+   "destaque": [
+    "combinado"
+   ]
+  },
+  {
+   "src": [
+    7.42,
+    8.72
+   ],
+   "out": [
+    38.56,
+    39.86
+   ],
+   "texto": "que você fez lá no começo",
+   "destaque": []
+  },
+  {
+   "src": [
+    8.72,
+    9.0
+   ],
+   "out": [
+    39.86,
+    40.18
+   ],
+   "texto": "da consulta",
+   "destaque": []
+  }
+ ]
+}
