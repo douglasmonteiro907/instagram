@@ -1,0 +1,476 @@
+{
+ "fonte": "drive 1AbpYCuB-vC37aDX6Vcawyu5kzbfMGu-A (IMG_9345.MOV, reunião de 43 min; trechos 146-190 s e 317-320 s)",
+ "palavras": "palavras.json",
+ "semente": 23,
+ "segmentos": [
+  [
+   176.92,
+   180.56
+  ],
+  [
+   180.62,
+   190.42
+  ],
+  [
+   146.26,
+   152.98
+  ],
+  [
+   153.52,
+   155.6
+  ],
+  [
+   162.04,
+   171.04
+  ],
+  [
+   171.36,
+   176.22
+  ],
+  [
+   317.1,
+   320.62
+  ]
+ ],
+ "rosto": [
+  560,
+  700,
+  320
+ ],
+ "titulo": {
+  "rotulo": "Secretária que converte",
+  "linhas": [
+   "Sua secretária desliga",
+   "cedo demais"
+  ],
+  "destaque": [
+   "cedo",
+   "demais"
+  ],
+  "ate": 4.0
+ },
+ "enfase": [
+  178.44,
+  181.44,
+  186.58,
+  147.32,
+  154.08,
+  163.02,
+  174.02,
+  319.98
+ ],
+ "overlays": [
+  {
+   "tipo": "prova",
+   "arquivo": "prova 1IYMuItHobM_QW9gJh8yzjMYaZ0hhS8xJ",
+   "src": [
+    186.0,
+    190.42
+   ],
+   "y": 0.4,
+   "largura": 880,
+   "rotulo": "Agenda cheia"
+  }
+ ],
+ "legendas": [
+  {
+   "src": [
+    176.98,
+    178.12
+   ],
+   "texto": "A galera desligava",
+   "destaque": []
+  },
+  {
+   "src": [
+    178.12,
+    178.68
+   ],
+   "texto": "ali com 20",
+   "destaque": [
+    "20"
+   ]
+  },
+  {
+   "src": [
+    178.68,
+    179.2
+   ],
+   "texto": "segundos",
+   "destaque": [
+    "segundos"
+   ]
+  },
+  {
+   "src": [
+    179.2,
+    179.96
+   ],
+   "texto": "20 segundos já",
+   "destaque": [
+    "20",
+    "segundos"
+   ]
+  },
+  {
+   "src": [
+    179.96,
+    180.5
+   ],
+   "texto": "desligava",
+   "destaque": []
+  },
+  {
+   "src": [
+    180.68,
+    180.98
+   ],
+   "texto": "ele não",
+   "destaque": []
+  },
+  {
+   "src": [
+    181.08,
+    181.88
+   ],
+   "texto": "ele deixava tocando",
+   "destaque": [
+    "tocando"
+   ]
+  },
+  {
+   "src": [
+    181.88,
+    183.76
+   ],
+   "texto": "e a taxa",
+   "destaque": []
+  },
+  {
+   "src": [
+    183.76,
+    186.22
+   ],
+   "texto": "de atender ligação",
+   "destaque": []
+  },
+  {
+   "src": [
+    186.22,
+    187.6
+   ],
+   "texto": "estava alta",
+   "destaque": [
+    "alta"
+   ]
+  },
+  {
+   "src": [
+    187.74,
+    188.54
+   ],
+   "texto": "consequentemente",
+   "destaque": []
+  },
+  {
+   "src": [
+    188.54,
+    189.56
+   ],
+   "texto": "ele conseguia",
+   "destaque": []
+  },
+  {
+   "src": [
+    189.56,
+    190.34
+   ],
+   "texto": "agendar reunião",
+   "destaque": [
+    "agendar"
+   ]
+  },
+  {
+   "src": [
+    146.32,
+    147.12
+   ],
+   "texto": "Deixa tocar mais",
+   "destaque": [
+    "tocar"
+   ]
+  },
+  {
+   "src": [
+    147.12,
+    147.84
+   ],
+   "texto": "de um minuto",
+   "destaque": [
+    "minuto"
+   ]
+  },
+  {
+   "src": [
+    147.84,
+    148.9
+   ],
+   "texto": "e até",
+   "destaque": []
+  },
+  {
+   "src": [
+    148.9,
+    149.26
+   ],
+   "texto": "a pessoa",
+   "destaque": []
+  },
+  {
+   "src": [
+    149.26,
+    149.92
+   ],
+   "texto": "ou desligar",
+   "destaque": []
+  },
+  {
+   "src": [
+    149.92,
+    151.66
+   ],
+   "texto": "ou der mais",
+   "destaque": []
+  },
+  {
+   "src": [
+    151.66,
+    151.98
+   ],
+   "texto": "de um minuto",
+   "destaque": [
+    "minuto"
+   ]
+  },
+  {
+   "src": [
+    151.98,
+    152.14
+   ],
+   "texto": "ali",
+   "destaque": []
+  },
+  {
+   "src": [
+    152.2,
+    152.66
+   ],
+   "texto": "aí tu desliga",
+   "destaque": []
+  },
+  {
+   "src": [
+    152.66,
+    152.94
+   ],
+   "texto": "mesmo",
+   "destaque": []
+  },
+  {
+   "src": [
+    153.58,
+    154.4
+   ],
+   "texto": "mas deixa tocar",
+   "destaque": [
+    "tocar"
+   ]
+  },
+  {
+   "src": [
+    154.4,
+    155.52
+   ],
+   "texto": "porque ele percebeu",
+   "destaque": []
+  },
+  {
+   "src": [
+    162.1,
+    162.76
+   ],
+   "texto": "aí ele jogou",
+   "destaque": []
+  },
+  {
+   "src": [
+    162.76,
+    163.7
+   ],
+   "texto": "na inteligência",
+   "destaque": [
+    "inteligência"
+   ]
+  },
+  {
+   "src": [
+    163.7,
+    164.2
+   ],
+   "texto": "artificial",
+   "destaque": [
+    "artificial"
+   ]
+  },
+  {
+   "src": [
+    164.2,
+    165.0
+   ],
+   "texto": "para entender qual",
+   "destaque": []
+  },
+  {
+   "src": [
+    165.0,
+    165.56
+   ],
+   "texto": "era a diferença",
+   "destaque": []
+  },
+  {
+   "src": [
+    165.56,
+    166.94
+   ],
+   "texto": "do sucesso",
+   "destaque": []
+  },
+  {
+   "src": [
+    166.94,
+    167.48
+   ],
+   "texto": "que ele estava",
+   "destaque": []
+  },
+  {
+   "src": [
+    167.48,
+    169.14
+   ],
+   "texto": "tendo em relação",
+   "destaque": []
+  },
+  {
+   "src": [
+    169.14,
+    170.96
+   ],
+   "texto": "aos vendedores dele",
+   "destaque": []
+  },
+  {
+   "src": [
+    171.42,
+    172.08
+   ],
+   "texto": "Ele falou",
+   "destaque": []
+  },
+  {
+   "src": [
+    172.08,
+    172.78
+   ],
+   "texto": "que uma coisa",
+   "destaque": []
+  },
+  {
+   "src": [
+    172.78,
+    174.02
+   ],
+   "texto": "que estava muito",
+   "destaque": []
+  },
+  {
+   "src": [
+    174.02,
+    174.54
+   ],
+   "texto": "gritante",
+   "destaque": [
+    "gritante"
+   ]
+  },
+  {
+   "src": [
+    174.54,
+    175.12
+   ],
+   "texto": "é o tempo",
+   "destaque": []
+  },
+  {
+   "src": [
+    175.12,
+    176.14
+   ],
+   "texto": "que fica chamando",
+   "destaque": [
+    "chamando"
+   ]
+  },
+  {
+   "src": [
+    317.16,
+    317.6
+   ],
+   "texto": "Principalmente",
+   "destaque": []
+  },
+  {
+   "src": [
+    317.6,
+    317.94
+   ],
+   "texto": "para a galera",
+   "destaque": []
+  },
+  {
+   "src": [
+    317.94,
+    318.56
+   ],
+   "texto": "um pouco mais",
+   "destaque": []
+  },
+  {
+   "src": [
+    318.56,
+    319.24
+   ],
+   "texto": "velha também",
+   "destaque": []
+  },
+  {
+   "src": [
+    319.28,
+    319.98
+   ],
+   "texto": "geralmente eles",
+   "destaque": []
+  },
+  {
+   "src": [
+    319.98,
+    320.5
+   ],
+   "texto": "atendem",
+   "destaque": [
+    "atendem"
+   ]
+  }
+ ]
+}
