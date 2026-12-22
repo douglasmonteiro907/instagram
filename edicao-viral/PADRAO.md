@@ -1,0 +1,48 @@
+# Padrão de edição viral do Douglas (@eusoudouglasmonteiro)
+
+Combinado com o Douglas em 22/12/2026. Público: **médicos**. Edição de ritmo viral, mas com acabamento sofisticado: nada infantil, nada de cor chapada, nada de efeito sonoro cartunesco.
+
+## Pastas do Drive
+
+| Pasta | ID | Uso |
+|---|---|---|
+| Conteúdos sem edição | `1_DgaQcQCRISmgklunW8LLoDz6FH8jzrP` | brutos novos. Checada de hora em hora. Link aberto (leitura) para baixar arquivos grandes. |
+| Takes | `11g5aS4mupAlFK1w3edQgXUuP15yCpoWg` | b-roll para intercalar. Catálogo em `takes/catalogo.tsv`. Link aberto. |
+| Prova Social | `1PAGrryTr4jjHkGnTOdP14z_a0ARlmZZR` | prints de resultado. **Privada**: baixar só pela conexão do Drive (arquivos pequenos). Catálogo em `provas/catalogo.tsv`. |
+
+Arquivos novos nas pastas de Takes e Prova Social: olhar a imagem/frames, descrever e acrescentar no catálogo antes de usar.
+
+## Regras de edição (obrigatórias)
+
+1. **Formato**: 1080x1920, 30 fps, até ~60 s. Sem silêncios: cortar pausas acima de 0,3 s, erros, repetições e frases recomeçadas (fica a melhor versão).
+2. **Ritmo**: um corte a cada **1,5 a 2 s**. Num vídeo de uma câmera só, cada corte muda o enquadramento (aberto, médio, fechado) e alterna zoom in lento e zoom out lento dentro do plano. Punch-in rápido (zoom de ~16% em 0,28 s) nas palavras de impacto (`enfase`).
+3. **Transições**: nas emendas entre trechos, zoom-blur curto com brilho dourado sutil. Nos demais cortes, corte seco.
+4. **Gancho falado**: os primeiros 3 a 5 s são a frase mais forte do vídeo, **mesmo que esteja no meio ou no fim da gravação** (fora da ordem cronológica). Depois volta para o começo natural da fala. Não repetir o trecho do gancho mais adiante.
+5. **Gancho escrito + título fixo**: título no topo, **fixo nos primeiros 4 s**, em Playfair Display Bold, branco com a palavra-chave em dourado, rótulo pequeno em cima (ex.: "MARKETING MÉDICO"). Ele complementa o gancho falado, não repete a fala.
+6. **Legenda**: todo vídeo legendado. Blocos de 1 a 3 palavras, Montserrat ExtraBold em caixa alta, branco com palavra-chave em dourado, entrada com pop suave, sempre abaixo do rosto (~71% da altura). Corrigir os erros da transcrição (nomes, termos médicos, números).
+7. **Cor e imagem**: tratamento em todo vídeo: contraste leve, sombras um pouco frias, altas luzes quentes, curva em S suave, nitidez leve, vinheta e grão fino. Voz limpa (filtro de ruído, compressor), -14 LUFS.
+8. **Takes (b-roll)**: usar quando a fala descreve uma cena que o take mostra (paciente sendo atendido, consultório, equipe gravando, telas de resultado). Take por 2 a 4 s, tela cheia, com zoom lento. Nunca colocar take só para preencher.
+9. **Prova social**: só quando a fala cita um resultado. O número do print tem que bater com o que ele fala (ou ser coerente: "mais de 300 mil" com print de 320.000). Aparece como cartão com cantos arredondados e borda dourada fina sobre o fundo desfocado, por 2 a 4 s.
+   - **Nome sempre rabiscado** (rabisco laranja opaco, deixando só "Dr."/"Dra.").
+   - **Foto sempre coberta por emoji** (😎 🤓 😍 😁).
+   - Também esconder nomes de terceiros (secretárias, gestores), telefones, cidades, nome de grupo e links. Recortar títulos/legendas que já vieram embutidos no print.
+   - Ferramenta: `ferramentas/censurar.py`. Conferir o resultado olhando a imagem ampliada antes de usar.
+10. **Imagem de contexto** (print de notícia, imagem forte): só quando reforça o assunto e com fonte real. Nunca inventar notícia ou manchete.
+11. **Contexto sempre**: antes de colocar qualquer take, prova ou imagem, olhar o arquivo e confirmar que conversa com a frase daquele momento.
+12. **CFM**: sem promessa de resultado para paciente, sem antes/depois sensacionalista.
+
+## Fluxo de cada vídeo
+
+1. Baixar o bruto: `ferramentas/baixar.sh <id> bruto.mp4`.
+2. Transcrever: `python3 ferramentas/transcrever.py bruto.mp4 palavras.json`.
+3. Ler a transcrição inteira e decidir: tema, gancho falado (trecho mais forte), título de 4 s, onde entram takes e provas, palavras de ênfase.
+4. Montar `mapa.json` (ver `exemplo-mapa.json`), usando `ferramentas/planejar.py` para os segmentos sem silêncio e as legendas automáticas, e depois corrigir o texto das legendas à mão.
+5. Prévia rápida: `python3 ferramentas/renderizar.py mapa.json previa.mp4 --previa`. Conferir uma folha de quadros (título, legenda fora do rosto, provas sem nome/foto visível, takes com contexto, final sem corte).
+6. Render final: `python3 ferramentas/renderizar.py mapa.json reel.mp4`.
+7. Escrever a legenda do post (`legenda.txt`) no padrão de copy da conta, com CTA de comentário.
+8. Salvar em `videos/<slug>/` (reel.mp4, legenda.txt, mapa.json), registrar em `estado.json` e `fila.tsv` (status `pronto`, hora da entrega) e mandar o MP4 na conversa do Douglas.
+
+## Publicação
+
+- **Um vídeo por dia, às 19h50 (Brasília)**, no feed como Reel normal (não é Reel de teste). Horário escolhido pelos seguidores online da conta (pico entre 19h e 21h) e pelo melhor bloco de alcance (19h–24h).
+- O vídeo vai para o Douglas **pelo menos 3 horas antes**. Se ele vetar, marcar `vetado` em `fila.tsv`. Sem veto, publica no horário: `python3 ferramentas/publicar_viral.py`.

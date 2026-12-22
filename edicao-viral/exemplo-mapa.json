@@ -1,0 +1,696 @@
+{
+ "fonte": "bruto.mp4",
+ "palavras": "palavras.json",
+ "semente": 3,
+ "segmentos": [
+  [
+   33.58,
+   37.22
+  ],
+  [
+   0,
+   3.9
+  ],
+  [
+   4.02,
+   8.32
+  ],
+  [
+   8.5,
+   11.32
+  ],
+  [
+   11.42,
+   12.44
+  ],
+  [
+   12.64,
+   13.62
+  ],
+  [
+   13.8,
+   15.06
+  ],
+  [
+   15.2,
+   16.62
+  ],
+  [
+   16.74,
+   21.38
+  ],
+  [
+   21.9,
+   32.04
+  ],
+  [
+   37.62,
+   42.04
+  ],
+  [
+   42.3,
+   43.26
+  ],
+  [
+   43.56,
+   51.84
+  ]
+ ],
+ "titulo": {
+  "rotulo": "Marketing médico",
+  "linhas": [
+   "Por que seu consultório",
+   "não se paga"
+  ],
+  "destaque": [
+   "não",
+   "se",
+   "paga"
+  ],
+  "ate": 4.0
+ },
+ "legendas": [
+  {
+   "src": [
+    33.62,
+    34.24
+   ],
+   "texto": "ele trabalhou apenas",
+   "destaque": []
+  },
+  {
+   "src": [
+    34.24,
+    34.9
+   ],
+   "texto": "10 dias",
+   "destaque": [
+    "10",
+    "dias"
+   ]
+  },
+  {
+   "src": [
+    34.9,
+    35.7
+   ],
+   "texto": "e faturou mais",
+   "destaque": []
+  },
+  {
+   "src": [
+    35.7,
+    36.46
+   ],
+   "texto": "de 300 mil",
+   "destaque": [
+    "300",
+    "mil"
+   ]
+  },
+  {
+   "src": [
+    36.46,
+    37.08
+   ],
+   "texto": "reais no mês",
+   "destaque": []
+  },
+  {
+   "src": [
+    0.0,
+    1.16
+   ],
+   "texto": "Se eu colocasse",
+   "destaque": []
+  },
+  {
+   "src": [
+    1.16,
+    2.32
+   ],
+   "texto": "mais 30 pacientes",
+   "destaque": [
+    "30",
+    "pacientes"
+   ]
+  },
+  {
+   "src": [
+    2.32,
+    3.04
+   ],
+   "texto": "na sua agenda",
+   "destaque": []
+  },
+  {
+   "src": [
+    3.04,
+    3.76
+   ],
+   "texto": "no próximo mês",
+   "destaque": []
+  },
+  {
+   "src": [
+    4.08,
+    4.64
+   ],
+   "texto": "seu consultório",
+   "destaque": []
+  },
+  {
+   "src": [
+    4.64,
+    5.92
+   ],
+   "texto": "realmente daria mais",
+   "destaque": []
+  },
+  {
+   "src": [
+    5.92,
+    6.3
+   ],
+   "texto": "lucro",
+   "destaque": [
+    "lucro"
+   ]
+  },
+  {
+   "src": [
+    6.3,
+    7.26
+   ],
+   "texto": "ou você só",
+   "destaque": []
+  },
+  {
+   "src": [
+    7.26,
+    8.18
+   ],
+   "texto": "trabalharia mais?",
+   "destaque": [
+    "trabalharia"
+   ]
+  },
+  {
+   "src": [
+    8.56,
+    9.08
+   ],
+   "texto": "Pensa antes",
+   "destaque": []
+  },
+  {
+   "src": [
+    9.08,
+    9.58
+   ],
+   "texto": "de responder",
+   "destaque": []
+  },
+  {
+   "src": [
+    9.78,
+    10.08
+   ],
+   "texto": "porque eu sei",
+   "destaque": []
+  },
+  {
+   "src": [
+    10.08,
+    11.18
+   ],
+   "texto": "que parece estranho",
+   "destaque": [
+    "estranho"
+   ]
+  },
+  {
+   "src": [
+    11.48,
+    12.3
+   ],
+   "texto": "mas pensa comigo",
+   "destaque": []
+  },
+  {
+   "src": [
+    12.7,
+    13.48
+   ],
+   "texto": "o paciente chega",
+   "destaque": []
+  },
+  {
+   "src": [
+    13.86,
+    14.36
+   ],
+   "texto": "você resolve",
+   "destaque": []
+  },
+  {
+   "src": [
+    14.36,
+    14.92
+   ],
+   "texto": "a queixa dele",
+   "destaque": []
+  },
+  {
+   "src": [
+    15.26,
+    15.74
+   ],
+   "texto": "ele paga",
+   "destaque": [
+    "paga"
+   ]
+  },
+  {
+   "src": [
+    15.74,
+    16.48
+   ],
+   "texto": "e vai embora",
+   "destaque": []
+  },
+  {
+   "src": [
+    16.8,
+    17.3
+   ],
+   "texto": "No mês seguinte",
+   "destaque": []
+  },
+  {
+   "src": [
+    17.3,
+    17.9
+   ],
+   "texto": "você precisa",
+   "destaque": []
+  },
+  {
+   "src": [
+    17.9,
+    18.52
+   ],
+   "texto": "de um novo",
+   "destaque": []
+  },
+  {
+   "src": [
+    18.52,
+    19.7
+   ],
+   "texto": "paciente para pagar",
+   "destaque": []
+  },
+  {
+   "src": [
+    19.7,
+    20.18
+   ],
+   "texto": "as contas",
+   "destaque": [
+    "contas"
+   ]
+  },
+  {
+   "src": [
+    20.18,
+    21.24
+   ],
+   "texto": "e assim vai",
+   "destaque": []
+  },
+  {
+   "src": [
+    21.96,
+    22.62
+   ],
+   "texto": "É por isso",
+   "destaque": []
+  },
+  {
+   "src": [
+    22.62,
+    22.94
+   ],
+   "texto": "que",
+   "destaque": []
+  },
+  {
+   "src": [
+    22.94,
+    23.92
+   ],
+   "texto": "tanto médico",
+   "destaque": []
+  },
+  {
+   "src": [
+    23.92,
+    24.86
+   ],
+   "texto": "trabalha muito",
+   "destaque": []
+  },
+  {
+   "src": [
+    24.86,
+    25.18
+   ],
+   "texto": "e sente",
+   "destaque": []
+  },
+  {
+   "src": [
+    25.18,
+    25.82
+   ],
+   "texto": "que o consultório",
+   "destaque": []
+  },
+  {
+   "src": [
+    25.82,
+    26.48
+   ],
+   "texto": "não se paga",
+   "destaque": [
+    "não",
+    "paga"
+   ]
+  },
+  {
+   "src": [
+    26.48,
+    27.34
+   ],
+   "texto": "e eu acabei",
+   "destaque": []
+  },
+  {
+   "src": [
+    27.34,
+    27.74
+   ],
+   "texto": "de gravar",
+   "destaque": []
+  },
+  {
+   "src": [
+    27.74,
+    28.68
+   ],
+   "texto": "uma aula gratuita",
+   "destaque": [
+    "aula",
+    "gratuita"
+   ]
+  },
+  {
+   "src": [
+    28.68,
+    28.92
+   ],
+   "texto": "que vai",
+   "destaque": []
+  },
+  {
+   "src": [
+    28.92,
+    30.4
+   ],
+   "texto": "te mostrar como",
+   "destaque": []
+  },
+  {
+   "src": [
+    30.4,
+    31.44
+   ],
+   "texto": "resolver esse",
+   "destaque": []
+  },
+  {
+   "src": [
+    31.44,
+    31.9
+   ],
+   "texto": "problema",
+   "destaque": [
+    "problema"
+   ]
+  },
+  {
+   "src": [
+    37.68,
+    38.3
+   ],
+   "texto": "Esse outro médico",
+   "destaque": []
+  },
+  {
+   "src": [
+    38.3,
+    38.72
+   ],
+   "texto": "aqui também",
+   "destaque": []
+  },
+  {
+   "src": [
+    38.92,
+    39.78
+   ],
+   "texto": "ele fez mais",
+   "destaque": []
+  },
+  {
+   "src": [
+    39.78,
+    40.64
+   ],
+   "texto": "de 170 mil",
+   "destaque": [
+    "170",
+    "mil"
+   ]
+  },
+  {
+   "src": [
+    40.64,
+    41.0
+   ],
+   "texto": "reais",
+   "destaque": []
+  },
+  {
+   "src": [
+    41.0,
+    41.62
+   ],
+   "texto": "em um único",
+   "destaque": []
+  },
+  {
+   "src": [
+    41.62,
+    41.9
+   ],
+   "texto": "mês",
+   "destaque": []
+  },
+  {
+   "src": [
+    42.36,
+    42.7
+   ],
+   "texto": "mas tem",
+   "destaque": []
+  },
+  {
+   "src": [
+    42.7,
+    43.12
+   ],
+   "texto": "um problema",
+   "destaque": [
+    "problema"
+   ]
+  },
+  {
+   "src": [
+    43.62,
+    44.46
+   ],
+   "texto": "Essa aula não",
+   "destaque": [
+    "aula",
+    "não"
+   ]
+  },
+  {
+   "src": [
+    44.46,
+    44.9
+   ],
+   "texto": "vai ficar",
+   "destaque": []
+  },
+  {
+   "src": [
+    44.9,
+    45.48
+   ],
+   "texto": "no ar muito",
+   "destaque": []
+  },
+  {
+   "src": [
+    45.48,
+    45.8
+   ],
+   "texto": "tempo",
+   "destaque": []
+  },
+  {
+   "src": [
+    45.96,
+    46.58
+   ],
+   "texto": "então clica",
+   "destaque": []
+  },
+  {
+   "src": [
+    46.58,
+    47.02
+   ],
+   "texto": "no link",
+   "destaque": []
+  },
+  {
+   "src": [
+    47.24,
+    47.6
+   ],
+   "texto": "preenche",
+   "destaque": []
+  },
+  {
+   "src": [
+    47.6,
+    48.1
+   ],
+   "texto": "as informações",
+   "destaque": []
+  },
+  {
+   "src": [
+    48.1,
+    48.92
+   ],
+   "texto": "que eu vou",
+   "destaque": []
+  },
+  {
+   "src": [
+    48.92,
+    49.24
+   ],
+   "texto": "te enviar",
+   "destaque": []
+  },
+  {
+   "src": [
+    49.24,
+    49.48
+   ],
+   "texto": "o link",
+   "destaque": []
+  },
+  {
+   "src": [
+    49.48,
+    49.84
+   ],
+   "texto": "da aula",
+   "destaque": [
+    "aula"
+   ]
+  },
+  {
+   "src": [
+    49.84,
+    50.88
+   ],
+   "texto": "que vai destravar",
+   "destaque": [
+    "destravar"
+   ]
+  },
+  {
+   "src": [
+    50.88,
+    51.7
+   ],
+   "texto": "o seu consultório",
+   "destaque": []
+  }
+ ],
+ "enfase": [
+  5.92,
+  7.26,
+  10.42,
+  25.82,
+  42.8,
+  50.2
+ ],
+ "overlays": [
+  {
+   "tipo": "prova",
+   "arquivo": "1SA9.png",
+   "src": [
+    34.06,
+    37.08
+   ],
+   "y": 0.4
+  },
+  {
+   "tipo": "take",
+   "arquivo": "take22.mov",
+   "src": [
+    12.7,
+    16.48
+   ],
+   "take_ini": 2.0
+  },
+  {
+   "tipo": "take",
+   "arquivo": "take57.mov",
+   "src": [
+    23.36,
+    26.48
+   ],
+   "take_ini": 3.0
+  },
+  {
+   "tipo": "prova",
+   "arquivo": "1y9X.png",
+   "src": [
+    38.92,
+    41.9
+   ],
+   "y": 0.4,
+   "largura": 860
+  }
+ ]
+}
