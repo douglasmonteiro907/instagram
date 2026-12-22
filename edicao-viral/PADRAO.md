@@ -55,3 +55,7 @@ Arquivos novos nas pastas de Takes e Prova Social: olhar a imagem/frames, descre
 ## Brutos antigos (backlog)
 
 Os brutos que já estavam na pasta em 22/12 estão em `estado.json` como `pendente`: editar um por checagem, do mais antigo para o mais novo, depois de qualquer vídeo novo. Muitos são roteiros de anúncio: no orgânico, tirar o "clica no link"/"preenche as informações" e terminar com o CTA de marcar/enviar para um colega, sem prometer aula que não existe no post. Se o bruto for duplicado (mesmo conteúdo de outro já editado), marcar `duplicado` e pular.
+
+## Aprovações de 22/12 (tarde)
+- Aprovado: contagem-regressiva-da-vida (vídeo pessoal, pai e filho, reflexão).
+- Reprovados: dinheiro-quem-nao-agendou, dobrar-faturamento-sem-trabalhar, paciente-nao-fecha-tratamento (roteiros "Prazer, meu nome é Douglas..." com processo de venda/WhatsApp/oferta e CTA "me segue").
