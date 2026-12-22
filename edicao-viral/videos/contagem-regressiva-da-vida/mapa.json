@@ -1,0 +1,670 @@
+{
+ "fonte": "drive 1c0ijku9s2TGPM0O4z4WAN3MMSzmyUgIY (4C32DBFB.MP4)",
+ "palavras": "palavras.json",
+ "semente": 53,
+ "segmentos": [
+  [
+   14.06,
+   20.26
+  ],
+  [
+   0,
+   13.56
+  ],
+  [
+   20.38,
+   37.92
+  ],
+  [
+   61.08,
+   69.28
+  ]
+ ],
+ "titulo": {
+  "rotulo": "Pai e filho",
+  "linhas": [
+   "A contagem regressiva",
+   "da vida"
+  ],
+  "destaque": [
+   "contagem",
+   "regressiva"
+  ],
+  "ate": 4.0
+ },
+ "enfase": [
+  17.0,
+  19.1,
+  8.7,
+  27.6,
+  31.7,
+  37.1,
+  68.4
+ ],
+ "overlays": [],
+ "legendas": [
+  {
+   "src": [
+    14.12,
+    15.12
+   ],
+   "texto": "Hoje meu pai",
+   "destaque": [
+    "pai"
+   ]
+  },
+  {
+   "src": [
+    15.12,
+    15.94
+   ],
+   "texto": "tem 55 anos",
+   "destaque": [
+    "55"
+   ]
+  },
+  {
+   "src": [
+    16.08,
+    16.42
+   ],
+   "texto": "e ele não",
+   "destaque": []
+  },
+  {
+   "src": [
+    16.42,
+    17.46
+   ],
+   "texto": "tem mais 55",
+   "destaque": [
+    "55"
+   ]
+  },
+  {
+   "src": [
+    17.46,
+    18.2
+   ],
+   "texto": "anos pela frente",
+   "destaque": []
+  },
+  {
+   "src": [
+    18.26,
+    18.74
+   ],
+   "texto": "então ele entrou",
+   "destaque": []
+  },
+  {
+   "src": [
+    18.74,
+    19.08
+   ],
+   "texto": "na contagem",
+   "destaque": [
+    "contagem"
+   ]
+  },
+  {
+   "src": [
+    19.08,
+    19.88
+   ],
+   "texto": "regressiva da vida",
+   "destaque": [
+    "regressiva"
+   ]
+  },
+  {
+   "src": [
+    19.88,
+    20.12
+   ],
+   "texto": "dele",
+   "destaque": []
+  },
+  {
+   "src": [
+    0.0,
+    0.72
+   ],
+   "texto": "É impressionante",
+   "destaque": []
+  },
+  {
+   "src": [
+    0.72,
+    1.48
+   ],
+   "texto": "como uma simples",
+   "destaque": []
+  },
+  {
+   "src": [
+    1.48,
+    2.2
+   ],
+   "texto": "ida ao barbeiro",
+   "destaque": []
+  },
+  {
+   "src": [
+    2.2,
+    2.44
+   ],
+   "texto": "virou",
+   "destaque": []
+  },
+  {
+   "src": [
+    2.44,
+    2.82
+   ],
+   "texto": "um dos melhores",
+   "destaque": []
+  },
+  {
+   "src": [
+    2.82,
+    3.14
+   ],
+   "texto": "momentos",
+   "destaque": [
+    "momentos"
+   ]
+  },
+  {
+   "src": [
+    3.14,
+    3.5
+   ],
+   "texto": "que eu posso",
+   "destaque": []
+  },
+  {
+   "src": [
+    3.5,
+    4.0
+   ],
+   "texto": "ter com meu filho",
+   "destaque": [
+    "filho"
+   ]
+  },
+  {
+   "src": [
+    4.0,
+    4.56
+   ],
+   "texto": "de 12 anos",
+   "destaque": []
+  },
+  {
+   "src": [
+    4.94,
+    5.16
+   ],
+   "texto": "E ele já",
+   "destaque": []
+  },
+  {
+   "src": [
+    5.16,
+    5.78
+   ],
+   "texto": "verbalizou isso",
+   "destaque": []
+  },
+  {
+   "src": [
+    5.98,
+    6.52
+   ],
+   "texto": "que o momento",
+   "destaque": []
+  },
+  {
+   "src": [
+    6.52,
+    6.72
+   ],
+   "texto": "que a gente",
+   "destaque": []
+  },
+  {
+   "src": [
+    6.72,
+    6.88
+   ],
+   "texto": "vai",
+   "destaque": []
+  },
+  {
+   "src": [
+    6.88,
+    7.58
+   ],
+   "texto": "para a barbearia",
+   "destaque": [
+    "barbearia"
+   ]
+  },
+  {
+   "src": [
+    7.58,
+    8.16
+   ],
+   "texto": "é o nosso",
+   "destaque": []
+  },
+  {
+   "src": [
+    8.16,
+    8.88
+   ],
+   "texto": "momento de pai",
+   "destaque": [
+    "pai"
+   ]
+  },
+  {
+   "src": [
+    8.88,
+    9.12
+   ],
+   "texto": "e filho",
+   "destaque": [
+    "filho"
+   ]
+  },
+  {
+   "src": [
+    9.38,
+    10.0
+   ],
+   "texto": "Eu sempre tento",
+   "destaque": []
+  },
+  {
+   "src": [
+    10.0,
+    10.6
+   ],
+   "texto": "ensinar algo",
+   "destaque": []
+  },
+  {
+   "src": [
+    10.6,
+    10.96
+   ],
+   "texto": "para ele",
+   "destaque": []
+  },
+  {
+   "src": [
+    11.06,
+    11.52
+   ],
+   "texto": "que dessa vez",
+   "destaque": []
+  },
+  {
+   "src": [
+    11.52,
+    12.02
+   ],
+   "texto": "eu falei sobre",
+   "destaque": []
+  },
+  {
+   "src": [
+    12.02,
+    12.46
+   ],
+   "texto": "a contagem",
+   "destaque": [
+    "contagem"
+   ]
+  },
+  {
+   "src": [
+    12.46,
+    13.42
+   ],
+   "texto": "regressiva da vida",
+   "destaque": [
+    "regressiva"
+   ]
+  },
+  {
+   "src": [
+    20.56,
+    21.3
+   ],
+   "texto": "que os momentos",
+   "destaque": [
+    "momentos"
+   ]
+  },
+  {
+   "src": [
+    21.3,
+    21.98
+   ],
+   "texto": "importantes",
+   "destaque": []
+  },
+  {
+   "src": [
+    21.98,
+    22.38
+   ],
+   "texto": "que a gente",
+   "destaque": []
+  },
+  {
+   "src": [
+    22.38,
+    22.68
+   ],
+   "texto": "tem",
+   "destaque": []
+  },
+  {
+   "src": [
+    22.68,
+    23.48
+   ],
+   "texto": "com as pessoas",
+   "destaque": []
+  },
+  {
+   "src": [
+    23.82,
+    24.6
+   ],
+   "texto": "os momentos simples",
+   "destaque": [
+    "momentos"
+   ]
+  },
+  {
+   "src": [
+    24.74,
+    25.44
+   ],
+   "texto": "pequenos",
+   "destaque": [
+    "pequenos"
+   ]
+  },
+  {
+   "src": [
+    25.76,
+    26.1
+   ],
+   "texto": "podem ser",
+   "destaque": []
+  },
+  {
+   "src": [
+    26.1,
+    26.72
+   ],
+   "texto": "o último momento",
+   "destaque": [
+    "último"
+   ]
+  },
+  {
+   "src": [
+    26.72,
+    27.4
+   ],
+   "texto": "Pode ser",
+   "destaque": []
+  },
+  {
+   "src": [
+    27.4,
+    28.02
+   ],
+   "texto": "o último abraço",
+   "destaque": [
+    "último",
+    "abraço"
+   ]
+  },
+  {
+   "src": [
+    28.14,
+    28.72
+   ],
+   "texto": "a última conversa",
+   "destaque": []
+  },
+  {
+   "src": [
+    28.78,
+    29.34
+   ],
+   "texto": "o último beijo",
+   "destaque": [
+    "último",
+    "beijo"
+   ]
+  },
+  {
+   "src": [
+    30.5,
+    31.42
+   ],
+   "texto": "para a gente",
+   "destaque": []
+  },
+  {
+   "src": [
+    31.42,
+    31.94
+   ],
+   "texto": "dar valor",
+   "destaque": [
+    "valor"
+   ]
+  },
+  {
+   "src": [
+    31.94,
+    32.54
+   ],
+   "texto": "a isso",
+   "destaque": []
+  },
+  {
+   "src": [
+    32.92,
+    33.22
+   ],
+   "texto": "E eu passo",
+   "destaque": []
+  },
+  {
+   "src": [
+    33.22,
+    33.58
+   ],
+   "texto": "muito tempo",
+   "destaque": []
+  },
+  {
+   "src": [
+    33.58,
+    34.1
+   ],
+   "texto": "trabalhando",
+   "destaque": []
+  },
+  {
+   "src": [
+    34.3,
+    34.9
+   ],
+   "texto": "mas eu tento",
+   "destaque": []
+  },
+  {
+   "src": [
+    35.18,
+    35.3
+   ],
+   "texto": "de todas",
+   "destaque": []
+  },
+  {
+   "src": [
+    35.3,
+    35.68
+   ],
+   "texto": "as minhas",
+   "destaque": []
+  },
+  {
+   "src": [
+    35.68,
+    35.92
+   ],
+   "texto": "sextas-feiras",
+   "destaque": []
+  },
+  {
+   "src": [
+    36.28,
+    36.88
+   ],
+   "texto": "sábado e domingo",
+   "destaque": []
+  },
+  {
+   "src": [
+    37.02,
+    37.36
+   ],
+   "texto": "estar presente",
+   "destaque": [
+    "presente"
+   ]
+  },
+  {
+   "src": [
+    37.36,
+    37.78
+   ],
+   "texto": "com eles",
+   "destaque": []
+  },
+  {
+   "src": [
+    61.14,
+    61.78
+   ],
+   "texto": "Foi uma conversa",
+   "destaque": []
+  },
+  {
+   "src": [
+    61.78,
+    62.54
+   ],
+   "texto": "não muito agradável",
+   "destaque": []
+  },
+  {
+   "src": [
+    62.64,
+    62.94
+   ],
+   "texto": "por ele ter",
+   "destaque": []
+  },
+  {
+   "src": [
+    62.94,
+    63.64
+   ],
+   "texto": "apenas 12 anos",
+   "destaque": []
+  },
+  {
+   "src": [
+    63.64,
+    64.16
+   ],
+   "texto": "e ficou bem",
+   "destaque": []
+  },
+  {
+   "src": [
+    64.16,
+    64.8
+   ],
+   "texto": "pensativo",
+   "destaque": []
+  },
+  {
+   "src": [
+    65.1,
+    65.44
+   ],
+   "texto": "mas eu tenho",
+   "destaque": []
+  },
+  {
+   "src": [
+    65.44,
+    65.98
+   ],
+   "texto": "certeza",
+   "destaque": []
+  },
+  {
+   "src": [
+    65.98,
+    66.9
+   ],
+   "texto": "que ele vai",
+   "destaque": []
+  },
+  {
+   "src": [
+    66.9,
+    67.46
+   ],
+   "texto": "passar a dar",
+   "destaque": []
+  },
+  {
+   "src": [
+    67.46,
+    68.34
+   ],
+   "texto": "mais valor aos",
+   "destaque": [
+    "valor"
+   ]
+  },
+  {
+   "src": [
+    68.34,
+    69.14
+   ],
+   "texto": "pequenos momentos",
+   "destaque": [
+    "pequenos",
+    "momentos"
+   ]
+  }
+ ]
+}
