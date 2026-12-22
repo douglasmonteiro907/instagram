@@ -44,6 +44,7 @@ Arquivos novos nas pastas de Takes e Prova Social: olhar a imagem/frames, descre
 8. Salvar em `videos/<slug>/` (reel.mp4, legenda.txt, mapa.json), registrar em `estado.json` e `fila.tsv` (status `pronto`, hora da entrega) e mandar o MP4 na conversa do Douglas.
 
 ## Publicação
+- Dias sem post (pedido do Douglas em 22/12): 24/12, 25/12, 31/12 e 01/01. O publicar_viral.py pula esses dias e o vídeo da vez sai no próximo dia liberado.
 
 - **Um vídeo por dia, às 19h50 (Brasília)**, no feed como Reel normal (não é Reel de teste). Horário escolhido pelos seguidores online da conta (pico entre 19h e 21h) e pelo melhor bloco de alcance (19h–24h).
 - O vídeo vai para o Douglas **pelo menos 3 horas antes**. Se ele vetar, marcar `vetado` em `fila.tsv`. Sem veto, publica no horário: `python3 ferramentas/publicar_viral.py`.

@@ -12,6 +12,9 @@ T = os.environ["INSTAGRAM_ACCESS_TOKEN"]; H = {"Authorization": "Bearer " + T}
 BRANCH = os.environ.get("VIRAL_BRANCH") or subprocess.run(["git", "-C", str(BASE), "rev-parse", "--abbrev-ref", "HEAD"], capture_output=True, text=True).stdout.strip()
 RAW = f"https://raw.githubusercontent.com/douglasmonteiro907/instagram/{BRANCH}/edicao-viral/videos"
 
+# Douglas (22/12/2026): não postar em 24/12, 25/12, 31/12 e 01/01
+SEM_POST = {"12-24", "12-25", "12-31", "01-01"}
+
 def api(method, path, params=None):
     data = urllib.parse.urlencode(params or {}).encode() if method == "POST" else None
     url = G + path + ("" if method == "POST" or not params else "?" + urllib.parse.urlencode(params))
@@ -25,6 +28,9 @@ def fila():
 def main():
     dry = "--dry-run" in sys.argv; args = [a for a in sys.argv[1:] if not a.startswith("--")]
     agora = datetime.datetime.now(datetime.timezone.utc)
+    hoje = (agora - datetime.timedelta(hours=3)).strftime("%m-%d")  # dia em Brasília
+    if not args and hoje in SEM_POST:
+        print(f"SEM POST HOJE ({hoje} está em SEM_POST): o vídeo da fila fica para o próximo dia liberado"); return
     linhas = fila()
     if args: alvo = next(l for l in linhas if l[0] == args[0])
     else:
