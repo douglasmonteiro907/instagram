@@ -48,15 +48,17 @@ def montar_base(fonte_video, segs, pasta):
     chave = json.dumps([str(fonte_video), segs])
     if (pasta / "base.key").exists() and (pasta / "base.key").read_text() == chave and (pasta / "voz.wav").exists():
         return pasta / "base.mp4"
-    parts, labels = [], []
+    parts, labels, entradas = [], [], []
     for i, (a, b) in enumerate(segs):
         d = b - a
-        parts.append(f"[0:v]trim={a:.3f}:{b:.3f},setpts=PTS-STARTPTS[v{i}];"
-                     f"[0:a]atrim={a:.3f}:{b:.3f},asetpts=PTS-STARTPTS,afade=t=in:d=0.012,afade=t=out:st={max(0,d-0.015):.3f}:d=0.015[a{i}];")
+        # uma entrada por trecho (-ss/-t): trechos fora de ordem ou repetidos não acumulam quadros na memória
+        entradas += ["-ss", f"{a:.3f}", "-t", f"{d:.3f}", "-i", str(fonte_video)]
+        parts.append(f"[{i}:v]setpts=PTS-STARTPTS[v{i}];"
+                     f"[{i}:a]asetpts=PTS-STARTPTS,afade=t=in:d=0.012,afade=t=out:st={max(0,d-0.015):.3f}:d=0.015[a{i}];")
         labels.append(f"[v{i}][a{i}]")
     fc = "".join(parts) + "".join(labels) + f"concat=n={len(segs)}:v=1:a=1[vc][ac];[vc]{GRADE}[vo];[ac]{VOZ}[ao]"
     base = pasta / "base.mp4"
-    run(["ffmpeg", "-y", "-v", "error", "-i", str(fonte_video), "-filter_complex", fc, "-map", "[vo]", "-map", "[ao]",
+    run(["ffmpeg", "-y", "-v", "error", *entradas, "-filter_complex", fc, "-map", "[vo]", "-map", "[ao]",
          "-c:v", "libx264", "-crf", "16", "-preset", "veryfast", "-pix_fmt", "yuv420p", "-c:a", "pcm_s16le", str(base)])
     run(["ffmpeg", "-y", "-v", "error", "-i", str(base), "-vn", "-ac", "2", "-ar", "48000", str(pasta / "voz.wav")])
     (pasta / "base.key").write_text(chave)
@@ -205,7 +207,7 @@ def main():
     f_leg = fonte("Montserrat.ttf", 66, "ExtraBold")
     legs = []
     for L in mapa.get("legendas", []):
-        a, b = tempo.out(L["src"][0]), tempo.out(L["src"][1])
+        a, b = L["out"] if L.get("out") else (tempo.out(L["src"][0]), tempo.out(L["src"][1]))  # "out": tempos do vídeo final (trecho repetido)
         if a is None or b is None: continue
         dest = {d.lower().strip(".,!?") for d in L.get("destaque", [])}
         ws = [(w.upper(), OURO if w.lower().strip(".,!?") in dest else BRANCO) for w in L["texto"].split()]
