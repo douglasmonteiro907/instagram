@@ -1,0 +1,362 @@
+{
+ "fonte": "drive 1-ppE8sqrP8hN_F4nxZgyV-MDbcQBxPPX (IMG_1051.MOV)",
+ "palavras": "palavras.json",
+ "semente": 11,
+ "segmentos": [
+  [
+   1.72,
+   5.54
+  ],
+  [
+   5.56,
+   8.46
+  ],
+  [
+   9.76,
+   10.79
+  ],
+  [
+   10.79,
+   11.4
+  ],
+  [
+   11.66,
+   16.04
+  ],
+  [
+   16.62,
+   19.16
+  ],
+  [
+   26.9,
+   29.08
+  ],
+  [
+   30.78,
+   31.54
+  ],
+  [
+   32.08,
+   34.04
+  ],
+  [
+   34.92,
+   38.22
+  ]
+ ],
+ "titulo": {
+  "rotulo": "Empreender na saúde",
+  "linhas": [
+   "Clínica não",
+   "é brinquedo"
+  ],
+  "destaque": [
+   "brinquedo"
+  ],
+  "ate": 4.0
+ },
+ "enfase": [
+  6.02,
+  7.68,
+  10.04,
+  13.28,
+  18.34,
+  27.76,
+  36.3
+ ],
+ "overlays": [
+  {
+   "tipo": "prova",
+   "arquivo": "prova 1eBMwwH5PGg1oVzDduu_vAIKJq_hz2kGy",
+   "src": [
+    9.82,
+    11.26
+   ],
+   "y": 0.4,
+   "largura": 860,
+   "rotulo": "Meta batida"
+  },
+  {
+   "tipo": "prova",
+   "arquivo": "prova 1lPdzk2aNHowF90_-uDpbeV3mP0LOkkS6",
+   "src": [
+    17.18,
+    19.02
+   ],
+   "y": 0.42,
+   "largura": 900
+  }
+ ],
+ "legendas": [
+  {
+   "src": [
+    1.78,
+    2.7
+   ],
+   "texto": "abrir clínica sem",
+   "destaque": []
+  },
+  {
+   "src": [
+    2.7,
+    3.44
+   ],
+   "texto": "ser médico",
+   "destaque": []
+  },
+  {
+   "src": [
+    3.44,
+    4.74
+   ],
+   "texto": "é igual postar",
+   "destaque": []
+  },
+  {
+   "src": [
+    4.74,
+    5.4
+   ],
+   "texto": "no tigrinho",
+   "destaque": [
+    "tigrinho"
+   ]
+  },
+  {
+   "src": [
+    5.62,
+    6.02
+   ],
+   "texto": "Tem que ter",
+   "destaque": []
+  },
+  {
+   "src": [
+    6.02,
+    6.52
+   ],
+   "texto": "estômago",
+   "destaque": [
+    "estômago"
+   ]
+  },
+  {
+   "src": [
+    6.66,
+    6.7
+   ],
+   "texto": "hein?",
+   "destaque": []
+  },
+  {
+   "src": [
+    6.86,
+    7.34
+   ],
+   "texto": "Tem que gostar",
+   "destaque": []
+  },
+  {
+   "src": [
+    7.34,
+    8.32
+   ],
+   "texto": "muito de adrenalina",
+   "destaque": [
+    "adrenalina"
+   ]
+  },
+  {
+   "src": [
+    9.82,
+    10.46
+   ],
+   "texto": "O time bateu",
+   "destaque": []
+  },
+  {
+   "src": [
+    10.46,
+    10.74
+   ],
+   "texto": "meta",
+   "destaque": [
+    "meta"
+   ]
+  },
+  {
+   "src": [
+    10.82,
+    11.26
+   ],
+   "texto": "mas olha",
+   "destaque": []
+  },
+  {
+   "src": [
+    11.72,
+    12.28
+   ],
+   "texto": "eleição",
+   "destaque": []
+  },
+  {
+   "src": [
+    12.5,
+    13.12
+   ],
+   "texto": "custo de anúncio",
+   "destaque": []
+  },
+  {
+   "src": [
+    13.12,
+    13.9
+   ],
+   "texto": "nas alturas",
+   "destaque": [
+    "alturas"
+   ]
+  },
+  {
+   "src": [
+    14.18,
+    14.82
+   ],
+   "texto": "feriado",
+   "destaque": []
+  },
+  {
+   "src": [
+    15.02,
+    15.9
+   ],
+   "texto": "caos no Rio",
+   "destaque": []
+  },
+  {
+   "src": [
+    16.68,
+    17.66
+   ],
+   "texto": "Médico fechando",
+   "destaque": []
+  },
+  {
+   "src": [
+    17.66,
+    18.34
+   ],
+   "texto": "a agenda igual",
+   "destaque": []
+  },
+  {
+   "src": [
+    18.34,
+    19.02
+   ],
+   "texto": "capim",
+   "destaque": [
+    "capim"
+   ]
+  },
+  {
+   "src": [
+    26.96,
+    28.28
+   ],
+   "texto": "não é brinquedo",
+   "destaque": [
+    "brinquedo"
+   ]
+  },
+  {
+   "src": [
+    28.4,
+    28.58
+   ],
+   "texto": "não",
+   "destaque": []
+  },
+  {
+   "src": [
+    28.82,
+    28.94
+   ],
+   "texto": "cara",
+   "destaque": []
+  },
+  {
+   "src": [
+    30.84,
+    31.4
+   ],
+   "texto": "fora",
+   "destaque": []
+  },
+  {
+   "src": [
+    32.14,
+    33.06
+   ],
+   "texto": "as outras coisinhas",
+   "destaque": []
+  },
+  {
+   "src": [
+    33.06,
+    33.64
+   ],
+   "texto": "do Brasil",
+   "destaque": [
+    "Brasil"
+   ]
+  },
+  {
+   "src": [
+    33.78,
+    33.9
+   ],
+   "texto": "né?",
+   "destaque": []
+  },
+  {
+   "src": [
+    34.98,
+    35.46
+   ],
+   "texto": "tem que ter",
+   "destaque": []
+  },
+  {
+   "src": [
+    35.46,
+    36.08
+   ],
+   "texto": "estômago",
+   "destaque": [
+    "estômago"
+   ]
+  },
+  {
+   "src": [
+    36.1,
+    37.1
+   ],
+   "texto": "pra empreender",
+   "destaque": [
+    "empreender"
+   ]
+  },
+  {
+   "src": [
+    37.1,
+    38.08
+   ],
+   "texto": "no Brasil",
+   "destaque": [
+    "Brasil"
+   ]
+  }
+ ]
+}
