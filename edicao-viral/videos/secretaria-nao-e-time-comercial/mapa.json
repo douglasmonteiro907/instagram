@@ -1,0 +1,434 @@
+{
+ "fonte": "drive 1yetEQ5E872PqTUz15AgSDJaaNLLNYRsX (IMG_3647.MOV)",
+ "palavras": "palavras.json",
+ "semente": 61,
+ "segmentos": [
+  [
+   0,
+   5.78
+  ],
+  [
+   17.72,
+   24.84
+  ],
+  [
+   30.74,
+   36.56
+  ],
+  [
+   38.04,
+   45.1
+  ],
+  [
+   94.9,
+   100.54
+  ],
+  [
+   102.66,
+   108.68
+  ],
+  [
+   109.04,
+   114.8
+  ],
+  [
+   116.58,
+   118.54
+  ]
+ ],
+ "titulo": {
+  "rotulo": "Time comercial",
+  "linhas": [
+   "Secretária que faz follow-up",
+   "não é time comercial"
+  ],
+  "destaque": [
+   "não",
+   "é"
+  ],
+  "ate": 4.0
+ },
+ "enfase": [
+  2.36,
+  18.42,
+  24.12,
+  39.38,
+  43.66,
+  98.02,
+  108.06,
+  110.0
+ ],
+ "overlays": [],
+ "legendas": [
+  {
+   "src": [
+    0.0,
+    1.04
+   ],
+   "texto": "Tem muito médico",
+   "destaque": []
+  },
+  {
+   "src": [
+    1.04,
+    1.7
+   ],
+   "texto": "que acha",
+   "destaque": []
+  },
+  {
+   "src": [
+    1.7,
+    2.06
+   ],
+   "texto": "que tem",
+   "destaque": []
+  },
+  {
+   "src": [
+    2.06,
+    2.94
+   ],
+   "texto": "um time comercial",
+   "destaque": [
+    "time",
+    "comercial"
+   ]
+  },
+  {
+   "src": [
+    2.94,
+    4.04
+   ],
+   "texto": "só porque tem",
+   "destaque": []
+  },
+  {
+   "src": [
+    4.04,
+    4.74
+   ],
+   "texto": "uma secretária",
+   "destaque": []
+  },
+  {
+   "src": [
+    4.74,
+    5.64
+   ],
+   "texto": "que faz follow-up",
+   "destaque": [
+    "follow-up"
+   ]
+  },
+  {
+   "src": [
+    17.9,
+    18.94
+   ],
+   "texto": "mais de 95%",
+   "destaque": [
+    "95%"
+   ]
+  },
+  {
+   "src": [
+    18.94,
+    19.98
+   ],
+   "texto": "das pessoas",
+   "destaque": []
+  },
+  {
+   "src": [
+    19.98,
+    21.22
+   ],
+   "texto": "não agendam consulta",
+   "destaque": []
+  },
+  {
+   "src": [
+    21.22,
+    22.14
+   ],
+   "texto": "no primeiro contato",
+   "destaque": []
+  },
+  {
+   "src": [
+    22.64,
+    23.74
+   ],
+   "texto": "follow-up já",
+   "destaque": [
+    "follow-up"
+   ]
+  },
+  {
+   "src": [
+    23.74,
+    24.7
+   ],
+   "texto": "se tornou obrigação",
+   "destaque": [
+    "obrigação"
+   ]
+  },
+  {
+   "src": [
+    30.96,
+    31.46
+   ],
+   "texto": "O que",
+   "destaque": []
+  },
+  {
+   "src": [
+    31.46,
+    32.4
+   ],
+   "texto": "é um time",
+   "destaque": [
+    "time"
+   ]
+  },
+  {
+   "src": [
+    32.4,
+    32.96
+   ],
+   "texto": "comercial?",
+   "destaque": [
+    "comercial?"
+   ]
+  },
+  {
+   "src": [
+    33.14,
+    33.82
+   ],
+   "texto": "Quando você tem",
+   "destaque": []
+  },
+  {
+   "src": [
+    33.82,
+    34.72
+   ],
+   "texto": "uma secretária",
+   "destaque": []
+  },
+  {
+   "src": [
+    34.72,
+    36.42
+   ],
+   "texto": "que vende consulta",
+   "destaque": [
+    "vende"
+   ]
+  },
+  {
+   "src": [
+    38.1,
+    39.16
+   ],
+   "texto": "ou tem",
+   "destaque": []
+  },
+  {
+   "src": [
+    39.16,
+    40.68
+   ],
+   "texto": "um vendedor dentro",
+   "destaque": [
+    "vendedor"
+   ]
+  },
+  {
+   "src": [
+    40.68,
+    41.6
+   ],
+   "texto": "da tua clínica",
+   "destaque": []
+  },
+  {
+   "src": [
+    41.8,
+    42.7
+   ],
+   "texto": "que transforma",
+   "destaque": []
+  },
+  {
+   "src": [
+    42.7,
+    44.16
+   ],
+   "texto": "consultas em planos",
+   "destaque": [
+    "planos"
+   ]
+  },
+  {
+   "src": [
+    44.16,
+    44.96
+   ],
+   "texto": "de acompanhamento",
+   "destaque": []
+  },
+  {
+   "src": [
+    94.94,
+    96.26
+   ],
+   "texto": "médico que tem",
+   "destaque": []
+  },
+  {
+   "src": [
+    96.26,
+    97.74
+   ],
+   "texto": "time comercial vai",
+   "destaque": [
+    "time",
+    "comercial"
+   ]
+  },
+  {
+   "src": [
+    97.74,
+    99.44
+   ],
+   "texto": "fazer grana",
+   "destaque": [
+    "grana"
+   ]
+  },
+  {
+   "src": [
+    99.44,
+    100.4
+   ],
+   "texto": "com facilidade",
+   "destaque": [
+    "facilidade"
+   ]
+  },
+  {
+   "src": [
+    102.72,
+    104.36
+   ],
+   "texto": "porque o mercado",
+   "destaque": []
+  },
+  {
+   "src": [
+    104.36,
+    104.76
+   ],
+   "texto": "está muito",
+   "destaque": []
+  },
+  {
+   "src": [
+    104.76,
+    105.64
+   ],
+   "texto": "competitivo",
+   "destaque": []
+  },
+  {
+   "src": [
+    105.94,
+    107.12
+   ],
+   "texto": "Mas ao mesmo tempo",
+   "destaque": []
+  },
+  {
+   "src": [
+    107.54,
+    108.54
+   ],
+   "texto": "muito amador",
+   "destaque": [
+    "amador"
+   ]
+  },
+  {
+   "src": [
+    109.22,
+    110.86
+   ],
+   "texto": "se você profissionalizar",
+   "destaque": [
+    "profissionalizar"
+   ]
+  },
+  {
+   "src": [
+    110.86,
+    111.7
+   ],
+   "texto": "os processos",
+   "destaque": []
+  },
+  {
+   "src": [
+    111.7,
+    112.58
+   ],
+   "texto": "da sua clínica",
+   "destaque": []
+  },
+  {
+   "src": [
+    112.96,
+    114.0
+   ],
+   "texto": "os seus processos",
+   "destaque": []
+  },
+  {
+   "src": [
+    114.0,
+    114.66
+   ],
+   "texto": "comerciais",
+   "destaque": []
+  },
+  {
+   "src": [
+    116.64,
+    117.04
+   ],
+   "texto": "vai nadar",
+   "destaque": []
+  },
+  {
+   "src": [
+    117.04,
+    117.56
+   ],
+   "texto": "de braçada",
+   "destaque": [
+    "braçada"
+   ]
+  },
+  {
+   "src": [
+    117.56,
+    118.4
+   ],
+   "texto": "em 2026",
+   "destaque": []
+  }
+ ]
+}
