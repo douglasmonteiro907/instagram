@@ -46,3 +46,7 @@ Arquivos novos nas pastas de Takes e Prova Social: olhar a imagem/frames, descre
 
 - **Um vídeo por dia, às 19h50 (Brasília)**, no feed como Reel normal (não é Reel de teste). Horário escolhido pelos seguidores online da conta (pico entre 19h e 21h) e pelo melhor bloco de alcance (19h–24h).
 - O vídeo vai para o Douglas **pelo menos 3 horas antes**. Se ele vetar, marcar `vetado` em `fila.tsv`. Sem veto, publica no horário: `python3 ferramentas/publicar_viral.py`.
+
+## Brutos antigos (backlog)
+
+Os brutos que já estavam na pasta em 22/12 estão em `estado.json` como `pendente`: editar um por checagem, do mais antigo para o mais novo, depois de qualquer vídeo novo. Muitos são roteiros de anúncio: no orgânico, tirar o "clica no link"/"preenche as informações" e terminar com um CTA de comentário, sem prometer aula que não existe no post. Se o bruto for duplicado (mesmo conteúdo de outro já editado), marcar `duplicado` e pular.
