@@ -1,0 +1,351 @@
+{
+ "fonte": "drive 1NMdtcId1WXzAeI-xAhZh4lzuU4ZoXprY (IMG_9327.MOV)",
+ "palavras": "palavras.json",
+ "semente": 5,
+ "segmentos": [
+  [
+   3.78,
+   6.48
+  ],
+  [
+   6.92,
+   8.7
+  ],
+  [
+   10.18,
+   16.6
+  ],
+  [
+   17.04,
+   21.46
+  ],
+  [
+   22.34,
+   23.5
+  ],
+  [
+   24.14,
+   26.32
+  ],
+  [
+   27.06,
+   32.02
+  ],
+  [
+   32.48,
+   34.32
+  ]
+ ],
+ "titulo": {
+  "rotulo": "Marketing médico",
+  "linhas": [
+   "O que seu paciente",
+   "realmente compra"
+  ],
+  "destaque": [
+   "realmente",
+   "compra"
+  ],
+  "ate": 4.0
+ },
+ "enfase": [
+  5.78,
+  8.02,
+  14.24,
+  15.86,
+  30.8,
+  33.14
+ ],
+ "overlays": [
+  {
+   "tipo": "take",
+   "arquivo": "take 11 (16T-Zwp3PFkbwUoDZxBXrLOhVLllRFsu_)",
+   "src": [
+    10.24,
+    12.1
+   ],
+   "take_ini": 25.3
+  }
+ ],
+ "legendas": [
+  {
+   "src": [
+    3.78,
+    5.46
+   ],
+   "texto": "o paciente não compra",
+   "destaque": []
+  },
+  {
+   "src": [
+    5.46,
+    6.34
+   ],
+   "texto": "o processo",
+   "destaque": [
+    "processo"
+   ]
+  },
+  {
+   "src": [
+    6.98,
+    7.9
+   ],
+   "texto": "ele compra",
+   "destaque": []
+  },
+  {
+   "src": [
+    7.9,
+    8.56
+   ],
+   "texto": "o resultado",
+   "destaque": [
+    "resultado"
+   ]
+  },
+  {
+   "src": [
+    10.24,
+    10.8
+   ],
+   "texto": "Então",
+   "destaque": []
+  },
+  {
+   "src": [
+    10.96,
+    11.26
+   ],
+   "texto": "por exemplo",
+   "destaque": []
+  },
+  {
+   "src": [
+    11.4,
+    11.98
+   ],
+   "texto": "quando eu vou",
+   "destaque": []
+  },
+  {
+   "src": [
+    11.98,
+    12.58
+   ],
+   "texto": "numa consulta",
+   "destaque": []
+  },
+  {
+   "src": [
+    12.58,
+    13.28
+   ],
+   "texto": "de emagrecimento",
+   "destaque": [
+    "emagrecimento"
+   ]
+  },
+  {
+   "src": [
+    13.68,
+    14.78
+   ],
+   "texto": "eu quero emagrecer",
+   "destaque": [
+    "emagrecer"
+   ]
+  },
+  {
+   "src": [
+    15.22,
+    15.86
+   ],
+   "texto": "não quero fazer",
+   "destaque": []
+  },
+  {
+   "src": [
+    15.86,
+    16.46
+   ],
+   "texto": "dieta",
+   "destaque": [
+    "dieta"
+   ]
+  },
+  {
+   "src": [
+    17.1,
+    17.9
+   ],
+   "texto": "não quero ter",
+   "destaque": []
+  },
+  {
+   "src": [
+    17.9,
+    19.6
+   ],
+   "texto": "que cuidar",
+   "destaque": []
+  },
+  {
+   "src": [
+    19.6,
+    20.14
+   ],
+   "texto": "da minha saúde",
+   "destaque": []
+  },
+  {
+   "src": [
+    20.24,
+    21.32
+   ],
+   "texto": "fazer atividade física",
+   "destaque": []
+  },
+  {
+   "src": [
+    22.4,
+    23.36
+   ],
+   "texto": "isso faz parte",
+   "destaque": []
+  },
+  {
+   "src": [
+    24.2,
+    24.96
+   ],
+   "texto": "é necessário",
+   "destaque": []
+  },
+  {
+   "src": [
+    25.18,
+    25.8
+   ],
+   "texto": "vou ter",
+   "destaque": []
+  },
+  {
+   "src": [
+    25.8,
+    26.18
+   ],
+   "texto": "que fazer",
+   "destaque": []
+  },
+  {
+   "src": [
+    27.12,
+    27.54
+   ],
+   "texto": "mas eu não",
+   "destaque": []
+  },
+  {
+   "src": [
+    27.54,
+    28.08
+   ],
+   "texto": "estou indo ali",
+   "destaque": []
+  },
+  {
+   "src": [
+    28.08,
+    28.56
+   ],
+   "texto": "para comprar",
+   "destaque": []
+  },
+  {
+   "src": [
+    28.56,
+    29.02
+   ],
+   "texto": "o processo",
+   "destaque": [
+    "processo"
+   ]
+  },
+  {
+   "src": [
+    29.36,
+    29.58
+   ],
+   "texto": "eu estou indo",
+   "destaque": []
+  },
+  {
+   "src": [
+    29.58,
+    30.0
+   ],
+   "texto": "ali porque",
+   "destaque": []
+  },
+  {
+   "src": [
+    30.0,
+    30.64
+   ],
+   "texto": "eu quero resolver",
+   "destaque": []
+  },
+  {
+   "src": [
+    30.64,
+    31.08
+   ],
+   "texto": "o problema",
+   "destaque": [
+    "problema"
+   ]
+  },
+  {
+   "src": [
+    31.2,
+    31.88
+   ],
+   "texto": "eu quero emagrecer",
+   "destaque": [
+    "emagrecer"
+   ]
+  },
+  {
+   "src": [
+    32.54,
+    33.06
+   ],
+   "texto": "eu quero ir",
+   "destaque": []
+  },
+  {
+   "src": [
+    33.06,
+    33.84
+   ],
+   "texto": "no shopping comprar",
+   "destaque": []
+  },
+  {
+   "src": [
+    33.84,
+    34.18
+   ],
+   "texto": "roupa",
+   "destaque": [
+    "roupa"
+   ]
+  }
+ ],
+ "rosto": [
+  600,
+  650,
+  380
+ ]
+}

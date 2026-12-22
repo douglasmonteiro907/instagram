@@ -190,7 +190,7 @@ def main():
     segs = [tuple(s) for s in mapa["segmentos"]]
     tempo = Tempo(segs)
     base = montar_base(rel(mapa["fonte"]), segs, trab)
-    fx, fy, fh = centro_rosto(base)
+    fx, fy, fh = mapa["rosto"] if mapa.get("rosto") else centro_rosto(base)  # "rosto": [x, y, altura] quando o rosto está de perfil
     palavras = json.loads(rel(mapa["palavras"]).read_text())
     pal_out = []
     for p in palavras:
