@@ -1,0 +1,483 @@
+{
+ "fonte": "drive 1B59O0Pl8Mli0AYu0GRIvA-IIbH0vKrBu (copy_E735)",
+ "palavras": "palavras.json",
+ "semente": 31,
+ "segmentos": [
+  [
+   0.0,
+   7.12
+  ],
+  [
+   17.06,
+   26.8
+  ],
+  [
+   40.1,
+   46.98
+  ],
+  [
+   51.98,
+   60.94
+  ],
+  [
+   67.76,
+   74.28
+  ],
+  [
+   76.56,
+   78.9
+  ]
+ ],
+ "titulo": {
+  "rotulo": "Faturamento",
+  "linhas": [
+   "Dobrar o faturamento",
+   "sem trabalhar mais"
+  ],
+  "destaque": [
+   "sem",
+   "trabalhar",
+   "mais"
+  ],
+  "ate": 4.0
+ },
+ "enfase": [
+  2.12,
+  17.9,
+  25.66,
+  40.84,
+  49.14,
+  55.9,
+  60.22,
+  71.8
+ ],
+ "overlays": [
+  {
+   "tipo": "prova",
+   "arquivo": "prova 1iobN6_e67Eo0cdoihMla3Gj9b1vWXlnU",
+   "src": [
+    57.66,
+    60.8
+   ],
+   "y": 0.42,
+   "largura": 860
+  },
+  {
+   "tipo": "prova",
+   "arquivo": "prova 1MpSi4XZTDrlpnpxEsZZ299PLqFKBR28c",
+   "src": [
+    70.14,
+    74.14
+   ],
+   "y": 0.4,
+   "largura": 900,
+   "rotulo": "Recorde de faturamento"
+  }
+ ],
+ "legendas": [
+  {
+   "src": [
+    0.0,
+    1.2
+   ],
+   "texto": "Se eu fosse",
+   "destaque": []
+  },
+  {
+   "src": [
+    1.2,
+    2.12
+   ],
+   "texto": "médico e quisesse",
+   "destaque": []
+  },
+  {
+   "src": [
+    2.12,
+    2.92
+   ],
+   "texto": "dobrar o meu",
+   "destaque": [
+    "dobrar"
+   ]
+  },
+  {
+   "src": [
+    2.92,
+    3.92
+   ],
+   "texto": "faturamento sem",
+   "destaque": [
+    "faturamento"
+   ]
+  },
+  {
+   "src": [
+    3.92,
+    4.82
+   ],
+   "texto": "trabalhar mais",
+   "destaque": []
+  },
+  {
+   "src": [
+    5.24,
+    6.32
+   ],
+   "texto": "é exatamente isso",
+   "destaque": []
+  },
+  {
+   "src": [
+    6.32,
+    6.98
+   ],
+   "texto": "que eu faria",
+   "destaque": []
+  },
+  {
+   "src": [
+    17.12,
+    17.62
+   ],
+   "texto": "eu criaria",
+   "destaque": []
+  },
+  {
+   "src": [
+    17.62,
+    18.58
+   ],
+   "texto": "uma rotina",
+   "destaque": [
+    "rotina"
+   ]
+  },
+  {
+   "src": [
+    18.58,
+    19.46
+   ],
+   "texto": "que atraísse",
+   "destaque": []
+  },
+  {
+   "src": [
+    19.46,
+    20.78
+   ],
+   "texto": "pacientes de todos",
+   "destaque": []
+  },
+  {
+   "src": [
+    20.78,
+    21.44
+   ],
+   "texto": "os lados",
+   "destaque": []
+  },
+  {
+   "src": [
+    21.44,
+    22.18
+   ],
+   "texto": "Então",
+   "destaque": []
+  },
+  {
+   "src": [
+    22.36,
+    22.84
+   ],
+   "texto": "criaria conteúdo",
+   "destaque": []
+  },
+  {
+   "src": [
+    22.84,
+    23.42
+   ],
+   "texto": "no feed",
+   "destaque": []
+  },
+  {
+   "src": [
+    23.42,
+    24.3
+   ],
+   "texto": "e nos stories",
+   "destaque": []
+  },
+  {
+   "src": [
+    24.3,
+    25.32
+   ],
+   "texto": "sempre com foco",
+   "destaque": []
+  },
+  {
+   "src": [
+    25.32,
+    26.66
+   ],
+   "texto": "em sintomas",
+   "destaque": [
+    "sintomas"
+   ]
+  },
+  {
+   "src": [
+    40.16,
+    40.84
+   ],
+   "texto": "E eu puxaria",
+   "destaque": []
+  },
+  {
+   "src": [
+    40.84,
+    41.92
+   ],
+   "texto": "conversa pelo Direct",
+   "destaque": [
+    "Direct"
+   ]
+  },
+  {
+   "src": [
+    41.92,
+    42.96
+   ],
+   "texto": "todos os dias",
+   "destaque": []
+  },
+  {
+   "src": [
+    42.96,
+    43.8
+   ],
+   "texto": "com as pessoas",
+   "destaque": []
+  },
+  {
+   "src": [
+    43.8,
+    44.52
+   ],
+   "texto": "que interagiram",
+   "destaque": []
+  },
+  {
+   "src": [
+    44.52,
+    45.48
+   ],
+   "texto": "comigo nos stories",
+   "destaque": []
+  },
+  {
+   "src": [
+    45.48,
+    46.4
+   ],
+   "texto": "e no conteúdo",
+   "destaque": []
+  },
+  {
+   "src": [
+    46.4,
+    46.84
+   ],
+   "texto": "do feed",
+   "destaque": []
+  },
+  {
+   "src": [
+    52.04,
+    52.58
+   ],
+   "texto": "Eu investiria",
+   "destaque": []
+  },
+  {
+   "src": [
+    52.58,
+    53.2
+   ],
+   "texto": "em anúncios online",
+   "destaque": []
+  },
+  {
+   "src": [
+    53.2,
+    54.5
+   ],
+   "texto": "também e também",
+   "destaque": []
+  },
+  {
+   "src": [
+    54.5,
+    55.9
+   ],
+   "texto": "teria uma secretária",
+   "destaque": [
+    "secretária"
+   ]
+  },
+  {
+   "src": [
+    55.9,
+    56.5
+   ],
+   "texto": "vendedora",
+   "destaque": []
+  },
+  {
+   "src": [
+    56.5,
+    57.16
+   ],
+   "texto": "de consulta",
+   "destaque": []
+  },
+  {
+   "src": [
+    57.16,
+    57.66
+   ],
+   "texto": "no WhatsApp",
+   "destaque": []
+  },
+  {
+   "src": [
+    57.66,
+    58.98
+   ],
+   "texto": "que transforma",
+   "destaque": []
+  },
+  {
+   "src": [
+    58.98,
+    59.74
+   ],
+   "texto": "curiosas",
+   "destaque": []
+  },
+  {
+   "src": [
+    59.74,
+    60.8
+   ],
+   "texto": "em agendamento",
+   "destaque": [
+    "agendamento"
+   ]
+  },
+  {
+   "src": [
+    67.82,
+    69.28
+   ],
+   "texto": "Porque consulta paga",
+   "destaque": []
+  },
+  {
+   "src": [
+    69.28,
+    69.68
+   ],
+   "texto": "a conta",
+   "destaque": []
+  },
+  {
+   "src": [
+    70.14,
+    70.14
+   ],
+   "texto": "mas",
+   "destaque": []
+  },
+  {
+   "src": [
+    70.14,
+    70.66
+   ],
+   "texto": "o que gera",
+   "destaque": []
+  },
+  {
+   "src": [
+    70.66,
+    71.8
+   ],
+   "texto": "faturamento e gera",
+   "destaque": [
+    "faturamento"
+   ]
+  },
+  {
+   "src": [
+    71.8,
+    72.5
+   ],
+   "texto": "riqueza pra dentro",
+   "destaque": [
+    "riqueza"
+   ]
+  },
+  {
+   "src": [
+    72.5,
+    72.98
+   ],
+   "texto": "da clínica",
+   "destaque": []
+  },
+  {
+   "src": [
+    72.98,
+    73.48
+   ],
+   "texto": "é a venda",
+   "destaque": []
+  },
+  {
+   "src": [
+    73.48,
+    74.14
+   ],
+   "texto": "de tratamento",
+   "destaque": []
+  },
+  {
+   "src": [
+    76.62,
+    77.16
+   ],
+   "texto": "Se você quer",
+   "destaque": []
+  },
+  {
+   "src": [
+    77.16,
+    77.78
+   ],
+   "texto": "aprender também",
+   "destaque": []
+  },
+  {
+   "src": [
+    78.28,
+    78.76
+   ],
+   "texto": "só me seguir",
+   "destaque": [
+    "seguir"
+   ]
+  }
+ ]
+}
