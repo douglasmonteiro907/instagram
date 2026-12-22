@@ -1,18 +1,22 @@
 {
  "fonte": "drive 1yetEQ5E872PqTUz15AgSDJaaNLLNYRsX (IMG_3647.MOV)",
  "palavras": "palavras.json",
- "semente": 61,
+ "semente": 71,
  "segmentos": [
   [
-   0,
-   5.78
+   87.26,
+   90.7
   ],
   [
-   17.72,
+   91.16,
+   92.08
+  ],
+  [
+   17.84,
    24.84
   ],
   [
-   30.74,
+   30.9,
    36.56
   ],
   [
@@ -20,106 +24,128 @@
    45.1
   ],
   [
-   94.9,
+   94.88,
    100.54
   ],
   [
    102.66,
+   107.26
+  ],
+  [
+   107.48,
    108.68
   ],
   [
-   109.04,
+   109.36,
+   112.72
+  ],
+  [
+   112.9,
    114.8
   ],
   [
    116.58,
-   117.62
+   117.54
   ]
  ],
  "titulo": {
-  "rotulo": "Time comercial",
+  "rotulo": "Para médicos",
   "linhas": [
-   "Secretária que faz follow-up",
+   "Sua secretária",
    "não é time comercial"
   ],
   "destaque": [
-   "não",
-   "é"
+   "não"
   ],
-  "ate": 4.0
+  "ate": 3.6
  },
  "enfase": [
-  2.36,
-  18.42,
+  89.9,
   24.12,
   39.38,
   43.66,
   98.02,
   108.06,
-  110.0
+  117.2
+ ],
+ "cards": [
+  {
+   "src": [
+    18.24,
+    21.62
+   ],
+   "linhas": [
+    "95%",
+    "não agendam",
+    "no 1º contato"
+   ],
+   "destaque": [
+    0
+   ]
+  },
+  {
+   "src": [
+    105.94,
+    108.6
+   ],
+   "linhas": [
+    "Muito",
+    "amador"
+   ],
+   "destaque": [
+    1
+   ]
+  }
  ],
  "overlays": [],
  "legendas": [
   {
    "src": [
-    0.0,
-    1.04
+    87.32,
+    87.68
    ],
-   "texto": "Tem muito médico",
+   "texto": "Só ter",
    "destaque": []
   },
   {
    "src": [
-    1.04,
-    1.7
-   ],
-   "texto": "que acha",
-   "destaque": []
-  },
-  {
-   "src": [
-    1.7,
-    2.06
-   ],
-   "texto": "que tem",
-   "destaque": []
-  },
-  {
-   "src": [
-    2.06,
-    2.94
-   ],
-   "texto": "um time comercial",
-   "destaque": [
-    "time",
-    "comercial"
-   ]
-  },
-  {
-   "src": [
-    2.94,
-    4.04
-   ],
-   "texto": "só porque tem",
-   "destaque": []
-  },
-  {
-   "src": [
-    4.04,
-    4.74
+    87.68,
+    88.32
    ],
    "texto": "uma secretária",
    "destaque": []
   },
   {
    "src": [
-    4.74,
-    5.64
+    88.32,
+    89.22
    ],
    "texto": "que faz follow-up",
-   "destaque": [
-    "follow-up"
-   ]
+   "destaque": []
+  },
+  {
+   "src": [
+    89.22,
+    89.88
+   ],
+   "texto": "não é ter",
+   "destaque": []
+  },
+  {
+   "src": [
+    89.88,
+    90.56
+   ],
+   "texto": "time comercial",
+   "destaque": []
+  },
+  {
+   "src": [
+    91.22,
+    91.94
+   ],
+   "texto": "Esquece isso",
+   "destaque": []
   },
   {
    "src": [
@@ -127,9 +153,7 @@
     18.94
    ],
    "texto": "mais de 95%",
-   "destaque": [
-    "95%"
-   ]
+   "destaque": []
   },
   {
    "src": [
@@ -142,17 +166,25 @@
   {
    "src": [
     19.98,
-    21.22
+    20.72
    ],
-   "texto": "não agendam consulta",
+   "texto": "não agendam",
    "destaque": []
   },
   {
    "src": [
-    21.22,
+    20.72,
+    21.169999999999998
+   ],
+   "texto": "consulta",
+   "destaque": []
+  },
+  {
+   "src": [
+    21.169999999999998,
     22.14
    ],
-   "texto": "no primeiro contato",
+   "texto": "no 1º contato",
    "destaque": []
   },
   {
@@ -161,19 +193,23 @@
     23.74
    ],
    "texto": "follow-up já",
-   "destaque": [
-    "follow-up"
-   ]
+   "destaque": []
   },
   {
    "src": [
     23.74,
+    24.12
+   ],
+   "texto": "se tornou",
+   "destaque": []
+  },
+  {
+   "src": [
+    24.12,
     24.7
    ],
-   "texto": "se tornou obrigação",
-   "destaque": [
-    "obrigação"
-   ]
+   "texto": "obrigação",
+   "destaque": []
   },
   {
    "src": [
@@ -189,9 +225,7 @@
     32.4
    ],
    "texto": "é um time",
-   "destaque": [
-    "time"
-   ]
+   "destaque": []
   },
   {
    "src": [
@@ -199,9 +233,7 @@
     32.96
    ],
    "texto": "comercial?",
-   "destaque": [
-    "comercial?"
-   ]
+   "destaque": []
   },
   {
    "src": [
@@ -222,12 +254,18 @@
   {
    "src": [
     34.72,
+    35.2
+   ],
+   "texto": "que vende",
+   "destaque": []
+  },
+  {
+   "src": [
+    35.44,
     36.42
    ],
-   "texto": "que vende consulta",
-   "destaque": [
-    "vende"
-   ]
+   "texto": "consulta",
+   "destaque": []
   },
   {
    "src": [
@@ -243,9 +281,7 @@
     40.68
    ],
    "texto": "um vendedor dentro",
-   "destaque": [
-    "vendedor"
-   ]
+   "destaque": []
   },
   {
    "src": [
@@ -269,9 +305,7 @@
     44.16
    ],
    "texto": "consultas em planos",
-   "destaque": [
-    "planos"
-   ]
+   "destaque": []
   },
   {
    "src": [
@@ -295,10 +329,7 @@
     97.74
    ],
    "texto": "time comercial vai",
-   "destaque": [
-    "time",
-    "comercial"
-   ]
+   "destaque": []
   },
   {
    "src": [
@@ -306,9 +337,7 @@
     99.44
    ],
    "texto": "fazer grana",
-   "destaque": [
-    "grana"
-   ]
+   "destaque": []
   },
   {
    "src": [
@@ -316,9 +345,7 @@
     100.4
    ],
    "texto": "com facilidade",
-   "destaque": [
-    "facilidade"
-   ]
+   "destaque": []
   },
   {
    "src": [
@@ -358,19 +385,15 @@
     108.54
    ],
    "texto": "muito amador",
-   "destaque": [
-    "amador"
-   ]
+   "destaque": []
   },
   {
    "src": [
-    109.22,
+    109.42,
     110.86
    ],
    "texto": "se você profissionalizar",
-   "destaque": [
-    "profissionalizar"
-   ]
+   "destaque": []
   },
   {
    "src": [
@@ -415,12 +438,11 @@
   {
    "src": [
     117.04,
-    117.56
+    117.68
    ],
    "texto": "de braçada",
-   "destaque": [
-    "braçada"
-   ]
+   "destaque": []
   }
- ]
+ ],
+ "renderizador": "renderizar2.py"
 }

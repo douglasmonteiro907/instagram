@@ -2,3 +2,5 @@ _trab/
 *.mov
 bruto.*
 __pycache__/
+sons/*.wav
+sons/*.m4a

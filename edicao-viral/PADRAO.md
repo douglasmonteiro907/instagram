@@ -59,3 +59,14 @@ Os brutos que já estavam na pasta em 22/12 estão em `estado.json` como `penden
 ## Aprovações de 22/12 (tarde)
 - Aprovado: contagem-regressiva-da-vida (vídeo pessoal, pai e filho, reflexão).
 - Reprovados: dinheiro-quem-nao-agendou, dobrar-faturamento-sem-trabalhar, paciente-nao-fecha-tratamento (roteiros "Prazer, meu nome é Douglas..." com processo de venda/WhatsApp/oferta e CTA "me segue").
+
+## Padrão v2 (Douglas, 22/12 tarde): "edições fraquinhas, não prendem atenção"
+Feedback: título com pouca visibilidade, vídeo pouco dinâmico, gancho falado e visual ruins.
+- Renderizar com ferramentas/renderizar2.py (sons em sons/, ver sons/LEIA.md).
+- Gancho falado: a frase mais forte/contrária do bruto, direta, sem "Prazer, meu nome é" e sem apresentação.
+- Gancho visual: abre com zoom-blur + flash + impacto; título em caixas sólidas (Anton, caixa alta, grande), linha a linha.
+- Cortes a cada 1,1–1,7 s alternando aberto/fechado, whip/zoom-blur com som, punch-in com tremida nas ênfases.
+- Legenda palavra a palavra (Montserrat Black, contorno preto, palavra falada em dourado), abaixo da boca.
+- Cartões de texto em tela cheia nos números/frases-chave ("cards" no mapa).
+- Trilha baixa com sidechain + efeitos sonoros discretos.
+- ESPERAR aprovação do Douglas do primeiro vídeo v2 antes de editar outros.
