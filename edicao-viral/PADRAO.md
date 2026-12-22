@@ -39,7 +39,7 @@ Arquivos novos nas pastas de Takes e Prova Social: olhar a imagem/frames, descre
 4. Montar `mapa.json` (ver `exemplo-mapa.json`), usando `ferramentas/planejar.py` para os segmentos sem silêncio e as legendas automáticas, e depois corrigir o texto das legendas à mão.
 5. Prévia rápida: `python3 ferramentas/renderizar.py mapa.json previa.mp4 --previa`. Conferir uma folha de quadros (título, legenda fora do rosto, provas sem nome/foto visível, takes com contexto, final sem corte).
 6. Render final: `python3 ferramentas/renderizar.py mapa.json reel.mp4`.
-7. Escrever a legenda do post (`legenda.txt`) no padrão de copy da conta, com CTA de comentário.
+7. Escrever a legenda do post (`legenda.txt`) no padrão de copy da conta. CTA final pede MARCAR ou ENVIAR para um colega médico ("Marca aquele médico que…", "Manda para o colega que…"), nunca "comenta PALAVRA" (Douglas quer comentários, compartilhamentos e seguidores; "comenta SCRIPT" não gerou comentários, "marca ele" gerou 113 interações e 18 compartilhamentos).
 8. Salvar em `videos/<slug>/` (reel.mp4, legenda.txt, mapa.json), registrar em `estado.json` e `fila.tsv` (status `pronto`, hora da entrega) e mandar o MP4 na conversa do Douglas.
 
 ## Publicação
@@ -49,4 +49,4 @@ Arquivos novos nas pastas de Takes e Prova Social: olhar a imagem/frames, descre
 
 ## Brutos antigos (backlog)
 
-Os brutos que já estavam na pasta em 22/12 estão em `estado.json` como `pendente`: editar um por checagem, do mais antigo para o mais novo, depois de qualquer vídeo novo. Muitos são roteiros de anúncio: no orgânico, tirar o "clica no link"/"preenche as informações" e terminar com um CTA de comentário, sem prometer aula que não existe no post. Se o bruto for duplicado (mesmo conteúdo de outro já editado), marcar `duplicado` e pular.
+Os brutos que já estavam na pasta em 22/12 estão em `estado.json` como `pendente`: editar um por checagem, do mais antigo para o mais novo, depois de qualquer vídeo novo. Muitos são roteiros de anúncio: no orgânico, tirar o "clica no link"/"preenche as informações" e terminar com o CTA de marcar/enviar para um colega, sem prometer aula que não existe no post. Se o bruto for duplicado (mesmo conteúdo de outro já editado), marcar `duplicado` e pular.
