@@ -51,19 +51,22 @@
  "titulo": {
   "rotulo": "Para médicos",
   "linhas": [
-   "Sua secretária",
-   "não é time comercial"
+   "Sua secretária faz",
+   "follow-up. Isso não é",
+   "time comercial."
   ],
   "destaque": [
-   "não"
+   "não",
+   "é",
+   "time",
+   "comercial."
   ],
-  "ate": 3.6
+  "ate": 3.8
  },
  "enfase": [
   89.9,
   24.12,
   39.38,
-  43.66,
   98.02,
   108.06,
   117.2
@@ -76,24 +79,12 @@
    ],
    "linhas": [
     "95%",
-    "não agendam",
-    "no 1º contato"
+    "das pessoas não agendam",
+    "no primeiro contato"
    ],
-   "destaque": [
-    0
-   ]
-  },
-  {
-   "src": [
-    105.94,
-    108.6
-   ],
-   "linhas": [
-    "Muito",
-    "amador"
-   ],
-   "destaque": [
-    1
+   "negrito": [
+    "não",
+    "agendam"
    ]
   }
  ],
@@ -444,5 +435,21 @@
    "destaque": []
   }
  ],
- "renderizador": "renderizar2.py"
+ "negrito": [
+  "follow-up",
+  "time",
+  "comercial",
+  "comercial?",
+  "vende",
+  "vendedor",
+  "planos",
+  "grana",
+  "facilidade",
+  "amador",
+  "profissionalizar",
+  "braçada",
+  "95%",
+  "obrigação"
+ ],
+ "renderizador": "renderizar3.py"
 }

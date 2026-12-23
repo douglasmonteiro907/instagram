@@ -70,3 +70,14 @@ Feedback: título com pouca visibilidade, vídeo pouco dinâmico, gancho falado 
 - Cartões de texto em tela cheia nos números/frases-chave ("cards" no mapa).
 - Trilha baixa com sidechain + efeitos sonoros discretos.
 - ESPERAR aprovação do Douglas do primeiro vídeo v2 antes de editar outros.
+
+## Estilo B "Clínica clean" (Douglas escolheu em 23/12) — PADRÃO ATUAL
+O v2 foi reprovado ("muito bruto, sem branding, falta sofisticação"). Entre 3 direções, ele escolheu a B.
+- Renderizar com ferramentas/renderizar3.py (mesma identidade dos carrosséis).
+- Caixas brancas arredondadas, texto preto em Plus Jakarta Sans (regular + extrabold nas palavras-chave), verde escuro (31,92,78) de destaque.
+- Título: caixa branca grande no topo (84 px) com rótulo verde "PARA MÉDICOS"; palavras fortes em negrito.
+- Legenda: caixa branca com frase curta; palavra falada em verde; palavras-chave em negrito ("negrito" no mapa).
+- Cartões: caixa branca com número grande em verde e texto abaixo. Provas em moldura branca.
+- Cor natural, cortes 1,3–1,9 s com zoom suave, push-in leve nas ênfases, zoom leve nas emendas. Sem flash, sem tremida.
+- Trilha baixa (0,08) e só whoosh discreto no título, cartões e provas.
+- Aguardar aprovação do Douglas deste primeiro vídeo no estilo B antes de editar os próximos.
