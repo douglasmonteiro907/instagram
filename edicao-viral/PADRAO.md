@@ -80,4 +80,4 @@ O v2 foi reprovado ("muito bruto, sem branding, falta sofisticação"). Entre 3 
 - Cartões: caixa branca com número grande em verde e texto abaixo. Provas em moldura branca.
 - Cor natural, cortes 1,3–1,9 s com zoom suave, push-in leve nas ênfases, zoom leve nas emendas. Sem flash, sem tremida.
 - Trilha baixa (0,08) e só whoosh discreto no título, cartões e provas.
-- Aguardar aprovação do Douglas deste primeiro vídeo no estilo B antes de editar os próximos.
+- APROVADO por Douglas em 27/12 ("Aprovado"). Todos os próximos vídeos saem neste estilo B.
