@@ -1,0 +1,516 @@
+{
+ "fonte": "bruto.mov",
+ "palavras": "palavras.json",
+ "semente": 107,
+ "segmentos": [
+  [
+   0,
+   10.04
+  ],
+  [
+   10.08,
+   22.22
+  ],
+  [
+   22.14,
+   25.62
+  ],
+  [
+   30.22,
+   31.3
+  ],
+  [
+   32.1,
+   33.48
+  ],
+  [
+   34.38,
+   40.28
+  ],
+  [
+   40.7,
+   48.9
+  ]
+ ],
+ "titulo": {
+  "rotulo": "Para médicos",
+  "linhas": [
+   "A consulta não",
+   "resolve o problema."
+  ],
+  "destaque": [
+   "não"
+  ],
+  "ate": 4.2
+ },
+ "enfase": [
+  9.66,
+  10.88,
+  19.14,
+  25.06,
+  32.34,
+  37.48,
+  39.1,
+  47.14
+ ],
+ "cards": [
+  {
+   "src": [
+    30.24,
+    40.3
+   ],
+   "linhas": [
+    "4",
+    "etapas: diagnóstico,",
+    "condução, oferta",
+    "e venda"
+   ],
+   "negrito": [
+    "diagnóstico,"
+   ]
+  }
+ ],
+ "overlays": [],
+ "legendas": [
+  {
+   "src": [
+    0.0,
+    0.84
+   ],
+   "texto": "O paciente",
+   "destaque": []
+  },
+  {
+   "src": [
+    0.94,
+    1.26
+   ],
+   "texto": "quando ele sai",
+   "destaque": []
+  },
+  {
+   "src": [
+    1.26,
+    1.64
+   ],
+   "texto": "de casa",
+   "destaque": []
+  },
+  {
+   "src": [
+    1.64,
+    2.16
+   ],
+   "texto": "pra ir numa",
+   "destaque": []
+  },
+  {
+   "src": [
+    2.16,
+    3.36
+   ],
+   "texto": "consulta",
+   "destaque": []
+  },
+  {
+   "src": [
+    3.48,
+    5.16
+   ],
+   "texto": "ele imagina",
+   "destaque": []
+  },
+  {
+   "src": [
+    5.16,
+    6.12
+   ],
+   "texto": "que na consulta",
+   "destaque": []
+  },
+  {
+   "src": [
+    6.12,
+    6.74
+   ],
+   "texto": "vai resolver",
+   "destaque": [
+    "resolver"
+   ]
+  },
+  {
+   "src": [
+    6.74,
+    7.56
+   ],
+   "texto": "o problema dele",
+   "destaque": []
+  },
+  {
+   "src": [
+    7.56,
+    8.34
+   ],
+   "texto": "e a consulta",
+   "destaque": []
+  },
+  {
+   "src": [
+    8.34,
+    9.26
+   ],
+   "texto": "não vai resolver",
+   "destaque": [
+    "resolver"
+   ]
+  },
+  {
+   "src": [
+    9.26,
+    9.9
+   ],
+   "texto": "o problema dele",
+   "destaque": []
+  },
+  {
+   "src": [
+    10.14,
+    10.88
+   ],
+   "texto": "A consulta vai",
+   "destaque": []
+  },
+  {
+   "src": [
+    10.88,
+    11.62
+   ],
+   "texto": "diagnosticar",
+   "destaque": [
+    "diagnosticar"
+   ]
+  },
+  {
+   "src": [
+    11.62,
+    12.28
+   ],
+   "texto": "o problema",
+   "destaque": []
+  },
+  {
+   "src": [
+    12.28,
+    13.52
+   ],
+   "texto": "e você",
+   "destaque": []
+  },
+  {
+   "src": [
+    13.66,
+    15.08
+   ],
+   "texto": "como especialista",
+   "destaque": [
+    "especialista"
+   ]
+  },
+  {
+   "src": [
+    15.36,
+    16.76
+   ],
+   "texto": "precisa mostrar qual",
+   "destaque": []
+  },
+  {
+   "src": [
+    16.76,
+    17.3
+   ],
+   "texto": "caminho",
+   "destaque": [
+    "caminho"
+   ]
+  },
+  {
+   "src": [
+    17.3,
+    18.08
+   ],
+   "texto": "que ele precisa",
+   "destaque": []
+  },
+  {
+   "src": [
+    18.08,
+    18.84
+   ],
+   "texto": "percorrer pra chegar",
+   "destaque": []
+  },
+  {
+   "src": [
+    18.84,
+    19.58
+   ],
+   "texto": "naquela solução",
+   "destaque": [
+    "solução"
+   ]
+  },
+  {
+   "src": [
+    19.58,
+    20.04
+   ],
+   "texto": "que ele quer",
+   "destaque": []
+  },
+  {
+   "src": [
+    20.04,
+    21.36
+   ],
+   "texto": "ou minimizar",
+   "destaque": []
+  },
+  {
+   "src": [
+    21.36,
+    22.080000000000002
+   ],
+   "texto": "o problema dele",
+   "destaque": []
+  },
+  {
+   "src": [
+    22.2,
+    23.94
+   ],
+   "texto": "porque na medicina",
+   "destaque": []
+  },
+  {
+   "src": [
+    23.94,
+    24.26
+   ],
+   "texto": "a gente não",
+   "destaque": []
+  },
+  {
+   "src": [
+    24.26,
+    24.92
+   ],
+   "texto": "pode prometer",
+   "destaque": []
+  },
+  {
+   "src": [
+    24.92,
+    25.4
+   ],
+   "texto": "a cura",
+   "destaque": [
+    "cura"
+   ]
+  },
+  {
+   "src": [
+    25.44,
+    25.48
+   ],
+   "texto": "né?",
+   "destaque": []
+  },
+  {
+   "src": [
+    30.28,
+    30.62
+   ],
+   "texto": "O caminho",
+   "destaque": [
+    "caminho"
+   ]
+  },
+  {
+   "src": [
+    30.62,
+    31.16
+   ],
+   "texto": "é esse",
+   "destaque": []
+  },
+  {
+   "src": [
+    32.16,
+    33.34
+   ],
+   "texto": "o diagnóstico",
+   "destaque": [
+    "diagnóstico"
+   ]
+  },
+  {
+   "src": [
+    34.44,
+    35.62
+   ],
+   "texto": "a condução",
+   "destaque": [
+    "condução"
+   ]
+  },
+  {
+   "src": [
+    35.62,
+    36.6
+   ],
+   "texto": "pra oferta",
+   "destaque": [
+    "oferta"
+   ]
+  },
+  {
+   "src": [
+    36.76,
+    37.48
+   ],
+   "texto": "a oferta ",
+   "destaque": [
+    "oferta"
+   ]
+  },
+  {
+   "src": [
+    37.48,
+    38.1
+   ],
+   "texto": "irresistível",
+   "destaque": [
+    "irresistível"
+   ]
+  },
+  {
+   "src": [
+    38.1,
+    39.5
+   ],
+   "texto": "e a venda",
+   "destaque": [
+    "venda"
+   ]
+  },
+  {
+   "src": [
+    39.86,
+    40.14
+   ],
+   "texto": "certo?",
+   "destaque": []
+  },
+  {
+   "src": [
+    40.76,
+    41.28
+   ],
+   "texto": "Então ele precisa",
+   "destaque": []
+  },
+  {
+   "src": [
+    41.28,
+    43.64
+   ],
+   "texto": "entender que aquela",
+   "destaque": []
+  },
+  {
+   "src": [
+    43.64,
+    44.7
+   ],
+   "texto": "apresentação",
+   "destaque": []
+  },
+  {
+   "src": [
+    44.7,
+    45.28
+   ],
+   "texto": "que você fez",
+   "destaque": []
+  },
+  {
+   "src": [
+    45.38,
+    45.78
+   ],
+   "texto": "a condução",
+   "destaque": [
+    "condução"
+   ]
+  },
+  {
+   "src": [
+    45.78,
+    46.44
+   ],
+   "texto": "que você fez",
+   "destaque": []
+  },
+  {
+   "src": [
+    46.44,
+    47.14
+   ],
+   "texto": "é a melhor",
+   "destaque": [
+    "melhor"
+   ]
+  },
+  {
+   "src": [
+    47.14,
+    47.66
+   ],
+   "texto": "solução",
+   "destaque": [
+    "solução"
+   ]
+  },
+  {
+   "src": [
+    47.66,
+    48.12
+   ],
+   "texto": "que ele tem",
+   "destaque": []
+  },
+  {
+   "src": [
+    48.12,
+    48.76
+   ],
+   "texto": "naquele momento",
+   "destaque": []
+  }
+ ],
+ "negrito": [
+  "resolver",
+  "diagnosticar",
+  "especialista",
+  "caminho",
+  "solução",
+  "cura",
+  "diagnóstico",
+  "condução",
+  "oferta",
+  "irresistível",
+  "venda",
+  "melhor"
+ ]
+}
