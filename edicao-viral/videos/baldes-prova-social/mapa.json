@@ -1,0 +1,551 @@
+{
+ "fonte": "bruto.mov",
+ "palavras": "palavras.json",
+ "semente": 43,
+ "segmentos": [
+  [
+   0,
+   4.18
+  ],
+  [
+   16.66,
+   19.16
+  ],
+  [
+   20.94,
+   22.4
+  ],
+  [
+   22.4,
+   23.74
+  ],
+  [
+   23.94,
+   27.94
+  ],
+  [
+   128.24,
+   131.76
+  ],
+  [
+   40.38,
+   41.98
+  ],
+  [
+   42.14,
+   43.54
+  ],
+  [
+   45.14,
+   47.78
+  ],
+  [
+   48.77,
+   53.86
+  ],
+  [
+   60.84,
+   63.52
+  ],
+  [
+   64.06,
+   66.72
+  ],
+  [
+   71.14,
+   76.46
+  ],
+  [
+   76.66,
+   78.44
+  ],
+  [
+   132.16,
+   137.6
+  ]
+ ],
+ "titulo": {
+  "rotulo": "Para médicos",
+  "linhas": [
+   "Os “baldes” que",
+   "fazem o paciente",
+   "fechar o tratamento."
+  ],
+  "destaque": [
+   "fechar",
+   "tratamento."
+  ],
+  "ate": 3.8
+ },
+ "enfase": [
+  1.36,
+  21.7,
+  24.68,
+  75.52,
+  104.6,
+  133.82
+ ],
+ "cards": [
+  {
+   "src": [
+    128.3,
+    131.2
+   ],
+   "linhas": [
+    "4",
+    "baldes de prova social:",
+    "tratamento, gênero,",
+    "idade e problema"
+   ],
+   "negrito": [
+    "prova",
+    "social:"
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "tipo": "prova",
+   "arquivo": "prova_1TtL.jpg",
+   "src": [
+    133.2,
+    137.2
+   ],
+   "y": 0.42,
+   "largura": 860
+  }
+ ],
+ "legendas": [
+  {
+   "src": [
+    0.0,
+    1.36
+   ],
+   "texto": "Muito médico perde",
+   "destaque": []
+  },
+  {
+   "src": [
+    1.36,
+    2.78
+   ],
+   "texto": "dinheiro por não",
+   "destaque": [
+    "dinheiro"
+   ]
+  },
+  {
+   "src": [
+    2.78,
+    4.04
+   ],
+   "texto": "ter isso preparado",
+   "destaque": []
+  },
+  {
+   "src": [
+    16.72,
+    17.96
+   ],
+   "texto": "uma das coisas",
+   "destaque": []
+  },
+  {
+   "src": [
+    17.96,
+    19.12
+   ],
+   "texto": "mais importantes",
+   "destaque": []
+  },
+  {
+   "src": [
+    21.0,
+    21.3
+   ],
+   "texto": "que são",
+   "destaque": []
+  },
+  {
+   "src": [
+    21.3,
+    22.26
+   ],
+   "texto": "os baldes",
+   "destaque": [
+    "baldes"
+   ]
+  },
+  {
+   "src": [
+    22.46,
+    22.52
+   ],
+   "texto": "O",
+   "destaque": []
+  },
+  {
+   "src": [
+    22.52,
+    23.04
+   ],
+   "texto": "que eu chamo",
+   "destaque": []
+  },
+  {
+   "src": [
+    23.04,
+    23.6
+   ],
+   "texto": "de baldes?",
+   "destaque": [
+    "baldes?"
+   ]
+  },
+  {
+   "src": [
+    24.0,
+    25.24
+   ],
+   "texto": "Baldes são provas",
+   "destaque": [
+    "Baldes",
+    "provas"
+   ]
+  },
+  {
+   "src": [
+    25.24,
+    26.46
+   ],
+   "texto": "sociais separadas",
+   "destaque": [
+    "sociais"
+   ]
+  },
+  {
+   "src": [
+    26.46,
+    27.8
+   ],
+   "texto": "por pastinhas",
+   "destaque": []
+  },
+  {
+   "src": [
+    128.3,
+    128.58
+   ],
+   "texto": "Baldes",
+   "destaque": [
+    "Baldes"
+   ]
+  },
+  {
+   "src": [
+    128.58,
+    129.12
+   ],
+   "texto": "por tratamento",
+   "destaque": []
+  },
+  {
+   "src": [
+    129.3,
+    129.78
+   ],
+   "texto": "gênero",
+   "destaque": []
+  },
+  {
+   "src": [
+    129.94,
+    131.62
+   ],
+   "texto": "idade e problemas",
+   "destaque": []
+  },
+  {
+   "src": [
+    40.44,
+    40.82
+   ],
+   "texto": "Eu sou",
+   "destaque": []
+  },
+  {
+   "src": [
+    40.82,
+    41.84
+   ],
+   "texto": "um nutrólogo",
+   "destaque": [
+    "nutrólogo"
+   ]
+  },
+  {
+   "src": [
+    42.2,
+    42.54
+   ],
+   "texto": "eu trabalho",
+   "destaque": []
+  },
+  {
+   "src": [
+    42.54,
+    43.4
+   ],
+   "texto": "com emagrecimento",
+   "destaque": []
+  },
+  {
+   "src": [
+    45.2,
+    46.38
+   ],
+   "texto": "meu paciente fala",
+   "destaque": []
+  },
+  {
+   "src": [
+    46.38,
+    47.0
+   ],
+   "texto": "para mim durante",
+   "destaque": []
+  },
+  {
+   "src": [
+    47.0,
+    47.74
+   ],
+   "texto": "a consulta",
+   "destaque": []
+  },
+  {
+   "src": [
+    48.77,
+    50.8
+   ],
+   "texto": "que ele já",
+   "destaque": []
+  },
+  {
+   "src": [
+    50.8,
+    52.16
+   ],
+   "texto": "tentou várias dietas",
+   "destaque": []
+  },
+  {
+   "src": [
+    52.16,
+    53.08
+   ],
+   "texto": "e não conseguiu",
+   "destaque": []
+  },
+  {
+   "src": [
+    53.08,
+    53.72
+   ],
+   "texto": "emagrecer",
+   "destaque": [
+    "emagrecer"
+   ]
+  },
+  {
+   "src": [
+    60.9,
+    61.26
+   ],
+   "texto": "Mas",
+   "destaque": []
+  },
+  {
+   "src": [
+    61.54,
+    62.54
+   ],
+   "texto": "olha o caso",
+   "destaque": []
+  },
+  {
+   "src": [
+    62.54,
+    63.38
+   ],
+   "texto": "do Douglas",
+   "destaque": []
+  },
+  {
+   "src": [
+    64.12,
+    65.06
+   ],
+   "texto": "que também tinha",
+   "destaque": []
+  },
+  {
+   "src": [
+    65.06,
+    66.58
+   ],
+   "texto": "tentado de tudo",
+   "destaque": []
+  },
+  {
+   "src": [
+    71.2,
+    71.84
+   ],
+   "texto": "mas após",
+   "destaque": []
+  },
+  {
+   "src": [
+    71.84,
+    72.62
+   ],
+   "texto": "a gente iniciar",
+   "destaque": []
+  },
+  {
+   "src": [
+    72.62,
+    73.68
+   ],
+   "texto": "o nosso protocolo",
+   "destaque": [
+    "protocolo"
+   ]
+  },
+  {
+   "src": [
+    73.74,
+    74.42
+   ],
+   "texto": "olha o resultado",
+   "destaque": []
+  },
+  {
+   "src": [
+    74.42,
+    75.04
+   ],
+   "texto": "que ele teve",
+   "destaque": []
+  },
+  {
+   "src": [
+    75.04,
+    75.96
+   ],
+   "texto": "em apenas três",
+   "destaque": [
+    "três"
+   ]
+  },
+  {
+   "src": [
+    75.96,
+    76.32
+   ],
+   "texto": "meses",
+   "destaque": [
+    "meses"
+   ]
+  },
+  {
+   "src": [
+    76.72,
+    77.42
+   ],
+   "texto": "Eu abro antes",
+   "destaque": [
+    "antes"
+   ]
+  },
+  {
+   "src": [
+    77.42,
+    77.78
+   ],
+   "texto": "e depois",
+   "destaque": [
+    "depois"
+   ]
+  },
+  {
+   "src": [
+    77.78,
+    78.3
+   ],
+   "texto": "do Douglas",
+   "destaque": []
+  },
+  {
+   "src": [
+    132.22,
+    133.26
+   ],
+   "texto": "Então isso",
+   "destaque": []
+  },
+  {
+   "src": [
+    133.26,
+    134.56
+   ],
+   "texto": "é fundamental",
+   "destaque": [
+    "fundamental"
+   ]
+  },
+  {
+   "src": [
+    134.56,
+    135.52
+   ],
+   "texto": "se você quer",
+   "destaque": []
+  },
+  {
+   "src": [
+    135.52,
+    136.64
+   ],
+   "texto": "vender mais durante",
+   "destaque": [
+    "vender"
+   ]
+  },
+  {
+   "src": [
+    136.64,
+    137.5
+   ],
+   "texto": "a sua consulta",
+   "destaque": []
+  }
+ ],
+ "negrito": [
+  "dinheiro",
+  "baldes",
+  "baldes?",
+  "provas",
+  "sociais",
+  "emagrecer",
+  "três",
+  "meses",
+  "fundamental",
+  "vender",
+  "antes",
+  "depois",
+  "protocolo",
+  "nutrólogo"
+ ]
+}
