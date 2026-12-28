@@ -1,0 +1,456 @@
+{
+ "fonte": "bruto.mov",
+ "palavras": "palavras.json",
+ "semente": 89,
+ "segmentos": [
+  [
+   1.9,
+   3.72
+  ],
+  [
+   4.08,
+   6.5
+  ],
+  [
+   6.82,
+   24.06
+  ],
+  [
+   24.36,
+   28.22
+  ],
+  [
+   40.96,
+   48.12
+  ],
+  [
+   28.28,
+   37.12
+  ]
+ ],
+ "titulo": {
+  "rotulo": "Para médicos",
+  "linhas": [
+   "Quem decide",
+   "precisa vir junto."
+  ],
+  "destaque": [
+   "decide"
+  ],
+  "ate": 4.0
+ },
+ "enfase": [
+  3.24,
+  12.3,
+  22.12,
+  27.66,
+  30.94,
+  36.54,
+  51.5,
+  58.76
+ ],
+ "cards": [],
+ "overlays": [],
+ "legendas": [
+  {
+   "src": [
+    1.96,
+    2.48
+   ],
+   "texto": "Você faz isso",
+   "destaque": []
+  },
+  {
+   "src": [
+    2.48,
+    2.58
+   ],
+   "texto": "lá",
+   "destaque": []
+  },
+  {
+   "src": [
+    2.64,
+    2.84
+   ],
+   "texto": "tem vídeo",
+   "destaque": []
+  },
+  {
+   "src": [
+    2.84,
+    3.58
+   ],
+   "texto": "de  boas-vindas",
+   "destaque": [
+    "boas-vindas"
+   ]
+  },
+  {
+   "src": [
+    4.14,
+    5.24
+   ],
+   "texto": "Mas você coloca",
+   "destaque": []
+  },
+  {
+   "src": [
+    5.24,
+    5.54
+   ],
+   "texto": "que",
+   "destaque": []
+  },
+  {
+   "src": [
+    5.62,
+    6.36
+   ],
+   "texto": "nesse vídeo",
+   "destaque": []
+  },
+  {
+   "src": [
+    6.88,
+    8.64
+   ],
+   "texto": "que é legal",
+   "destaque": []
+  },
+  {
+   "src": [
+    8.64,
+    9.18
+   ],
+   "texto": "ele levar",
+   "destaque": []
+  },
+  {
+   "src": [
+    9.18,
+    9.74
+   ],
+   "texto": "uma pessoa",
+   "destaque": []
+  },
+  {
+   "src": [
+    9.74,
+    11.66
+   ],
+   "texto": "importante que ajude",
+   "destaque": [
+    "importante"
+   ]
+  },
+  {
+   "src": [
+    11.66,
+    12.14
+   ],
+   "texto": "ele tomar",
+   "destaque": []
+  },
+  {
+   "src": [
+    12.14,
+    12.8
+   ],
+   "texto": "a decisão",
+   "destaque": [
+    "decisão"
+   ]
+  },
+  {
+   "src": [
+    13.02,
+    14.12
+   ],
+   "texto": "não por conta",
+   "destaque": []
+  },
+  {
+   "src": [
+    14.12,
+    15.06
+   ],
+   "texto": "do financeiro",
+   "destaque": [
+    "financeiro"
+   ]
+  },
+  {
+   "src": [
+    15.4,
+    16.48
+   ],
+   "texto": "mas porque",
+   "destaque": []
+  },
+  {
+   "src": [
+    16.48,
+    18.42
+   ],
+   "texto": "é uma decisão",
+   "destaque": [
+    "decisão"
+   ]
+  },
+  {
+   "src": [
+    18.42,
+    19.7
+   ],
+   "texto": "que vai mexer",
+   "destaque": []
+  },
+  {
+   "src": [
+    19.7,
+    20.56
+   ],
+   "texto": "na estética",
+   "destaque": [
+    "estética"
+   ]
+  },
+  {
+   "src": [
+    20.78,
+    21.5
+   ],
+   "texto": "que vai mexer",
+   "destaque": []
+  },
+  {
+   "src": [
+    21.5,
+    22.98
+   ],
+   "texto": "na autoestima",
+   "destaque": [
+    "autoestima"
+   ]
+  },
+  {
+   "src": [
+    22.98,
+    23.92
+   ],
+   "texto": "daquela pessoa",
+   "destaque": []
+  },
+  {
+   "src": [
+    24.42,
+    25.24
+   ],
+   "texto": "é uma decisão",
+   "destaque": [
+    "decisão"
+   ]
+  },
+  {
+   "src": [
+    25.24,
+    25.74
+   ],
+   "texto": "que ele precisa",
+   "destaque": []
+  },
+  {
+   "src": [
+    25.74,
+    26.52
+   ],
+   "texto": "fazer em conjunto",
+   "destaque": []
+  },
+  {
+   "src": [
+    26.52,
+    27.02
+   ],
+   "texto": "com a pessoa",
+   "destaque": []
+  },
+  {
+   "src": [
+    27.02,
+    27.66
+   ],
+   "texto": "que ele mais",
+   "destaque": []
+  },
+  {
+   "src": [
+    27.66,
+    28.080000000000002
+   ],
+   "texto": "confia",
+   "destaque": [
+    "confia"
+   ]
+  },
+  {
+   "src": [
+    41.02,
+    42.12
+   ],
+   "texto": "É legal",
+   "destaque": []
+  },
+  {
+   "src": [
+    42.12,
+    42.6
+   ],
+   "texto": "você trazer",
+   "destaque": []
+  },
+  {
+   "src": [
+    42.6,
+    43.3
+   ],
+   "texto": "uma pessoa",
+   "destaque": []
+  },
+  {
+   "src": [
+    43.3,
+    44.4
+   ],
+   "texto": "que você confia",
+   "destaque": [
+    "confia"
+   ]
+  },
+  {
+   "src": [
+    44.54,
+    45.08
+   ],
+   "texto": "uma pessoa",
+   "destaque": []
+  },
+  {
+   "src": [
+    45.08,
+    45.9
+   ],
+   "texto": "que vai",
+   "destaque": []
+  },
+  {
+   "src": [
+    45.9,
+    46.58
+   ],
+   "texto": "te ajudar",
+   "destaque": []
+  },
+  {
+   "src": [
+    46.58,
+    47.42
+   ],
+   "texto": "a tomar",
+   "destaque": []
+  },
+  {
+   "src": [
+    47.42,
+    48.1
+   ],
+   "texto": "uma decisão",
+   "destaque": [
+    "decisão"
+   ]
+  },
+  {
+   "src": [
+    28.34,
+    29.36
+   ],
+   "texto": "Tá vendo",
+   "destaque": []
+  },
+  {
+   "src": [
+    29.36,
+    29.66
+   ],
+   "texto": "que eu não",
+   "destaque": []
+  },
+  {
+   "src": [
+    29.66,
+    30.8
+   ],
+   "texto": "falei em decisor",
+   "destaque": [
+    "decisor"
+   ]
+  },
+  {
+   "src": [
+    30.8,
+    31.3
+   ],
+   "texto": "de compra",
+   "destaque": []
+  },
+  {
+   "src": [
+    31.68,
+    32.84
+   ],
+   "texto": "mas automaticamente",
+   "destaque": []
+  },
+  {
+   "src": [
+    32.84,
+    33.7
+   ],
+   "texto": "ele vai levar",
+   "destaque": []
+  },
+  {
+   "src": [
+    33.7,
+    36.42
+   ],
+   "texto": "o tomador",
+   "destaque": [
+    "tomador"
+   ]
+  },
+  {
+   "src": [
+    36.42,
+    36.98
+   ],
+   "texto": "de decisão?",
+   "destaque": [
+    "decisão?"
+   ]
+  }
+ ],
+ "negrito": [
+  "boas-vindas",
+  "importante",
+  "decisão",
+  "financeiro",
+  "estética",
+  "autoestima",
+  "confia",
+  "decisor",
+  "tomador",
+  "procedimento"
+ ]
+}
