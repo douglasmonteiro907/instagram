@@ -1,0 +1,514 @@
+{
+ "fonte": "bruto.mov",
+ "palavras": "palavras.json",
+ "semente": 41,
+ "segmentos": [
+  [
+   0,
+   6.66
+  ],
+  [
+   28.94,
+   42.68
+  ],
+  [
+   46.7,
+   51.6
+  ],
+  [
+   51.94,
+   53.04
+  ],
+  [
+   53.58,
+   54.339999999999996
+  ],
+  [
+   54.56,
+   57.62
+  ],
+  [
+   58.0,
+   63.12
+  ],
+  [
+   63.38,
+   67.25
+  ]
+ ],
+ "titulo": {
+  "rotulo": "Para médicos",
+  "linhas": [
+   "“Você atende",
+   "pelo convênio?”"
+  ],
+  "destaque": [
+   "convênio?”"
+  ],
+  "ate": 4.0
+ },
+ "enfase": [
+  11.22,
+  30.72,
+  35.64,
+  37.56,
+  50.68,
+  66.18
+ ],
+ "cards": [
+  {
+   "src": [
+    46.72,
+    50.9
+   ],
+   "linhas": [
+    "4",
+    "passos: empatia,",
+    "motivos, contraste",
+    "e uma pergunta"
+   ],
+   "negrito": [
+    "pergunta"
+   ]
+  }
+ ],
+ "overlays": [],
+ "legendas": [
+  {
+   "src": [
+    0.0,
+    0.54
+   ],
+   "texto": "Essa",
+   "destaque": []
+  },
+  {
+   "src": [
+    0.6,
+    1.06
+   ],
+   "texto": "sem dúvida",
+   "destaque": []
+  },
+  {
+   "src": [
+    1.1,
+    1.16
+   ],
+   "texto": "é",
+   "destaque": []
+  },
+  {
+   "src": [
+    1.16,
+    1.76
+   ],
+   "texto": "uma das melhores",
+   "destaque": []
+  },
+  {
+   "src": [
+    1.76,
+    2.48
+   ],
+   "texto": "maneiras",
+   "destaque": []
+  },
+  {
+   "src": [
+    2.48,
+    3.54
+   ],
+   "texto": "para você responder",
+   "destaque": []
+  },
+  {
+   "src": [
+    3.54,
+    4.12
+   ],
+   "texto": "paciente",
+   "destaque": []
+  },
+  {
+   "src": [
+    4.3,
+    4.7
+   ],
+   "texto": "que é apenas",
+   "destaque": []
+  },
+  {
+   "src": [
+    4.7,
+    5.92
+   ],
+   "texto": "atendimento pelo",
+   "destaque": []
+  },
+  {
+   "src": [
+    5.92,
+    6.48
+   ],
+   "texto": "convênio",
+   "destaque": [
+    "convênio"
+   ]
+  },
+  {
+   "src": [
+    29.0,
+    29.98
+   ],
+   "texto": "Primeiro de tudo",
+   "destaque": [
+    "Primeiro"
+   ]
+  },
+  {
+   "src": [
+    29.98,
+    30.36
+   ],
+   "texto": "você responder",
+   "destaque": []
+  },
+  {
+   "src": [
+    30.36,
+    31.18
+   ],
+   "texto": "de forma empática",
+   "destaque": [
+    "empática"
+   ]
+  },
+  {
+   "src": [
+    31.28,
+    31.74
+   ],
+   "texto": "Segundo",
+   "destaque": [
+    "Segundo"
+   ]
+  },
+  {
+   "src": [
+    32.04,
+    32.82
+   ],
+   "texto": "você mostrar",
+   "destaque": []
+  },
+  {
+   "src": [
+    32.82,
+    33.56
+   ],
+   "texto": "os motivos",
+   "destaque": [
+    "motivos"
+   ]
+  },
+  {
+   "src": [
+    33.56,
+    34.18
+   ],
+   "texto": "de você não",
+   "destaque": []
+  },
+  {
+   "src": [
+    34.18,
+    35.64
+   ],
+   "texto": "atender pelo",
+   "destaque": []
+  },
+  {
+   "src": [
+    35.64,
+    36.14
+   ],
+   "texto": "convênio",
+   "destaque": [
+    "convênio"
+   ]
+  },
+  {
+   "src": [
+    36.46,
+    37.0
+   ],
+   "texto": "Terceiro",
+   "destaque": [
+    "Terceiro"
+   ]
+  },
+  {
+   "src": [
+    37.1,
+    37.56
+   ],
+   "texto": "você fazer",
+   "destaque": []
+  },
+  {
+   "src": [
+    37.56,
+    38.52
+   ],
+   "texto": "contrastes",
+   "destaque": [
+    "contrastes"
+   ]
+  },
+  {
+   "src": [
+    38.72,
+    38.76
+   ],
+   "texto": "Por",
+   "destaque": []
+  },
+  {
+   "src": [
+    38.76,
+    39.6
+   ],
+   "texto": "que o convênio",
+   "destaque": [
+    "convênio"
+   ]
+  },
+  {
+   "src": [
+    39.6,
+    40.84
+   ],
+   "texto": "entrega versus",
+   "destaque": []
+  },
+  {
+   "src": [
+    40.84,
+    41.22
+   ],
+   "texto": "o",
+   "destaque": []
+  },
+  {
+   "src": [
+    41.22,
+    42.5
+   ],
+   "texto": "que você entrega?",
+   "destaque": []
+  },
+  {
+   "src": [
+    46.76,
+    47.74
+   ],
+   "texto": "E quarto",
+   "destaque": [
+    "quarto"
+   ]
+  },
+  {
+   "src": [
+    48.08,
+    48.72
+   ],
+   "texto": "finalizar",
+   "destaque": []
+  },
+  {
+   "src": [
+    48.72,
+    49.84
+   ],
+   "texto": "com uma pergunta",
+   "destaque": [
+    "pergunta"
+   ]
+  },
+  {
+   "src": [
+    49.84,
+    50.48
+   ],
+   "texto": "que gere",
+   "destaque": []
+  },
+  {
+   "src": [
+    50.48,
+    51.42
+   ],
+   "texto": "uma reflexão",
+   "destaque": [
+    "reflexão"
+   ]
+  },
+  {
+   "src": [
+    52.0,
+    52.22
+   ],
+   "texto": "Então",
+   "destaque": []
+  },
+  {
+   "src": [
+    52.44,
+    52.86
+   ],
+   "texto": "por exemplo",
+   "destaque": []
+  },
+  {
+   "src": [
+    53.64,
+    54.16
+   ],
+   "texto": "Dona Maria",
+   "destaque": []
+  },
+  {
+   "src": [
+    54.62,
+    55.48
+   ],
+   "texto": "você sabendo",
+   "destaque": []
+  },
+  {
+   "src": [
+    55.48,
+    56.34
+   ],
+   "texto": "de todos esses",
+   "destaque": []
+  },
+  {
+   "src": [
+    56.34,
+    57.44
+   ],
+   "texto": "diferenciais",
+   "destaque": []
+  },
+  {
+   "src": [
+    58.06,
+    58.34
+   ],
+   "texto": "qual",
+   "destaque": []
+  },
+  {
+   "src": [
+    58.34,
+    58.72
+   ],
+   "texto": "o que faz",
+   "destaque": []
+  },
+  {
+   "src": [
+    58.72,
+    59.52
+   ],
+   "texto": "mais sentido",
+   "destaque": []
+  },
+  {
+   "src": [
+    59.52,
+    60.18
+   ],
+   "texto": "para a senhora?",
+   "destaque": []
+  },
+  {
+   "src": [
+    60.34,
+    61.0
+   ],
+   "texto": "Qual a experiência",
+   "destaque": [
+    "experiência"
+   ]
+  },
+  {
+   "src": [
+    61.0,
+    61.82
+   ],
+   "texto": "que a senhora",
+   "destaque": []
+  },
+  {
+   "src": [
+    61.82,
+    62.94
+   ],
+   "texto": "busca receber?",
+   "destaque": []
+  },
+  {
+   "src": [
+    63.44,
+    64.16
+   ],
+   "texto": "O atendimento pelo",
+   "destaque": []
+  },
+  {
+   "src": [
+    64.16,
+    65.48
+   ],
+   "texto": "convênio ou meu",
+   "destaque": [
+    "convênio"
+   ]
+  },
+  {
+   "src": [
+    65.48,
+    66.0
+   ],
+   "texto": "atendimento",
+   "destaque": []
+  },
+  {
+   "src": [
+    66.0,
+    66.58
+   ],
+   "texto": "no particular?",
+   "destaque": [
+    "particular?"
+   ]
+  }
+ ],
+ "negrito": [
+  "convênio",
+  "empática",
+  "motivos",
+  "contrastes",
+  "pergunta",
+  "reflexão",
+  "particular",
+  "experiência",
+  "Primeiro",
+  "Segundo",
+  "Terceiro",
+  "quarto"
+ ]
+}
