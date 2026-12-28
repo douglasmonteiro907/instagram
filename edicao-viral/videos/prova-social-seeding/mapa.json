@@ -1,0 +1,587 @@
+{
+ "fonte": "bruto.mov",
+ "palavras": "palavras.json",
+ "semente": 83,
+ "segmentos": [
+  [
+   5.28,
+   9.94
+  ],
+  [
+   12.36,
+   19.7
+  ],
+  [
+   19.96,
+   22.44
+  ],
+  [
+   22.8,
+   23.56
+  ],
+  [
+   25.3,
+   25.64
+  ],
+  [
+   26.95,
+   38.8
+  ],
+  [
+   39.56,
+   48.02
+  ],
+  [
+   48.86,
+   56.92
+  ]
+ ],
+ "titulo": {
+  "rotulo": "Para médicos",
+  "linhas": [
+   "A prova social",
+   "que não parece",
+   "prova social."
+  ],
+  "destaque": [
+   "não",
+   "parece"
+  ],
+  "ate": 4.2
+ },
+ "enfase": [
+  7.14,
+  9.08,
+  17.42,
+  21.9,
+  32.8,
+  38.4,
+  52.68
+ ],
+ "cards": [],
+ "overlays": [
+  {
+   "tipo": "prova",
+   "arquivo": "prova.jpg",
+   "src": [
+    31.9,
+    35.0
+   ],
+   "y": 0.42,
+   "largura": 860
+  }
+ ],
+ "legendas": [
+  {
+   "src": [
+    5.34,
+    6.26
+   ],
+   "texto": "Tem uma coisa",
+   "destaque": []
+  },
+  {
+   "src": [
+    6.26,
+    6.58
+   ],
+   "texto": "que a gente",
+   "destaque": []
+  },
+  {
+   "src": [
+    6.58,
+    8.08
+   ],
+   "texto": "chama de seeding",
+   "destaque": [
+    "seeding"
+   ]
+  },
+  {
+   "src": [
+    8.34,
+    8.82
+   ],
+   "texto": "seeding",
+   "destaque": [
+    "seeding"
+   ]
+  },
+  {
+   "src": [
+    8.82,
+    9.8
+   ],
+   "texto": "é uma sementinha",
+   "destaque": [
+    "sementinha"
+   ]
+  },
+  {
+   "src": [
+    12.42,
+    12.7
+   ],
+   "texto": "Ele",
+   "destaque": []
+  },
+  {
+   "src": [
+    12.7,
+    13.46
+   ],
+   "texto": "é uma técnica",
+   "destaque": [
+    "técnica"
+   ]
+  },
+  {
+   "src": [
+    13.46,
+    13.98
+   ],
+   "texto": "que a gente",
+   "destaque": []
+  },
+  {
+   "src": [
+    13.98,
+    16.38
+   ],
+   "texto": "utiliza como",
+   "destaque": []
+  },
+  {
+   "src": [
+    16.38,
+    16.78
+   ],
+   "texto": "se fosse",
+   "destaque": []
+  },
+  {
+   "src": [
+    16.78,
+    18.04
+   ],
+   "texto": "uma prova social",
+   "destaque": [
+    "prova",
+    "social"
+   ]
+  },
+  {
+   "src": [
+    18.04,
+    18.58
+   ],
+   "texto": "mascarada",
+   "destaque": []
+  },
+  {
+   "src": [
+    18.58,
+    19.56
+   ],
+   "texto": "de prova social",
+   "destaque": [
+    "prova",
+    "social"
+   ]
+  },
+  {
+   "src": [
+    20.02,
+    20.66
+   ],
+   "texto": "É uma prova",
+   "destaque": [
+    "prova"
+   ]
+  },
+  {
+   "src": [
+    20.66,
+    21.28
+   ],
+   "texto": "social que não",
+   "destaque": [
+    "social"
+   ]
+  },
+  {
+   "src": [
+    21.28,
+    21.68
+   ],
+   "texto": "parece ser",
+   "destaque": []
+  },
+  {
+   "src": [
+    21.68,
+    22.3
+   ],
+   "texto": "uma prova social",
+   "destaque": [
+    "prova",
+    "social"
+   ]
+  },
+  {
+   "src": [
+    22.86,
+    22.96
+   ],
+   "texto": "Então",
+   "destaque": []
+  },
+  {
+   "src": [
+    23.14,
+    23.42
+   ],
+   "texto": "por exemplo",
+   "destaque": []
+  },
+  {
+   "src": [
+    27.0,
+    28.26
+   ],
+   "texto": "vou te mostrar como",
+   "destaque": []
+  },
+  {
+   "src": [
+    28.26,
+    28.72
+   ],
+   "texto": "conduzir",
+   "destaque": []
+  },
+  {
+   "src": [
+    28.72,
+    29.32
+   ],
+   "texto": "uma consulta",
+   "destaque": [
+    "consulta"
+   ]
+  },
+  {
+   "src": [
+    29.34,
+    29.84
+   ],
+   "texto": "Inclusive",
+   "destaque": []
+  },
+  {
+   "src": [
+    29.88,
+    30.26
+   ],
+   "texto": "depois",
+   "destaque": []
+  },
+  {
+   "src": [
+    30.26,
+    30.58
+   ],
+   "texto": "que a gente",
+   "destaque": []
+  },
+  {
+   "src": [
+    30.58,
+    31.54
+   ],
+   "texto": "aplicou isso nesse",
+   "destaque": []
+  },
+  {
+   "src": [
+    31.54,
+    32.12
+   ],
+   "texto": "médico aqui",
+   "destaque": []
+  },
+  {
+   "src": [
+    32.2,
+    32.8
+   ],
+   "texto": "olha o faturamento",
+   "destaque": [
+    "faturamento"
+   ]
+  },
+  {
+   "src": [
+    32.8,
+    33.32
+   ],
+   "texto": "dele",
+   "destaque": []
+  },
+  {
+   "src": [
+    33.44,
+    33.68
+   ],
+   "texto": "Eu mostro",
+   "destaque": []
+  },
+  {
+   "src": [
+    33.68,
+    34.36
+   ],
+   "texto": "uma prova social",
+   "destaque": [
+    "prova",
+    "social"
+   ]
+  },
+  {
+   "src": [
+    34.36,
+    34.9
+   ],
+   "texto": "sem mostrar",
+   "destaque": []
+  },
+  {
+   "src": [
+    35.12,
+    35.3
+   ],
+   "texto": "ou seja",
+   "destaque": []
+  },
+  {
+   "src": [
+    35.6,
+    36.46
+   ],
+   "texto": "sem falar",
+   "destaque": []
+  },
+  {
+   "src": [
+    36.46,
+    37.84
+   ],
+   "texto": "que eu tenho",
+   "destaque": []
+  },
+  {
+   "src": [
+    37.84,
+    38.66
+   ],
+   "texto": "esse resultado aqui",
+   "destaque": [
+    "resultado"
+   ]
+  },
+  {
+   "src": [
+    39.62,
+    39.84
+   ],
+   "texto": "Então",
+   "destaque": []
+  },
+  {
+   "src": [
+    39.96,
+    42.42
+   ],
+   "texto": "eu estou conduzindo",
+   "destaque": []
+  },
+  {
+   "src": [
+    42.42,
+    43.96
+   ],
+   "texto": "uma conversa",
+   "destaque": []
+  },
+  {
+   "src": [
+    43.98,
+    44.66
+   ],
+   "texto": "incorporando",
+   "destaque": []
+  },
+  {
+   "src": [
+    44.66,
+    45.58
+   ],
+   "texto": "uma prova social",
+   "destaque": [
+    "prova",
+    "social"
+   ]
+  },
+  {
+   "src": [
+    45.58,
+    46.06
+   ],
+   "texto": "mascarada",
+   "destaque": []
+  },
+  {
+   "src": [
+    46.06,
+    47.2
+   ],
+   "texto": "de prova social",
+   "destaque": [
+    "prova",
+    "social"
+   ]
+  },
+  {
+   "src": [
+    47.58,
+    47.879999999999995
+   ],
+   "texto": "entende?",
+   "destaque": []
+  },
+  {
+   "src": [
+    48.92,
+    50.1
+   ],
+   "texto": "Mas na cabeça",
+   "destaque": []
+  },
+  {
+   "src": [
+    50.1,
+    50.66
+   ],
+   "texto": "eles vão dizer",
+   "destaque": []
+  },
+  {
+   "src": [
+    50.8,
+    51.14
+   ],
+   "texto": "caraca",
+   "destaque": []
+  },
+  {
+   "src": [
+    51.34,
+    51.6
+   ],
+   "texto": "realmente",
+   "destaque": []
+  },
+  {
+   "src": [
+    51.6,
+    51.84
+   ],
+   "texto": "o",
+   "destaque": []
+  },
+  {
+   "src": [
+    51.84,
+    52.08
+   ],
+   "texto": "que ele está",
+   "destaque": []
+  },
+  {
+   "src": [
+    52.08,
+    52.68
+   ],
+   "texto": "falando aqui",
+   "destaque": []
+  },
+  {
+   "src": [
+    52.68,
+    53.92
+   ],
+   "texto": "funciona porque",
+   "destaque": [
+    "funciona"
+   ]
+  },
+  {
+   "src": [
+    53.92,
+    54.3
+   ],
+   "texto": "eu estou mostrando",
+   "destaque": []
+  },
+  {
+   "src": [
+    54.3,
+    54.86
+   ],
+   "texto": "uma prova social",
+   "destaque": [
+    "prova",
+    "social"
+   ]
+  },
+  {
+   "src": [
+    54.86,
+    55.5
+   ],
+   "texto": "sem parecer",
+   "destaque": []
+  },
+  {
+   "src": [
+    55.5,
+    56.22
+   ],
+   "texto": "que é só",
+   "destaque": []
+  },
+  {
+   "src": [
+    56.22,
+    56.779999999999994
+   ],
+   "texto": "prova social",
+   "destaque": [
+    "prova",
+    "social"
+   ]
+  }
+ ],
+ "negrito": [
+  "seeding",
+  "sementinha",
+  "técnica",
+  "prova",
+  "social",
+  "consulta",
+  "faturamento",
+  "resultado",
+  "funciona"
+ ]
+}
