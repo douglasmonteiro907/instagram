@@ -1,0 +1,616 @@
+{
+ "fonte": "bruto.mov",
+ "palavras": "palavras.json",
+ "semente": 101,
+ "segmentos": [
+  [
+   22.96,
+   25.22
+  ],
+  [
+   25.5,
+   26.4
+  ],
+  [
+   0,
+   4.58
+  ],
+  [
+   12.68,
+   17.02
+  ],
+  [
+   29.98,
+   31.98
+  ],
+  [
+   35.08,
+   37.54
+  ],
+  [
+   39.72,
+   47.42
+  ],
+  [
+   47.86,
+   54.74
+  ],
+  [
+   59.82,
+   62.82
+  ],
+  [
+   82.74,
+   90.7
+  ],
+  [
+   96.48,
+   98.47
+  ]
+ ],
+ "titulo": {
+  "rotulo": "Para médicos",
+  "linhas": [
+   "“Vou conversar",
+   "com meu marido.”"
+  ],
+  "destaque": [
+   "marido.”"
+  ],
+  "ate": 4.0
+ },
+ "enfase": [
+  24.7,
+  25.56,
+  16.4,
+  36.18,
+  46.9,
+  54.14,
+  60.64,
+  85.8,
+  97.98
+ ],
+ "cards": [],
+ "overlays": [],
+ "legendas": [
+  {
+   "src": [
+    23.02,
+    23.42
+   ],
+   "texto": "Ela sai",
+   "destaque": []
+  },
+  {
+   "src": [
+    23.42,
+    23.62
+   ],
+   "texto": "de lá",
+   "destaque": []
+  },
+  {
+   "src": [
+    23.62,
+    23.82
+   ],
+   "texto": "e fala assim",
+   "destaque": []
+  },
+  {
+   "src": [
+    23.82,
+    23.9
+   ],
+   "texto": "não",
+   "destaque": []
+  },
+  {
+   "src": [
+    23.94,
+    24.12
+   ],
+   "texto": "vou ter",
+   "destaque": []
+  },
+  {
+   "src": [
+    24.12,
+    24.48
+   ],
+   "texto": "que conversar",
+   "destaque": []
+  },
+  {
+   "src": [
+    24.48,
+    25.08
+   ],
+   "texto": "com meu marido",
+   "destaque": [
+    "marido"
+   ]
+  },
+  {
+   "src": [
+    25.56,
+    25.92
+   ],
+   "texto": "Típico",
+   "destaque": [
+    "Típico"
+   ]
+  },
+  {
+   "src": [
+    26.28,
+    26.34
+   ],
+   "texto": "né?",
+   "destaque": []
+  },
+  {
+   "src": [
+    0.0,
+    1.14
+   ],
+   "texto": "A minha esposa",
+   "destaque": [
+    "esposa"
+   ]
+  },
+  {
+   "src": [
+    1.14,
+    2.3
+   ],
+   "texto": "vai fazer",
+   "destaque": []
+  },
+  {
+   "src": [
+    2.3,
+    3.52
+   ],
+   "texto": "uma consulta",
+   "destaque": []
+  },
+  {
+   "src": [
+    3.52,
+    3.9
+   ],
+   "texto": "para fazer",
+   "destaque": []
+  },
+  {
+   "src": [
+    3.9,
+    4.44
+   ],
+   "texto": "um tratamento",
+   "destaque": []
+  },
+  {
+   "src": [
+    12.74,
+    13.02
+   ],
+   "texto": "E aí",
+   "destaque": []
+  },
+  {
+   "src": [
+    13.02,
+    13.68
+   ],
+   "texto": "ela não fecha",
+   "destaque": []
+  },
+  {
+   "src": [
+    13.68,
+    14.22
+   ],
+   "texto": "ali na hora",
+   "destaque": []
+  },
+  {
+   "src": [
+    14.22,
+    14.6
+   ],
+   "texto": "porque",
+   "destaque": []
+  },
+  {
+   "src": [
+    14.6,
+    15.7
+   ],
+   "texto": "é um investimento",
+   "destaque": [
+    "investimento"
+   ]
+  },
+  {
+   "src": [
+    15.7,
+    16.88
+   ],
+   "texto": "relativamente alto",
+   "destaque": [
+    "alto"
+   ]
+  },
+  {
+   "src": [
+    30.04,
+    30.74
+   ],
+   "texto": "O que acontece",
+   "destaque": []
+  },
+  {
+   "src": [
+    30.74,
+    31.38
+   ],
+   "texto": "quando ela chega",
+   "destaque": []
+  },
+  {
+   "src": [
+    31.38,
+    31.84
+   ],
+   "texto": "em casa?",
+   "destaque": []
+  },
+  {
+   "src": [
+    35.14,
+    35.92
+   ],
+   "texto": "Eu não tive",
+   "destaque": []
+  },
+  {
+   "src": [
+    35.92,
+    36.7
+   ],
+   "texto": "a mesma experiência",
+   "destaque": [
+    "experiência"
+   ]
+  },
+  {
+   "src": [
+    36.7,
+    37.4
+   ],
+   "texto": "que ela teve",
+   "destaque": []
+  },
+  {
+   "src": [
+    39.78,
+    40.46
+   ],
+   "texto": "Eu não tive",
+   "destaque": []
+  },
+  {
+   "src": [
+    40.46,
+    42.2
+   ],
+   "texto": "a mesma experiência",
+   "destaque": [
+    "experiência"
+   ]
+  },
+  {
+   "src": [
+    42.2,
+    43.22
+   ],
+   "texto": "que ela viveu",
+   "destaque": []
+  },
+  {
+   "src": [
+    43.22,
+    43.8
+   ],
+   "texto": "na clínica",
+   "destaque": [
+    "clínica"
+   ]
+  },
+  {
+   "src": [
+    43.82,
+    44.42
+   ],
+   "texto": "desde a chegada",
+   "destaque": []
+  },
+  {
+   "src": [
+    44.42,
+    45.32
+   ],
+   "texto": "da recepção",
+   "destaque": [
+    "recepção"
+   ]
+  },
+  {
+   "src": [
+    45.52,
+    46.5
+   ],
+   "texto": "a experiência",
+   "destaque": [
+    "experiência"
+   ]
+  },
+  {
+   "src": [
+    46.5,
+    47.28
+   ],
+   "texto": "do ambiente",
+   "destaque": [
+    "ambiente"
+   ]
+  },
+  {
+   "src": [
+    47.92,
+    48.48
+   ],
+   "texto": "Eu não tive",
+   "destaque": []
+  },
+  {
+   "src": [
+    48.48,
+    49.12
+   ],
+   "texto": "a experiência",
+   "destaque": [
+    "experiência"
+   ]
+  },
+  {
+   "src": [
+    49.12,
+    50.22
+   ],
+   "texto": "de como",
+   "destaque": []
+  },
+  {
+   "src": [
+    50.22,
+    51.92
+   ],
+   "texto": "o médico conduziu",
+   "destaque": [
+    "médico"
+   ]
+  },
+  {
+   "src": [
+    51.92,
+    52.64
+   ],
+   "texto": "a explicação",
+   "destaque": []
+  },
+  {
+   "src": [
+    52.64,
+    53.32
+   ],
+   "texto": "e o porquê",
+   "destaque": []
+  },
+  {
+   "src": [
+    53.32,
+    53.9
+   ],
+   "texto": "que aquilo era",
+   "destaque": []
+  },
+  {
+   "src": [
+    53.9,
+    54.6
+   ],
+   "texto": "o melhor tratamento",
+   "destaque": []
+  },
+  {
+   "src": [
+    59.88,
+    60.18
+   ],
+   "texto": "Porque na minha",
+   "destaque": []
+  },
+  {
+   "src": [
+    60.18,
+    61.7
+   ],
+   "texto": "cabeça é caro",
+   "destaque": [
+    "caro"
+   ]
+  },
+  {
+   "src": [
+    61.72,
+    62.68
+   ],
+   "texto": "não um investimento",
+   "destaque": [
+    "investimento"
+   ]
+  },
+  {
+   "src": [
+    82.8,
+    83.28
+   ],
+   "texto": "Cara",
+   "destaque": []
+  },
+  {
+   "src": [
+    83.54,
+    84.52
+   ],
+   "texto": "a percepção",
+   "destaque": [
+    "percepção"
+   ]
+  },
+  {
+   "src": [
+    84.52,
+    85.36
+   ],
+   "texto": "e a experiência",
+   "destaque": [
+    "experiência"
+   ]
+  },
+  {
+   "src": [
+    85.36,
+    85.8
+   ],
+   "texto": "completamente",
+   "destaque": []
+  },
+  {
+   "src": [
+    85.8,
+    86.44
+   ],
+   "texto": "diferentes",
+   "destaque": []
+  },
+  {
+   "src": [
+    86.44,
+    86.92
+   ],
+   "texto": "que ela chega",
+   "destaque": []
+  },
+  {
+   "src": [
+    86.92,
+    87.22
+   ],
+   "texto": "em casa",
+   "destaque": []
+  },
+  {
+   "src": [
+    87.22,
+    87.54
+   ],
+   "texto": "para mim",
+   "destaque": []
+  },
+  {
+   "src": [
+    87.54,
+    87.86
+   ],
+   "texto": "e fala assim",
+   "destaque": []
+  },
+  {
+   "src": [
+    88.42,
+    89.12
+   ],
+   "texto": "o tratamento tem",
+   "destaque": []
+  },
+  {
+   "src": [
+    89.12,
+    89.38
+   ],
+   "texto": "isso",
+   "destaque": []
+  },
+  {
+   "src": [
+    89.38,
+    89.88
+   ],
+   "texto": "e se isso",
+   "destaque": []
+  },
+  {
+   "src": [
+    89.88,
+    90.16
+   ],
+   "texto": "o valor",
+   "destaque": []
+  },
+  {
+   "src": [
+    90.16,
+    90.56
+   ],
+   "texto": "é tal",
+   "destaque": []
+  },
+  {
+   "src": [
+    96.54,
+    97.58
+   ],
+   "texto": "isso tudo influencia",
+   "destaque": []
+  },
+  {
+   "src": [
+    97.58,
+    98.36
+   ],
+   "texto": "na venda",
+   "destaque": [
+    "venda"
+   ]
+  }
+ ],
+ "negrito": [
+  "marido",
+  "Típico",
+  "esposa",
+  "investimento",
+  "alto",
+  "experiência",
+  "clínica",
+  "recepção",
+  "ambiente",
+  "médico",
+  "caro",
+  "percepção",
+  "venda"
+ ]
+}
