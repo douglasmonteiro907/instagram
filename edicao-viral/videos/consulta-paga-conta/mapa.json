@@ -1,0 +1,529 @@
+{
+ "fonte": "bruto.mov",
+ "palavras": "palavras.json",
+ "semente": 37,
+ "segmentos": [
+  [
+   87.28,
+   90.04
+  ],
+  [
+   90.28,
+   94.36
+  ],
+  [
+   96.7,
+   98.7
+  ],
+  [
+   23.34,
+   40.5
+  ],
+  [
+   40.72,
+   46.22
+  ],
+  [
+   48.9,
+   49.98
+  ],
+  [
+   54.82,
+   56.88
+  ],
+  [
+   67.38,
+   72.46
+  ]
+ ],
+ "titulo": {
+  "rotulo": "Para médicos",
+  "linhas": [
+   "Consulta paga conta.",
+   "Não gera lucro."
+  ],
+  "destaque": [
+   "lucro."
+  ],
+  "ate": 4.0
+ },
+ "enfase": [
+  89.5,
+  92.96,
+  32.28,
+  39.56,
+  49.2,
+  68.06,
+  71.04
+ ],
+ "cards": [
+  {
+   "src": [
+    34.4,
+    40.1
+   ],
+   "linhas": [
+    "3",
+    "efeitos do",
+    "tratamento avulso:",
+    "frustração, sem",
+    "resultado, má fama"
+   ],
+   "negrito": [
+    "avulso:"
+   ]
+  }
+ ],
+ "overlays": [],
+ "legendas": [
+  {
+   "src": [
+    87.34,
+    87.9
+   ],
+   "texto": "Se você só",
+   "destaque": []
+  },
+  {
+   "src": [
+    87.9,
+    89.02
+   ],
+   "texto": "tira consulta",
+   "destaque": []
+  },
+  {
+   "src": [
+    89.06,
+    89.42
+   ],
+   "texto": "você tem",
+   "destaque": []
+  },
+  {
+   "src": [
+    89.42,
+    89.86
+   ],
+   "texto": "um problema",
+   "destaque": [
+    "problema"
+   ]
+  },
+  {
+   "src": [
+    90.34,
+    91.7
+   ],
+   "texto": "porque consulta paga",
+   "destaque": []
+  },
+  {
+   "src": [
+    91.7,
+    92.06
+   ],
+   "texto": "conta",
+   "destaque": [
+    "conta"
+   ]
+  },
+  {
+   "src": [
+    92.44,
+    92.5
+   ],
+   "texto": "mas",
+   "destaque": []
+  },
+  {
+   "src": [
+    92.5,
+    92.96
+   ],
+   "texto": "o que gera",
+   "destaque": []
+  },
+  {
+   "src": [
+    92.96,
+    94.38
+   ],
+   "texto": "lucro e faturamento",
+   "destaque": [
+    "lucro",
+    "faturamento"
+   ]
+  },
+  {
+   "src": [
+    96.74,
+    97.62
+   ],
+   "texto": "é plano",
+   "destaque": []
+  },
+  {
+   "src": [
+    97.62,
+    98.68
+   ],
+   "texto": "de acompanhamento",
+   "destaque": [
+    "acompanhamento"
+   ]
+  },
+  {
+   "src": [
+    23.4,
+    23.84
+   ],
+   "texto": "Quando a gente",
+   "destaque": []
+  },
+  {
+   "src": [
+    23.84,
+    25.16
+   ],
+   "texto": "vende tratamentos",
+   "destaque": []
+  },
+  {
+   "src": [
+    25.46,
+    26.12
+   ],
+   "texto": "procedimentos",
+   "destaque": []
+  },
+  {
+   "src": [
+    26.42,
+    26.86
+   ],
+   "texto": "avulso",
+   "destaque": [
+    "avulso"
+   ]
+  },
+  {
+   "src": [
+    27.06,
+    27.96
+   ],
+   "texto": "eu não consigo",
+   "destaque": []
+  },
+  {
+   "src": [
+    27.96,
+    29.12
+   ],
+   "texto": "gerar o valor",
+   "destaque": [
+    "valor"
+   ]
+  },
+  {
+   "src": [
+    29.12,
+    29.82
+   ],
+   "texto": "que eu quero",
+   "destaque": []
+  },
+  {
+   "src": [
+    29.82,
+    30.6
+   ],
+   "texto": "e o paciente",
+   "destaque": []
+  },
+  {
+   "src": [
+    30.78,
+    31.4
+   ],
+   "texto": "na maioria",
+   "destaque": []
+  },
+  {
+   "src": [
+    31.4,
+    31.9
+   ],
+   "texto": "das vezes",
+   "destaque": []
+  },
+  {
+   "src": [
+    32.28,
+    33.5
+   ],
+   "texto": "abandona o meu",
+   "destaque": [
+    "abandona"
+   ]
+  },
+  {
+   "src": [
+    33.5,
+    34.08
+   ],
+   "texto": "tratamento",
+   "destaque": []
+  },
+  {
+   "src": [
+    34.48,
+    36.04
+   ],
+   "texto": "Então isso frustra",
+   "destaque": []
+  },
+  {
+   "src": [
+    36.04,
+    36.32
+   ],
+   "texto": "ele",
+   "destaque": []
+  },
+  {
+   "src": [
+    36.42,
+    37.0
+   ],
+   "texto": "ele não tem",
+   "destaque": []
+  },
+  {
+   "src": [
+    37.0,
+    37.62
+   ],
+   "texto": "um resultado",
+   "destaque": [
+    "resultado"
+   ]
+  },
+  {
+   "src": [
+    37.62,
+    38.3
+   ],
+   "texto": "esperado",
+   "destaque": []
+  },
+  {
+   "src": [
+    38.3,
+    38.68
+   ],
+   "texto": "e ele ainda",
+   "destaque": []
+  },
+  {
+   "src": [
+    38.68,
+    39.56
+   ],
+   "texto": "pode sair falando",
+   "destaque": []
+  },
+  {
+   "src": [
+    39.56,
+    40.32
+   ],
+   "texto": "mal de você",
+   "destaque": []
+  },
+  {
+   "src": [
+    40.78,
+    41.14
+   ],
+   "texto": "Então quando",
+   "destaque": []
+  },
+  {
+   "src": [
+    41.14,
+    41.54
+   ],
+   "texto": "você tem",
+   "destaque": []
+  },
+  {
+   "src": [
+    41.54,
+    41.96
+   ],
+   "texto": "um plano",
+   "destaque": []
+  },
+  {
+   "src": [
+    41.96,
+    42.88
+   ],
+   "texto": "de acompanhamento",
+   "destaque": [
+    "acompanhamento"
+   ]
+  },
+  {
+   "src": [
+    42.88,
+    43.66
+   ],
+   "texto": "do início",
+   "destaque": []
+  },
+  {
+   "src": [
+    43.8,
+    44.32
+   ],
+   "texto": "meio e fim",
+   "destaque": []
+  },
+  {
+   "src": [
+    44.32,
+    44.98
+   ],
+   "texto": "do tratamento",
+   "destaque": []
+  },
+  {
+   "src": [
+    45.12,
+    46.2
+   ],
+   "texto": "você consegue",
+   "destaque": []
+  },
+  {
+   "src": [
+    48.96,
+    49.46
+   ],
+   "texto": "mais valor",
+   "destaque": [
+    "valor"
+   ]
+  },
+  {
+   "src": [
+    49.46,
+    50.0
+   ],
+   "texto": "para ele",
+   "destaque": []
+  },
+  {
+   "src": [
+    54.84,
+    55.5
+   ],
+   "texto": "para ele ter",
+   "destaque": []
+  },
+  {
+   "src": [
+    55.5,
+    56.02
+   ],
+   "texto": "o resultado",
+   "destaque": [
+    "resultado"
+   ]
+  },
+  {
+   "src": [
+    56.02,
+    56.7
+   ],
+   "texto": "que ele espera",
+   "destaque": []
+  },
+  {
+   "src": [
+    67.44,
+    67.96
+   ],
+   "texto": "você melhora",
+   "destaque": []
+  },
+  {
+   "src": [
+    67.96,
+    68.38
+   ],
+   "texto": "a qualidade",
+   "destaque": [
+    "qualidade"
+   ]
+  },
+  {
+   "src": [
+    68.38,
+    68.82
+   ],
+   "texto": "de vida",
+   "destaque": []
+  },
+  {
+   "src": [
+    68.82,
+    69.8
+   ],
+   "texto": "do seu paciente",
+   "destaque": []
+  },
+  {
+   "src": [
+    69.8,
+    70.66
+   ],
+   "texto": "e ele sai",
+   "destaque": []
+  },
+  {
+   "src": [
+    70.66,
+    71.52
+   ],
+   "texto": "falando bem",
+   "destaque": [
+    "bem"
+   ]
+  },
+  {
+   "src": [
+    71.52,
+    72.28
+   ],
+   "texto": "de você",
+   "destaque": []
+  }
+ ],
+ "negrito": [
+  "problema",
+  "conta",
+  "lucro",
+  "faturamento",
+  "acompanhamento",
+  "avulso",
+  "abandona",
+  "resultado",
+  "valor",
+  "linha",
+  "qualidade",
+  "bem"
+ ]
+}
