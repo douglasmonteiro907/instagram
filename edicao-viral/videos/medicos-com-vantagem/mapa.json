@@ -1,0 +1,561 @@
+{
+ "fonte": "bruto.mov",
+ "palavras": "palavras.json",
+ "semente": 61,
+ "segmentos": [
+  [
+   0,
+   5.98
+  ],
+  [
+   7.4,
+   13.32
+  ],
+  [
+   13.52,
+   15.42
+  ],
+  [
+   15.76,
+   19.7
+  ],
+  [
+   24.1,
+   29.06
+  ],
+  [
+   33.66,
+   41.32
+  ],
+  [
+   41.66,
+   45.94
+  ],
+  [
+   56.74,
+   61.9
+  ],
+  [
+   65.52,
+   71.26
+  ]
+ ],
+ "titulo": {
+  "rotulo": "Para médicos",
+  "linhas": [
+   "O que esses médicos",
+   "sabem que você",
+   "ainda não sabe?"
+  ],
+  "destaque": [
+   "ainda",
+   "não",
+   "sabe?"
+  ],
+  "ate": 4.2
+ },
+ "enfase": [
+  3.96,
+  12.34,
+  14.78,
+  31.26,
+  36.8,
+  39.74,
+  45.4,
+  61.36,
+  70.74
+ ],
+ "cards": [
+  {
+   "src": [
+    33.68,
+    41.2
+   ],
+   "linhas": [
+    "3",
+    "pilares: gerar,",
+    "controlar e",
+    "converter demanda"
+   ],
+   "negrito": [
+    "converter"
+   ]
+  }
+ ],
+ "overlays": [],
+ "legendas": [
+  {
+   "src": [
+    0.0,
+    1.26
+   ],
+   "texto": "Existe um pequeno",
+   "destaque": []
+  },
+  {
+   "src": [
+    1.26,
+    2.24
+   ],
+   "texto": "grupo de médicos",
+   "destaque": []
+  },
+  {
+   "src": [
+    2.24,
+    2.64
+   ],
+   "texto": "no Brasil",
+   "destaque": []
+  },
+  {
+   "src": [
+    2.64,
+    3.96
+   ],
+   "texto": "que possuem vantagem",
+   "destaque": [
+    "vantagem"
+   ]
+  },
+  {
+   "src": [
+    3.96,
+    4.82
+   ],
+   "texto": "competitiva",
+   "destaque": [
+    "competitiva"
+   ]
+  },
+  {
+   "src": [
+    4.82,
+    5.64
+   ],
+   "texto": "em relação aos",
+   "destaque": []
+  },
+  {
+   "src": [
+    5.64,
+    5.84
+   ],
+   "texto": "demais",
+   "destaque": []
+  },
+  {
+   "src": [
+    7.46,
+    8.74
+   ],
+   "texto": "Esses profissionais",
+   "destaque": []
+  },
+  {
+   "src": [
+    8.9,
+    10.42
+   ],
+   "texto": "eles transformaram",
+   "destaque": []
+  },
+  {
+   "src": [
+    10.42,
+    11.42
+   ],
+   "texto": "o consultório deles",
+   "destaque": []
+  },
+  {
+   "src": [
+    11.42,
+    12.34
+   ],
+   "texto": "em um negócio",
+   "destaque": [
+    "negócio"
+   ]
+  },
+  {
+   "src": [
+    12.34,
+    13.18
+   ],
+   "texto": "previsível",
+   "destaque": [
+    "previsível"
+   ]
+  },
+  {
+   "src": [
+    13.58,
+    14.32
+   ],
+   "texto": "organizado",
+   "destaque": [
+    "organizado"
+   ]
+  },
+  {
+   "src": [
+    14.32,
+    15.280000000000001
+   ],
+   "texto": "e lucrativo",
+   "destaque": [
+    "lucrativo"
+   ]
+  },
+  {
+   "src": [
+    15.82,
+    16.06
+   ],
+   "texto": "E",
+   "destaque": []
+  },
+  {
+   "src": [
+    16.06,
+    17.12
+   ],
+   "texto": "o que esses",
+   "destaque": []
+  },
+  {
+   "src": [
+    17.12,
+    18.06
+   ],
+   "texto": "médicos sabem",
+   "destaque": []
+  },
+  {
+   "src": [
+    18.06,
+    18.92
+   ],
+   "texto": "que os demais",
+   "destaque": []
+  },
+  {
+   "src": [
+    18.92,
+    19.56
+   ],
+   "texto": "não sabem?",
+   "destaque": []
+  },
+  {
+   "src": [
+    24.16,
+    24.96
+   ],
+   "texto": "E na minha",
+   "destaque": []
+  },
+  {
+   "src": [
+    24.96,
+    25.46
+   ],
+   "texto": "concepção",
+   "destaque": []
+  },
+  {
+   "src": [
+    25.54,
+    26.58
+   ],
+   "texto": "existem três pilares",
+   "destaque": [
+    "pilares"
+   ]
+  },
+  {
+   "src": [
+    26.58,
+    27.2
+   ],
+   "texto": "que você precisa",
+   "destaque": []
+  },
+  {
+   "src": [
+    27.2,
+    28.68
+   ],
+   "texto": "dominar para entrar",
+   "destaque": []
+  },
+  {
+   "src": [
+    28.68,
+    29.06
+   ],
+   "texto": "nesse jogo",
+   "destaque": []
+  },
+  {
+   "src": [
+    33.72,
+    34.36
+   ],
+   "texto": "Primeiro",
+   "destaque": []
+  },
+  {
+   "src": [
+    34.44,
+    35.22
+   ],
+   "texto": "saber como gerar",
+   "destaque": [
+    "gerar"
+   ]
+  },
+  {
+   "src": [
+    35.22,
+    35.66
+   ],
+   "texto": "demandas",
+   "destaque": []
+  },
+  {
+   "src": [
+    35.76,
+    36.12
+   ],
+   "texto": "Segundo",
+   "destaque": []
+  },
+  {
+   "src": [
+    36.28,
+    37.46
+   ],
+   "texto": "saber como controlar",
+   "destaque": [
+    "controlar"
+   ]
+  },
+  {
+   "src": [
+    37.46,
+    38.24
+   ],
+   "texto": "a demanda",
+   "destaque": []
+  },
+  {
+   "src": [
+    38.32,
+    38.74
+   ],
+   "texto": "E terceiro",
+   "destaque": []
+  },
+  {
+   "src": [
+    38.84,
+    40.36
+   ],
+   "texto": "saber como converter",
+   "destaque": [
+    "converter"
+   ]
+  },
+  {
+   "src": [
+    40.36,
+    41.18
+   ],
+   "texto": "essa demanda",
+   "destaque": []
+  },
+  {
+   "src": [
+    41.72,
+    42.84
+   ],
+   "texto": "Eles tratam suas",
+   "destaque": []
+  },
+  {
+   "src": [
+    42.84,
+    43.28
+   ],
+   "texto": "clínicas",
+   "destaque": []
+  },
+  {
+   "src": [
+    43.28,
+    44.2
+   ],
+   "texto": "e consultórios como",
+   "destaque": []
+  },
+  {
+   "src": [
+    44.2,
+    44.6
+   ],
+   "texto": "um negócio",
+   "destaque": [
+    "negócio"
+   ]
+  },
+  {
+   "src": [
+    44.84,
+    45.28
+   ],
+   "texto": "não como",
+   "destaque": []
+  },
+  {
+   "src": [
+    45.28,
+    45.8
+   ],
+   "texto": "um emprego",
+   "destaque": [
+    "emprego"
+   ]
+  },
+  {
+   "src": [
+    56.8,
+    57.14
+   ],
+   "texto": "E sabem",
+   "destaque": []
+  },
+  {
+   "src": [
+    57.14,
+    57.86
+   ],
+   "texto": "se posicionar",
+   "destaque": []
+  },
+  {
+   "src": [
+    58.06,
+    58.76
+   ],
+   "texto": "sabem precificar",
+   "destaque": []
+  },
+  {
+   "src": [
+    58.76,
+    59.54
+   ],
+   "texto": "e sabem vender",
+   "destaque": [
+    "vender"
+   ]
+  },
+  {
+   "src": [
+    59.88,
+    60.66
+   ],
+   "texto": "sem parecer",
+   "destaque": []
+  },
+  {
+   "src": [
+    60.66,
+    61.76
+   ],
+   "texto": "que estão vendendo",
+   "destaque": [
+    "vendendo"
+   ]
+  },
+  {
+   "src": [
+    65.58,
+    65.92
+   ],
+   "texto": "E hoje",
+   "destaque": []
+  },
+  {
+   "src": [
+    66.14,
+    66.56
+   ],
+   "texto": "um médico",
+   "destaque": []
+  },
+  {
+   "src": [
+    66.56,
+    67.1
+   ],
+   "texto": "com o melhor",
+   "destaque": []
+  },
+  {
+   "src": [
+    67.1,
+    67.68
+   ],
+   "texto": "currículo",
+   "destaque": [
+    "currículo"
+   ]
+  },
+  {
+   "src": [
+    68.0,
+    69.02
+   ],
+   "texto": "não necessariamente",
+   "destaque": []
+  },
+  {
+   "src": [
+    69.02,
+    69.9
+   ],
+   "texto": "é o médico",
+   "destaque": []
+  },
+  {
+   "src": [
+    69.9,
+    71.12
+   ],
+   "texto": "mais bem pago",
+   "destaque": [
+    "pago"
+   ]
+  }
+ ],
+ "negrito": [
+  "vantagem",
+  "competitiva",
+  "previsível",
+  "organizado",
+  "lucrativo",
+  "pilares",
+  "gerar",
+  "controlar",
+  "converter",
+  "negócio",
+  "emprego",
+  "vender",
+  "vendendo",
+  "currículo",
+  "pago"
+ ]
+}
