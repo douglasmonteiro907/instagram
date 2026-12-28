@@ -1,0 +1,536 @@
+{
+ "fonte": "bruto.mov",
+ "palavras": "palavras.json",
+ "semente": 71,
+ "segmentos": [
+  [
+   5.096,
+   8.116
+  ],
+  [
+   12.796,
+   18.256
+  ],
+  [
+   18.896,
+   22.436
+  ],
+  [
+   23.676,
+   29.316
+  ],
+  [
+   29.896,
+   36.176
+  ],
+  [
+   42.196,
+   45.516
+  ],
+  [
+   64.256,
+   65.816
+  ],
+  [
+   66.296,
+   69.956
+  ],
+  [
+   81.616,
+   86.816
+  ],
+  [
+   89.416,
+   92.066
+  ],
+  [
+   110.456,
+   116.15
+  ]
+ ],
+ "titulo": {
+  "rotulo": "Para médicos",
+  "linhas": [
+   "Secretária pronta",
+   "não existe."
+  ],
+  "destaque": [
+   "não",
+   "existe."
+  ],
+  "ate": 4.0
+ },
+ "enfase": [
+  7.536,
+  16.896,
+  20.876,
+  21.796000000000003,
+  35.556,
+  85.51599999999999,
+  90.216,
+  114.976
+ ],
+ "cards": [
+  {
+   "src": [
+    23.676000000000002,
+    31.296000000000003
+   ],
+   "linhas": [
+    "3",
+    "traços de quem é",
+    "treinável: humildade,",
+    "coragem e responsabilidade"
+   ],
+   "negrito": [
+    "treinável:"
+   ]
+  }
+ ],
+ "overlays": [],
+ "legendas": [
+  {
+   "src": [
+    5.156,
+    6.256
+   ],
+   "texto": "Secretária pronta",
+   "destaque": []
+  },
+  {
+   "src": [
+    6.256,
+    6.996
+   ],
+   "texto": "é a fantasia",
+   "destaque": []
+  },
+  {
+   "src": [
+    6.996,
+    7.976
+   ],
+   "texto": "de chefe preguiçoso",
+   "destaque": [
+    "preguiçoso"
+   ]
+  },
+  {
+   "src": [
+    12.856,
+    13.496
+   ],
+   "texto": "A diferença entre",
+   "destaque": []
+  },
+  {
+   "src": [
+    13.496,
+    14.336
+   ],
+   "texto": "uma contratação",
+   "destaque": []
+  },
+  {
+   "src": [
+    14.336,
+    15.356
+   ],
+   "texto": "que vira custo",
+   "destaque": [
+    "custo"
+   ]
+  },
+  {
+   "src": [
+    15.496,
+    16.336
+   ],
+   "texto": "uma contratação",
+   "destaque": []
+  },
+  {
+   "src": [
+    16.336,
+    17.516
+   ],
+   "texto": "que vira motor",
+   "destaque": [
+    "motor"
+   ]
+  },
+  {
+   "src": [
+    17.516,
+    18.116
+   ],
+   "texto": "do negócio",
+   "destaque": []
+  },
+  {
+   "src": [
+    18.956,
+    20.036
+   ],
+   "texto": "é a pessoa",
+   "destaque": []
+  },
+  {
+   "src": [
+    20.036,
+    20.876
+   ],
+   "texto": "com o coração",
+   "destaque": []
+  },
+  {
+   "src": [
+    20.876,
+    21.436
+   ],
+   "texto": "treinável",
+   "destaque": [
+    "treinável"
+   ]
+  },
+  {
+   "src": [
+    21.516,
+    22.296
+   ],
+   "texto": "não é currículo",
+   "destaque": [
+    "currículo"
+   ]
+  },
+  {
+   "src": [
+    23.736,
+    24.416
+   ],
+   "texto": "a humildade",
+   "destaque": [
+    "humildade"
+   ]
+  },
+  {
+   "src": [
+    24.416,
+    25.336
+   ],
+   "texto": "para aprender",
+   "destaque": []
+  },
+  {
+   "src": [
+    25.336,
+    26.696
+   ],
+   "texto": "a coragem",
+   "destaque": [
+    "coragem"
+   ]
+  },
+  {
+   "src": [
+    27.076,
+    27.736
+   ],
+   "texto": "para testar",
+   "destaque": []
+  },
+  {
+   "src": [
+    27.736,
+    29.176
+   ],
+   "texto": "a responsabilidade",
+   "destaque": [
+    "responsabilidade"
+   ]
+  },
+  {
+   "src": [
+    29.956,
+    32.096
+   ],
+   "texto": "para validar e",
+   "destaque": []
+  },
+  {
+   "src": [
+    32.376,
+    33.376
+   ],
+   "texto": "sem isso",
+   "destaque": []
+  },
+  {
+   "src": [
+    33.656,
+    34.756
+   ],
+   "texto": "qualquer ferramenta",
+   "destaque": []
+  },
+  {
+   "src": [
+    34.756,
+    36.036
+   ],
+   "texto": "vira enfeite",
+   "destaque": [
+    "enfeite"
+   ]
+  },
+  {
+   "src": [
+    42.256,
+    42.776
+   ],
+   "texto": "Eu passei",
+   "destaque": []
+  },
+  {
+   "src": [
+    42.776,
+    44.156
+   ],
+   "texto": "por isso logo",
+   "destaque": []
+  },
+  {
+   "src": [
+    44.156,
+    44.696
+   ],
+   "texto": "no início",
+   "destaque": []
+  },
+  {
+   "src": [
+    44.696,
+    45.376
+   ],
+   "texto": "da clínica",
+   "destaque": []
+  },
+  {
+   "src": [
+    64.316,
+    64.936
+   ],
+   "texto": "Ela não fazia",
+   "destaque": []
+  },
+  {
+   "src": [
+    64.936,
+    65.396
+   ],
+   "texto": "um follow-up",
+   "destaque": [
+    "follow-up"
+   ]
+  },
+  {
+   "src": [
+    66.356,
+    67.096
+   ],
+   "texto": "ela não preenchia",
+   "destaque": []
+  },
+  {
+   "src": [
+    67.096,
+    67.876
+   ],
+   "texto": "uma planilha",
+   "destaque": []
+  },
+  {
+   "src": [
+    68.216,
+    68.816
+   ],
+   "texto": "ela não mudava",
+   "destaque": []
+  },
+  {
+   "src": [
+    68.816,
+    69.816
+   ],
+   "texto": "uma abordagem",
+   "destaque": []
+  },
+  {
+   "src": [
+    81.676,
+    81.896
+   ],
+   "texto": "Então",
+   "destaque": []
+  },
+  {
+   "src": [
+    81.976,
+    82.536
+   ],
+   "texto": "conclusão",
+   "destaque": []
+  },
+  {
+   "src": [
+    82.936,
+    83.456
+   ],
+   "texto": "eu perdi",
+   "destaque": []
+  },
+  {
+   "src": [
+    83.456,
+    84.176
+   ],
+   "texto": "a paciência",
+   "destaque": []
+  },
+  {
+   "src": [
+    84.176,
+    84.716
+   ],
+   "texto": "com ela",
+   "destaque": []
+  },
+  {
+   "src": [
+    85.016,
+    85.316
+   ],
+   "texto": "eu mandei",
+   "destaque": []
+  },
+  {
+   "src": [
+    85.316,
+    85.776
+   ],
+   "texto": "ela ir embora",
+   "destaque": [
+    "embora"
+   ]
+  },
+  {
+   "src": [
+    85.776,
+    86.676
+   ],
+   "texto": "e contratei outra",
+   "destaque": []
+  },
+  {
+   "src": [
+    89.476,
+    89.976
+   ],
+   "texto": "Eu treinei",
+   "destaque": []
+  },
+  {
+   "src": [
+    89.976,
+    90.456
+   ],
+   "texto": "ela do zero",
+   "destaque": [
+    "zero"
+   ]
+  },
+  {
+   "src": [
+    90.456,
+    91.316
+   ],
+   "texto": "e continuo treinando",
+   "destaque": []
+  },
+  {
+   "src": [
+    91.316,
+    91.926
+   ],
+   "texto": "todos os dias",
+   "destaque": []
+  },
+  {
+   "src": [
+    110.516,
+    111.336
+   ],
+   "texto": "a pessoa",
+   "destaque": []
+  },
+  {
+   "src": [
+    111.336,
+    112.176
+   ],
+   "texto": "com o coração",
+   "destaque": []
+  },
+  {
+   "src": [
+    112.176,
+    112.936
+   ],
+   "texto": "treinável",
+   "destaque": [
+    "treinável"
+   ]
+  },
+  {
+   "src": [
+    112.936,
+    113.856
+   ],
+   "texto": "é a melhor",
+   "destaque": []
+  },
+  {
+   "src": [
+    113.856,
+    114.696
+   ],
+   "texto": "pessoa",
+   "destaque": []
+  },
+  {
+   "src": [
+    114.696,
+    115.376
+   ],
+   "texto": "para contratar",
+   "destaque": [
+    "contratar"
+   ]
+  }
+ ],
+ "negrito": [
+  "preguiçoso",
+  "custo",
+  "motor",
+  "treinável",
+  "currículo",
+  "humildade",
+  "coragem",
+  "responsabilidade",
+  "enfeite",
+  "follow-up",
+  "embora",
+  "zero",
+  "contratar"
+ ]
+}
