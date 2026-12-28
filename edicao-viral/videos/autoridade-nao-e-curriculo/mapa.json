@@ -1,0 +1,516 @@
+{
+ "fonte": "bruto.mov",
+ "palavras": "palavras.json",
+ "semente": 17,
+ "segmentos": [
+  [
+   179.14,
+   187.22
+  ],
+  [
+   187.34,
+   188.5
+  ],
+  [
+   194.66,
+   198.95
+  ],
+  [
+   199.18,
+   199.78
+  ],
+  [
+   204.98,
+   214.22
+  ],
+  [
+   216.36,
+   226.06
+  ],
+  [
+   226.82,
+   231.6
+  ]
+ ],
+ "titulo": {
+  "rotulo": "Para médicos",
+  "linhas": [
+   "Seu paciente não",
+   "quer o seu currículo."
+  ],
+  "destaque": [
+   "não",
+   "currículo."
+  ],
+  "ate": 3.8
+ },
+ "enfase": [
+  183.26,
+  187.82,
+  196.1,
+  197.3,
+  207.9,
+  222.24,
+  230.78
+ ],
+ "cards": [
+  {
+   "src": [
+    182.4,
+    186.6
+   ],
+   "linhas": [
+    "2",
+    "sinais de autoridade:",
+    "procedimentos feitos e",
+    "pacientes resolvidos"
+   ],
+   "negrito": [
+    "autoridade:"
+   ]
+  }
+ ],
+ "overlays": [],
+ "legendas": [
+  {
+   "src": [
+    179.2,
+    179.24
+   ],
+   "texto": "O",
+   "destaque": []
+  },
+  {
+   "src": [
+    179.24,
+    180.02
+   ],
+   "texto": "que é autoridade",
+   "destaque": [
+    "autoridade"
+   ]
+  },
+  {
+   "src": [
+    180.02,
+    180.8
+   ],
+   "texto": "para o paciente",
+   "destaque": [
+    "paciente"
+   ]
+  },
+  {
+   "src": [
+    180.8,
+    181.26
+   ],
+   "texto": "que está entrando",
+   "destaque": []
+  },
+  {
+   "src": [
+    181.26,
+    181.66
+   ],
+   "texto": "em contato",
+   "destaque": []
+  },
+  {
+   "src": [
+    181.66,
+    182.12
+   ],
+   "texto": "com você?",
+   "destaque": []
+  },
+  {
+   "src": [
+    182.46,
+    182.86
+   ],
+   "texto": "A quantidade",
+   "destaque": [
+    "quantidade"
+   ]
+  },
+  {
+   "src": [
+    182.86,
+    183.84
+   ],
+   "texto": "de procedimento",
+   "destaque": [
+    "procedimento"
+   ]
+  },
+  {
+   "src": [
+    183.84,
+    184.38
+   ],
+   "texto": "que você já",
+   "destaque": []
+  },
+  {
+   "src": [
+    184.38,
+    184.56
+   ],
+   "texto": "fez",
+   "destaque": []
+  },
+  {
+   "src": [
+    184.94,
+    185.34
+   ],
+   "texto": "a quantidade",
+   "destaque": [
+    "quantidade"
+   ]
+  },
+  {
+   "src": [
+    185.34,
+    186.14
+   ],
+   "texto": "de paciente",
+   "destaque": [
+    "paciente"
+   ]
+  },
+  {
+   "src": [
+    186.14,
+    186.62
+   ],
+   "texto": "que você já",
+   "destaque": []
+  },
+  {
+   "src": [
+    186.62,
+    187.18
+   ],
+   "texto": "resolveu",
+   "destaque": [
+    "resolveu"
+   ]
+  },
+  {
+   "src": [
+    187.38,
+    187.58
+   ],
+   "texto": "Ele não quer",
+   "destaque": []
+  },
+  {
+   "src": [
+    187.58,
+    188.44
+   ],
+   "texto": "saber currículo",
+   "destaque": [
+    "currículo"
+   ]
+  },
+  {
+   "src": [
+    194.72,
+    195.2
+   ],
+   "texto": "Ele quer saber",
+   "destaque": []
+  },
+  {
+   "src": [
+    195.2,
+    195.4
+   ],
+   "texto": "o quê?",
+   "destaque": []
+  },
+  {
+   "src": [
+    195.4,
+    196.6
+   ],
+   "texto": "Como você resolve",
+   "destaque": [
+    "resolve"
+   ]
+  },
+  {
+   "src": [
+    196.6,
+    197.3
+   ],
+   "texto": "e quem já",
+   "destaque": []
+  },
+  {
+   "src": [
+    197.3,
+    197.84
+   ],
+   "texto": "resolveu",
+   "destaque": [
+    "resolveu"
+   ]
+  },
+  {
+   "src": [
+    198.42,
+    198.9
+   ],
+   "texto": "Ponto",
+   "destaque": [
+    "Ponto"
+   ]
+  },
+  {
+   "src": [
+    199.22,
+    199.32
+   ],
+   "texto": "Então",
+   "destaque": []
+  },
+  {
+   "src": [
+    199.5,
+    199.74
+   ],
+   "texto": "por exemplo",
+   "destaque": []
+  },
+  {
+   "src": [
+    205.04,
+    206.66
+   ],
+   "texto": "eu já fiz",
+   "destaque": []
+  },
+  {
+   "src": [
+    206.66,
+    207.9
+   ],
+   "texto": "mais de tantas",
+   "destaque": []
+  },
+  {
+   "src": [
+    207.9,
+    209.12
+   ],
+   "texto": "infiltrações",
+   "destaque": [
+    "infiltrações"
+   ]
+  },
+  {
+   "src": [
+    209.12,
+    209.88
+   ],
+   "texto": "no joelho",
+   "destaque": []
+  },
+  {
+   "src": [
+    209.88,
+    210.62
+   ],
+   "texto": "para pessoas",
+   "destaque": []
+  },
+  {
+   "src": [
+    210.62,
+    212.12
+   ],
+   "texto": "que tinham",
+   "destaque": []
+  },
+  {
+   "src": [
+    212.12,
+    212.66
+   ],
+   "texto": "dificuldade",
+   "destaque": []
+  },
+  {
+   "src": [
+    212.66,
+    213.18
+   ],
+   "texto": "de brincar",
+   "destaque": []
+  },
+  {
+   "src": [
+    213.18,
+    214.16
+   ],
+   "texto": "com o neto",
+   "destaque": [
+    "neto"
+   ]
+  },
+  {
+   "src": [
+    216.42,
+    219.28
+   ],
+   "texto": "já fiz vários",
+   "destaque": []
+  },
+  {
+   "src": [
+    219.28,
+    219.72
+   ],
+   "texto": "procedimentos",
+   "destaque": []
+  },
+  {
+   "src": [
+    219.72,
+    221.52
+   ],
+   "texto": "de joelho sem",
+   "destaque": []
+  },
+  {
+   "src": [
+    221.52,
+    222.04
+   ],
+   "texto": "a necessidade",
+   "destaque": []
+  },
+  {
+   "src": [
+    222.04,
+    223.48
+   ],
+   "texto": "de cirurgia",
+   "destaque": [
+    "cirurgia"
+   ]
+  },
+  {
+   "src": [
+    223.48,
+    224.64
+   ],
+   "texto": "em pessoas",
+   "destaque": []
+  },
+  {
+   "src": [
+    224.64,
+    225.44
+   ],
+   "texto": "que praticam",
+   "destaque": []
+  },
+  {
+   "src": [
+    225.44,
+    226.02
+   ],
+   "texto": "o esporte",
+   "destaque": []
+  },
+  {
+   "src": [
+    226.86,
+    226.92
+   ],
+   "texto": "Então",
+   "destaque": []
+  },
+  {
+   "src": [
+    227.02,
+    227.6
+   ],
+   "texto": "coloco sempre",
+   "destaque": []
+  },
+  {
+   "src": [
+    227.6,
+    227.8
+   ],
+   "texto": "o que?",
+   "destaque": []
+  },
+  {
+   "src": [
+    227.9,
+    228.16
+   ],
+   "texto": "O nível",
+   "destaque": []
+  },
+  {
+   "src": [
+    228.16,
+    228.68
+   ],
+   "texto": "de autoridade",
+   "destaque": [
+    "autoridade"
+   ]
+  },
+  {
+   "src": [
+    228.68,
+    229.04
+   ],
+   "texto": "em relação",
+   "destaque": []
+  },
+  {
+   "src": [
+    229.04,
+    229.6
+   ],
+   "texto": "a número",
+   "destaque": [
+    "número"
+   ]
+  },
+  {
+   "src": [
+    230.16,
+    231.0
+   ],
+   "texto": "a quantidade",
+   "destaque": [
+    "quantidade"
+   ]
+  }
+ ],
+ "negrito": [
+  "autoridade",
+  "procedimento",
+  "paciente",
+  "currículo",
+  "resolve",
+  "resolveu",
+  "Ponto",
+  "infiltrações",
+  "neto",
+  "cirurgia",
+  "número",
+  "quantidade"
+ ]
+}
