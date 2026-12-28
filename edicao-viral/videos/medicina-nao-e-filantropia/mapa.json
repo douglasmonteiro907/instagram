@@ -1,0 +1,649 @@
+{
+ "fonte": "bruto.mov",
+ "palavras": "palavras.json",
+ "semente": 59,
+ "segmentos": [
+  [
+   0.58,
+   2.62
+  ],
+  [
+   2.94,
+   5.78
+  ],
+  [
+   7.56,
+   10.44
+  ],
+  [
+   14.18,
+   22.32
+  ],
+  [
+   28.78,
+   33.58
+  ],
+  [
+   36.88,
+   40.02
+  ],
+  [
+   41.06,
+   45.4
+  ],
+  [
+   46.0,
+   46.6
+  ],
+  [
+   50.34,
+   56.32
+  ],
+  [
+   56.66,
+   58.55
+  ],
+  [
+   73.58,
+   77.58
+  ],
+  [
+   80.2,
+   82.2
+  ],
+  [
+   82.54,
+   83.92
+  ]
+ ],
+ "titulo": {
+  "rotulo": "Para médicos",
+  "linhas": [
+   "Medicina não",
+   "é filantropia."
+  ],
+  "destaque": [
+   "filantropia."
+  ],
+  "ate": 4.0
+ },
+ "enfase": [
+  4.98,
+  9.84,
+  21.6,
+  29.42,
+  39.18,
+  55.66,
+  57.84,
+  77.08,
+  83.34
+ ],
+ "cards": [
+  {
+   "src": [
+    73.6,
+    77.5
+   ],
+   "linhas": [
+    "3",
+    "pilares: mentalidade,",
+    "posicionamento",
+    "e gestão"
+   ],
+   "negrito": [
+    "mentalidade,"
+   ]
+  }
+ ],
+ "overlays": [],
+ "legendas": [
+  {
+   "src": [
+    0.62,
+    0.92
+   ],
+   "texto": "eu fiz",
+   "destaque": []
+  },
+  {
+   "src": [
+    0.92,
+    1.28
+   ],
+   "texto": "uma reunião",
+   "destaque": []
+  },
+  {
+   "src": [
+    1.28,
+    1.74
+   ],
+   "texto": "com o médico",
+   "destaque": []
+  },
+  {
+   "src": [
+    1.74,
+    2.04
+   ],
+   "texto": "e ele falou",
+   "destaque": []
+  },
+  {
+   "src": [
+    2.04,
+    2.2
+   ],
+   "texto": "assim",
+   "destaque": []
+  },
+  {
+   "src": [
+    2.24,
+    2.48
+   ],
+   "texto": "Douglas",
+   "destaque": []
+  },
+  {
+   "src": [
+    3.0,
+    4.46
+   ],
+   "texto": "eu preciso sair",
+   "destaque": []
+  },
+  {
+   "src": [
+    4.46,
+    4.76
+   ],
+   "texto": "da roda",
+   "destaque": []
+  },
+  {
+   "src": [
+    4.76,
+    5.5
+   ],
+   "texto": "dos ratos nesse",
+   "destaque": [
+    "ratos"
+   ]
+  },
+  {
+   "src": [
+    5.5,
+    5.760000000000001
+   ],
+   "texto": "ano e",
+   "destaque": []
+  },
+  {
+   "src": [
+    7.62,
+    7.64
+   ],
+   "texto": "ó",
+   "destaque": []
+  },
+  {
+   "src": [
+    7.74,
+    8.06
+   ],
+   "texto": "a primeira coisa",
+   "destaque": []
+  },
+  {
+   "src": [
+    8.06,
+    8.7
+   ],
+   "texto": "que você precisa",
+   "destaque": []
+  },
+  {
+   "src": [
+    8.7,
+    9.12
+   ],
+   "texto": "mudar",
+   "destaque": []
+  },
+  {
+   "src": [
+    9.12,
+    9.7
+   ],
+   "texto": "é",
+   "destaque": []
+  },
+  {
+   "src": [
+    9.7,
+    10.4
+   ],
+   "texto": "a sua mentalidade",
+   "destaque": [
+    "mentalidade"
+   ]
+  },
+  {
+   "src": [
+    14.24,
+    14.7
+   ],
+   "texto": "Se você quer",
+   "destaque": []
+  },
+  {
+   "src": [
+    14.7,
+    15.52
+   ],
+   "texto": "prosperar em todas",
+   "destaque": []
+  },
+  {
+   "src": [
+    15.52,
+    16.06
+   ],
+   "texto": "as áreas",
+   "destaque": []
+  },
+  {
+   "src": [
+    16.06,
+    16.92
+   ],
+   "texto": "e enriquecer",
+   "destaque": []
+  },
+  {
+   "src": [
+    16.92,
+    17.72
+   ],
+   "texto": "financeiramente",
+   "destaque": []
+  },
+  {
+   "src": [
+    18.0,
+    18.98
+   ],
+   "texto": "precisa mudar essa",
+   "destaque": []
+  },
+  {
+   "src": [
+    18.98,
+    19.66
+   ],
+   "texto": "mentalidade",
+   "destaque": [
+    "mentalidade"
+   ]
+  },
+  {
+   "src": [
+    19.66,
+    21.18
+   ],
+   "texto": "de que medicina",
+   "destaque": []
+  },
+  {
+   "src": [
+    21.18,
+    22.18
+   ],
+   "texto": "é filantropia",
+   "destaque": [
+    "filantropia"
+   ]
+  },
+  {
+   "src": [
+    28.84,
+    29.12
+   ],
+   "texto": "ele já",
+   "destaque": []
+  },
+  {
+   "src": [
+    29.12,
+    29.68
+   ],
+   "texto": "é um empreendedor",
+   "destaque": [
+    "empreendedor"
+   ]
+  },
+  {
+   "src": [
+    29.68,
+    30.22
+   ],
+   "texto": "na medicina",
+   "destaque": []
+  },
+  {
+   "src": [
+    30.54,
+    31.26
+   ],
+   "texto": "porque ele tem",
+   "destaque": []
+  },
+  {
+   "src": [
+    31.26,
+    32.08
+   ],
+   "texto": "um custo operacional",
+   "destaque": []
+  },
+  {
+   "src": [
+    32.08,
+    32.7
+   ],
+   "texto": "e custo",
+   "destaque": []
+  },
+  {
+   "src": [
+    32.7,
+    33.44
+   ],
+   "texto": "com secretária",
+   "destaque": []
+  },
+  {
+   "src": [
+    36.94,
+    37.34
+   ],
+   "texto": "Então o outro",
+   "destaque": []
+  },
+  {
+   "src": [
+    37.34,
+    38.22
+   ],
+   "texto": "pilar fundamental",
+   "destaque": []
+  },
+  {
+   "src": [
+    38.22,
+    39.879999999999995
+   ],
+   "texto": "é posicionamento",
+   "destaque": [
+    "posicionamento"
+   ]
+  },
+  {
+   "src": [
+    41.12,
+    41.86
+   ],
+   "texto": "posicionamento não",
+   "destaque": [
+    "posicionamento"
+   ]
+  },
+  {
+   "src": [
+    41.86,
+    42.32
+   ],
+   "texto": "é comprar",
+   "destaque": []
+  },
+  {
+   "src": [
+    42.32,
+    43.14
+   ],
+   "texto": "uma Montblanc",
+   "destaque": []
+  },
+  {
+   "src": [
+    43.48,
+    44.56
+   ],
+   "texto": "ostentar um Porsche",
+   "destaque": [
+    "Porsche"
+   ]
+  },
+  {
+   "src": [
+    44.56,
+    45.4
+   ],
+   "texto": "ou um Rolex",
+   "destaque": [
+    "Rolex"
+   ]
+  },
+  {
+   "src": [
+    46.06,
+    46.46
+   ],
+   "texto": "não é isso",
+   "destaque": []
+  },
+  {
+   "src": [
+    50.4,
+    51.4
+   ],
+   "texto": "o paciente",
+   "destaque": []
+  },
+  {
+   "src": [
+    51.54,
+    52.12
+   ],
+   "texto": "ele quer saber",
+   "destaque": []
+  },
+  {
+   "src": [
+    52.12,
+    52.44
+   ],
+   "texto": "o",
+   "destaque": []
+  },
+  {
+   "src": [
+    52.44,
+    53.2
+   ],
+   "texto": "que você faz",
+   "destaque": []
+  },
+  {
+   "src": [
+    53.2,
+    53.96
+   ],
+   "texto": "pra resolver",
+   "destaque": []
+  },
+  {
+   "src": [
+    53.96,
+    54.64
+   ],
+   "texto": "o problema dele",
+   "destaque": [
+    "problema"
+   ]
+  },
+  {
+   "src": [
+    54.86,
+    55.02
+   ],
+   "texto": "ponto",
+   "destaque": []
+  },
+  {
+   "src": [
+    55.38,
+    55.54
+   ],
+   "texto": "isso",
+   "destaque": []
+  },
+  {
+   "src": [
+    55.54,
+    56.18
+   ],
+   "texto": "é posicionamento",
+   "destaque": [
+    "posicionamento"
+   ]
+  },
+  {
+   "src": [
+    56.72,
+    57.4
+   ],
+   "texto": "Outro pilar",
+   "destaque": []
+  },
+  {
+   "src": [
+    57.4,
+    58.36
+   ],
+   "texto": "é gestão",
+   "destaque": [
+    "gestão"
+   ]
+  },
+  {
+   "src": [
+    73.64,
+    74.0
+   ],
+   "texto": "Então",
+   "destaque": []
+  },
+  {
+   "src": [
+    74.26,
+    75.1
+   ],
+   "texto": "os três pilares",
+   "destaque": [
+    "pilares"
+   ]
+  },
+  {
+   "src": [
+    75.1,
+    76.26
+   ],
+   "texto": "são mentalidade",
+   "destaque": [
+    "mentalidade"
+   ]
+  },
+  {
+   "src": [
+    76.44,
+    76.86
+   ],
+   "texto": "posicionamento",
+   "destaque": [
+    "posicionamento"
+   ]
+  },
+  {
+   "src": [
+    76.86,
+    77.44
+   ],
+   "texto": "e gestão",
+   "destaque": [
+    "gestão"
+   ]
+  },
+  {
+   "src": [
+    80.28,
+    80.86
+   ],
+   "texto": "comece pela",
+   "destaque": [
+    "comece"
+   ]
+  },
+  {
+   "src": [
+    80.86,
+    81.54
+   ],
+   "texto": "mentalidade",
+   "destaque": [
+    "mentalidade"
+   ]
+  },
+  {
+   "src": [
+    81.58,
+    82.06
+   ],
+   "texto": "que o resto",
+   "destaque": []
+  },
+  {
+   "src": [
+    82.6,
+    83.2
+   ],
+   "texto": "se ajusta",
+   "destaque": []
+  },
+  {
+   "src": [
+    83.2,
+    83.58
+   ],
+   "texto": "no caminho",
+   "destaque": [
+    "caminho"
+   ]
+  }
+ ],
+ "negrito": [
+  "ratos",
+  "mentalidade",
+  "filantropia",
+  "empreendedor",
+  "posicionamento",
+  "Porsche",
+  "Rolex",
+  "problema",
+  "gestão",
+  "comece",
+  "caminho",
+  "pilares"
+ ]
+}
