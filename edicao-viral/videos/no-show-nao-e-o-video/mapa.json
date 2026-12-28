@@ -1,0 +1,542 @@
+{
+ "fonte": "bruto.mov",
+ "palavras": "palavras.json",
+ "semente": 97,
+ "segmentos": [
+  [
+   10.56,
+   15.46
+  ],
+  [
+   0,
+   4.07
+  ],
+  [
+   4.12,
+   9.66
+  ],
+  [
+   15.78,
+   21.42
+  ],
+  [
+   22.16,
+   30.52
+  ],
+  [
+   50.16,
+   59.62
+  ],
+  [
+   60.0,
+   63.52
+  ]
+ ],
+ "titulo": {
+  "rotulo": "Para médicos",
+  "linhas": [
+   "Paciente faltou?",
+   "O problema não",
+   "é o seu vídeo."
+  ],
+  "destaque": [
+   "não"
+  ],
+  "ate": 4.2
+ },
+ "enfase": [
+  11.86,
+  14.98,
+  1.14,
+  3.48,
+  20.74,
+  29.96,
+  49.52,
+  62.9
+ ],
+ "cards": [
+  {
+   "src": [
+    22.18,
+    30.4
+   ],
+   "linhas": [
+    "4",
+    "etapas: WhatsApp,",
+    "agenda, comparecimento",
+    "e venda"
+   ],
+   "negrito": [
+    "comparecimento"
+   ]
+  }
+ ],
+ "overlays": [],
+ "legendas": [
+  {
+   "src": [
+    10.62,
+    11.48
+   ],
+   "texto": "Será que meu",
+   "destaque": []
+  },
+  {
+   "src": [
+    11.48,
+    12.36
+   ],
+   "texto": "vídeo não convenceu?",
+   "destaque": [
+    "convenceu?"
+   ]
+  },
+  {
+   "src": [
+    12.62,
+    13.48
+   ],
+   "texto": "Teu vídeo convenceu",
+   "destaque": [
+    "convenceu"
+   ]
+  },
+  {
+   "src": [
+    13.6,
+    14.0
+   ],
+   "texto": "senão ele não",
+   "destaque": []
+  },
+  {
+   "src": [
+    14.0,
+    14.64
+   ],
+   "texto": "teria chegado",
+   "destaque": []
+  },
+  {
+   "src": [
+    14.64,
+    15.32
+   ],
+   "texto": "no teu WhatsApp",
+   "destaque": []
+  },
+  {
+   "src": [
+    0.0,
+    1.14
+   ],
+   "texto": "O marketing gera",
+   "destaque": [
+    "marketing"
+   ]
+  },
+  {
+   "src": [
+    1.14,
+    1.9
+   ],
+   "texto": "demanda",
+   "destaque": [
+    "demanda"
+   ]
+  },
+  {
+   "src": [
+    2.1,
+    2.64
+   ],
+   "texto": "o comercial",
+   "destaque": [
+    "comercial"
+   ]
+  },
+  {
+   "src": [
+    2.64,
+    3.48
+   ],
+   "texto": "ele converte essa",
+   "destaque": [
+    "converte"
+   ]
+  },
+  {
+   "src": [
+    3.48,
+    3.93
+   ],
+   "texto": "demanda",
+   "destaque": [
+    "demanda"
+   ]
+  },
+  {
+   "src": [
+    4.18,
+    5.06
+   ],
+   "texto": "Então essa parte",
+   "destaque": []
+  },
+  {
+   "src": [
+    5.06,
+    5.7
+   ],
+   "texto": "de no-show ",
+   "destaque": [
+    "no-show"
+   ]
+  },
+  {
+   "src": [
+    5.7,
+    6.32
+   ],
+   "texto": "é muito mais",
+   "destaque": []
+  },
+  {
+   "src": [
+    6.32,
+    7.5
+   ],
+   "texto": "em relação ao",
+   "destaque": []
+  },
+  {
+   "src": [
+    7.5,
+    8.6
+   ],
+   "texto": "processo comercial",
+   "destaque": [
+    "comercial"
+   ]
+  },
+  {
+   "src": [
+    8.6,
+    8.84
+   ],
+   "texto": "do",
+   "destaque": []
+  },
+  {
+   "src": [
+    8.84,
+    9.52
+   ],
+   "texto": "que do marketing",
+   "destaque": [
+    "marketing"
+   ]
+  },
+  {
+   "src": [
+    15.84,
+    16.18
+   ],
+   "texto": "Então eu tenho",
+   "destaque": []
+  },
+  {
+   "src": [
+    16.18,
+    17.38
+   ],
+   "texto": "que criar mecanismos",
+   "destaque": []
+  },
+  {
+   "src": [
+    17.38,
+    18.3
+   ],
+   "texto": "agora para poder",
+   "destaque": []
+  },
+  {
+   "src": [
+    18.3,
+    18.98
+   ],
+   "texto": "diminuir o meu",
+   "destaque": []
+  },
+  {
+   "src": [
+    18.98,
+    19.38
+   ],
+   "texto": "no-show ",
+   "destaque": [
+    "no-show"
+   ]
+  },
+  {
+   "src": [
+    19.38,
+    19.98
+   ],
+   "texto": "e aumentar",
+   "destaque": []
+  },
+  {
+   "src": [
+    19.98,
+    20.64
+   ],
+   "texto": "a minha taxa",
+   "destaque": []
+  },
+  {
+   "src": [
+    20.64,
+    21.28
+   ],
+   "texto": "de comparecimento",
+   "destaque": [
+    "comparecimento"
+   ]
+  },
+  {
+   "src": [
+    22.22,
+    23.18
+   ],
+   "texto": "Então pensa sempre",
+   "destaque": []
+  },
+  {
+   "src": [
+    23.18,
+    23.88
+   ],
+   "texto": "como um funil",
+   "destaque": [
+    "funil"
+   ]
+  },
+  {
+   "src": [
+    24.0,
+    24.1
+   ],
+   "texto": "Eu tenho",
+   "destaque": []
+  },
+  {
+   "src": [
+    24.1,
+    24.66
+   ],
+   "texto": "um funil ali",
+   "destaque": [
+    "funil"
+   ]
+  },
+  {
+   "src": [
+    24.88,
+    25.82
+   ],
+   "texto": "Entram  pessoas",
+   "destaque": []
+  },
+  {
+   "src": [
+    25.82,
+    26.54
+   ],
+   "texto": "dentro do WhatsApp",
+   "destaque": []
+  },
+  {
+   "src": [
+    26.54,
+    28.1
+   ],
+   "texto": " mais agenda",
+   "destaque": [
+    "agenda"
+   ]
+  },
+  {
+   "src": [
+    28.38,
+    29.62
+   ],
+   "texto": "comparecimento",
+   "destaque": [
+    "comparecimento"
+   ]
+  },
+  {
+   "src": [
+    29.62,
+    30.38
+   ],
+   "texto": "e venda",
+   "destaque": [
+    "venda"
+   ]
+  },
+  {
+   "src": [
+    50.22,
+    50.5
+   ],
+   "texto": "E a gente",
+   "destaque": []
+  },
+  {
+   "src": [
+    50.5,
+    51.94
+   ],
+   "texto": "faz isso aguçando",
+   "destaque": []
+  },
+  {
+   "src": [
+    51.94,
+    53.54
+   ],
+   "texto": "o desejo dessa",
+   "destaque": [
+    "desejo"
+   ]
+  },
+  {
+   "src": [
+    53.54,
+    53.98
+   ],
+   "texto": "pessoa",
+   "destaque": []
+  },
+  {
+   "src": [
+    53.98,
+    54.56
+   ],
+   "texto": "Porque ",
+   "destaque": []
+  },
+  {
+   "src": [
+    54.94,
+    55.52
+   ],
+   "texto": "se a pessoa",
+   "destaque": []
+  },
+  {
+   "src": [
+    55.52,
+    56.64
+   ],
+   "texto": "assistiu um vídeo",
+   "destaque": []
+  },
+  {
+   "src": [
+    56.74,
+    57.2
+   ],
+   "texto": "chegou no teu",
+   "destaque": []
+  },
+  {
+   "src": [
+    57.2,
+    57.58
+   ],
+   "texto": "WhatsApp",
+   "destaque": []
+  },
+  {
+   "src": [
+    57.68,
+    58.64
+   ],
+   "texto": "ela tem interesse",
+   "destaque": [
+    "interesse"
+   ]
+  },
+  {
+   "src": [
+    58.64,
+    58.76
+   ],
+   "texto": "no",
+   "destaque": []
+  },
+  {
+   "src": [
+    58.76,
+    59.48
+   ],
+   "texto": "que você faz",
+   "destaque": []
+  },
+  {
+   "src": [
+    60.06,
+    61.16
+   ],
+   "texto": "Eu preciso continuar",
+   "destaque": []
+  },
+  {
+   "src": [
+    61.16,
+    61.88
+   ],
+   "texto": "aguçando aquele",
+   "destaque": []
+  },
+  {
+   "src": [
+    61.88,
+    62.9
+   ],
+   "texto": "desejo para não",
+   "destaque": [
+    "desejo"
+   ]
+  },
+  {
+   "src": [
+    62.9,
+    63.5
+   ],
+   "texto": "esfriar",
+   "destaque": [
+    "esfriar"
+   ]
+  }
+ ],
+ "negrito": [
+  "convenceu",
+  "marketing",
+  "comercial",
+  "demanda",
+  "converte",
+  "no-show",
+  "comparecimento",
+  "funil",
+  "venda",
+  "agenda",
+  "desejo",
+  "esfriar",
+  "interesse"
+ ]
+}
