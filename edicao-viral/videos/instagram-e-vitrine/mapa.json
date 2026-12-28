@@ -1,0 +1,607 @@
+{
+ "fonte": "bruto.mov",
+ "palavras": "palavras.json",
+ "semente": 109,
+ "segmentos": [
+  [
+   21.94,
+   27.7
+  ],
+  [
+   117.56,
+   119.0
+  ],
+  [
+   119.38,
+   123.28
+  ],
+  [
+   123.5,
+   128.84
+  ],
+  [
+   129.52,
+   139.56
+  ],
+  [
+   139.6,
+   141.62
+  ],
+  [
+   142.5,
+   148.62
+  ],
+  [
+   156.78,
+   158.86
+  ],
+  [
+   159.14,
+   166.34
+  ]
+ ],
+ "titulo": {
+  "rotulo": "Para médicos",
+  "linhas": [
+   "Seu Instagram",
+   "também é vitrine."
+  ],
+  "destaque": [
+   "vitrine."
+  ],
+  "ate": 4.0
+ },
+ "enfase": [
+  22.3,
+  27.06,
+  121.08,
+  128.44,
+  131.56,
+  134.24,
+  144.42,
+  148.16,
+  165.84
+ ],
+ "cards": [],
+ "overlays": [],
+ "legendas": [
+  {
+   "src": [
+    22.0,
+    22.72
+   ],
+   "texto": "Social selling",
+   "destaque": [
+    "selling"
+   ]
+  },
+  {
+   "src": [
+    22.9,
+    23.24
+   ],
+   "texto": "por exemplo",
+   "destaque": []
+  },
+  {
+   "src": [
+    23.46,
+    23.84
+   ],
+   "texto": "uma pessoa",
+   "destaque": []
+  },
+  {
+   "src": [
+    23.84,
+    25.8
+   ],
+   "texto": "que faz prospecção",
+   "destaque": [
+    "prospecção"
+   ]
+  },
+  {
+   "src": [
+    25.8,
+    27.06
+   ],
+   "texto": "ativa no teu",
+   "destaque": [
+    "ativa"
+   ]
+  },
+  {
+   "src": [
+    27.06,
+    27.48
+   ],
+   "texto": "Instagram",
+   "destaque": [
+    "Instagram"
+   ]
+  },
+  {
+   "src": [
+    117.62,
+    117.94
+   ],
+   "texto": "Imagina",
+   "destaque": []
+  },
+  {
+   "src": [
+    117.94,
+    118.34
+   ],
+   "texto": "que você está",
+   "destaque": []
+  },
+  {
+   "src": [
+    118.34,
+    118.86
+   ],
+   "texto": "no shopping",
+   "destaque": [
+    "shopping"
+   ]
+  },
+  {
+   "src": [
+    119.44,
+    119.64
+   ],
+   "texto": "tá?",
+   "destaque": []
+  },
+  {
+   "src": [
+    120.0,
+    120.84
+   ],
+   "texto": "E você entra",
+   "destaque": []
+  },
+  {
+   "src": [
+    120.84,
+    121.46
+   ],
+   "texto": "na loja",
+   "destaque": [
+    "loja"
+   ]
+  },
+  {
+   "src": [
+    121.46,
+    122.34
+   ],
+   "texto": "para poder ver",
+   "destaque": []
+  },
+  {
+   "src": [
+    122.34,
+    123.14
+   ],
+   "texto": "alguma roupa",
+   "destaque": []
+  },
+  {
+   "src": [
+    123.56,
+    125.36
+   ],
+   "texto": "Você está entrando",
+   "destaque": []
+  },
+  {
+   "src": [
+    125.36,
+    125.92
+   ],
+   "texto": "no ambiente",
+   "destaque": []
+  },
+  {
+   "src": [
+    125.92,
+    126.78
+   ],
+   "texto": "do vendedor",
+   "destaque": [
+    "vendedor"
+   ]
+  },
+  {
+   "src": [
+    127.04,
+    127.42
+   ],
+   "texto": "é igual",
+   "destaque": []
+  },
+  {
+   "src": [
+    127.42,
+    128.06
+   ],
+   "texto": "o lead quando",
+   "destaque": []
+  },
+  {
+   "src": [
+    128.06,
+    128.7
+   ],
+   "texto": "entra no WhatsApp",
+   "destaque": [
+    "WhatsApp"
+   ]
+  },
+  {
+   "src": [
+    129.58,
+    129.9
+   ],
+   "texto": "Agora",
+   "destaque": []
+  },
+  {
+   "src": [
+    130.28,
+    130.5
+   ],
+   "texto": "quando",
+   "destaque": []
+  },
+  {
+   "src": [
+    130.5,
+    131.38
+   ],
+   "texto": "você para só",
+   "destaque": []
+  },
+  {
+   "src": [
+    131.38,
+    132.06
+   ],
+   "texto": "na vitrine",
+   "destaque": [
+    "vitrine"
+   ]
+  },
+  {
+   "src": [
+    132.06,
+    132.48
+   ],
+   "texto": "e vê",
+   "destaque": []
+  },
+  {
+   "src": [
+    132.48,
+    132.9
+   ],
+   "texto": "uma pessoa",
+   "destaque": []
+  },
+  {
+   "src": [
+    132.9,
+    133.64
+   ],
+   "texto": "te abordar",
+   "destaque": [
+    "abordar"
+   ]
+  },
+  {
+   "src": [
+    133.78,
+    134.24
+   ],
+   "texto": "isso é social",
+   "destaque": []
+  },
+  {
+   "src": [
+    134.24,
+    134.72
+   ],
+   "texto": "selling",
+   "destaque": [
+    "selling"
+   ]
+  },
+  {
+   "src": [
+    134.96,
+    135.9
+   ],
+   "texto": "É a prospecção",
+   "destaque": [
+    "prospecção"
+   ]
+  },
+  {
+   "src": [
+    135.9,
+    136.24
+   ],
+   "texto": "ativa",
+   "destaque": [
+    "ativa"
+   ]
+  },
+  {
+   "src": [
+    136.34,
+    137.04
+   ],
+   "texto": "você só está",
+   "destaque": []
+  },
+  {
+   "src": [
+    137.04,
+    137.94
+   ],
+   "texto": "dando uma olhadinha",
+   "destaque": []
+  },
+  {
+   "src": [
+    138.14,
+    138.5
+   ],
+   "texto": "entendeu?",
+   "destaque": []
+  },
+  {
+   "src": [
+    138.7,
+    139.06
+   ],
+   "texto": "E a pessoa",
+   "destaque": []
+  },
+  {
+   "src": [
+    139.06,
+    139.53
+   ],
+   "texto": "te abordou",
+   "destaque": [
+    "abordou"
+   ]
+  },
+  {
+   "src": [
+    139.66,
+    140.84
+   ],
+   "texto": "Tem gente",
+   "destaque": []
+  },
+  {
+   "src": [
+    140.84,
+    141.12
+   ],
+   "texto": "que tem",
+   "destaque": []
+  },
+  {
+   "src": [
+    141.12,
+    141.6
+   ],
+   "texto": "uma abordagem",
+   "destaque": [
+    "abordagem"
+   ]
+  },
+  {
+   "src": [
+    142.52,
+    142.92
+   ],
+   "texto": "que",
+   "destaque": []
+  },
+  {
+   "src": [
+    142.92,
+    143.4
+   ],
+   "texto": "ela te leva",
+   "destaque": []
+  },
+  {
+   "src": [
+    143.4,
+    143.72
+   ],
+   "texto": "para dentro",
+   "destaque": []
+  },
+  {
+   "src": [
+    143.72,
+    144.18
+   ],
+   "texto": "da loja",
+   "destaque": [
+    "loja"
+   ]
+  },
+  {
+   "src": [
+    144.18,
+    144.7
+   ],
+   "texto": "e você comprou",
+   "destaque": [
+    "comprou"
+   ]
+  },
+  {
+   "src": [
+    144.7,
+    145.32
+   ],
+   "texto": "alguma coisa",
+   "destaque": []
+  },
+  {
+   "src": [
+    145.66,
+    146.12
+   ],
+   "texto": "Tem gente",
+   "destaque": []
+  },
+  {
+   "src": [
+    146.12,
+    146.42
+   ],
+   "texto": "que só",
+   "destaque": []
+  },
+  {
+   "src": [
+    146.42,
+    146.88
+   ],
+   "texto": "te aborda",
+   "destaque": []
+  },
+  {
+   "src": [
+    146.88,
+    147.56
+   ],
+   "texto": "de qualquer jeito",
+   "destaque": []
+  },
+  {
+   "src": [
+    147.56,
+    148.16
+   ],
+   "texto": "e aí não",
+   "destaque": []
+  },
+  {
+   "src": [
+    148.16,
+    148.48
+   ],
+   "texto": "compra",
+   "destaque": [
+    "compra"
+   ]
+  },
+  {
+   "src": [
+    156.82,
+    158.28
+   ],
+   "texto": "são dois tipos",
+   "destaque": []
+  },
+  {
+   "src": [
+    158.28,
+    158.72
+   ],
+   "texto": "diferentes",
+   "destaque": []
+  },
+  {
+   "src": [
+    159.2,
+    160.1
+   ],
+   "texto": "uma você vai",
+   "destaque": []
+  },
+  {
+   "src": [
+    160.1,
+    161.04
+   ],
+   "texto": "atrás e outra",
+   "destaque": []
+  },
+  {
+   "src": [
+    161.04,
+    161.98
+   ],
+   "texto": "pessoa vem",
+   "destaque": []
+  },
+  {
+   "src": [
+    161.98,
+    162.94
+   ],
+   "texto": "e você tem",
+   "destaque": []
+  },
+  {
+   "src": [
+    162.94,
+    164.2
+   ],
+   "texto": "que conduzir aquela",
+   "destaque": [
+    "conduzir"
+   ]
+  },
+  {
+   "src": [
+    164.2,
+    165.64
+   ],
+   "texto": "situação até",
+   "destaque": []
+  },
+  {
+   "src": [
+    165.64,
+    166.2
+   ],
+   "texto": "a venda",
+   "destaque": [
+    "venda"
+   ]
+  }
+ ],
+ "negrito": [
+  "selling",
+  "prospecção",
+  "ativa",
+  "Instagram",
+  "shopping",
+  "loja",
+  "vendedor",
+  "WhatsApp",
+  "vitrine",
+  "abordar",
+  "abordou",
+  "abordagem",
+  "comprou",
+  "compra",
+  "conduzir",
+  "venda"
+ ]
+}
