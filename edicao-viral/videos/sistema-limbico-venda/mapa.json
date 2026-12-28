@@ -1,0 +1,567 @@
+{
+ "fonte": "bruto.mov",
+ "palavras": "palavras.json",
+ "semente": 29,
+ "segmentos": [
+  [
+   0.56,
+   4.46
+  ],
+  [
+   25.02,
+   27.66
+  ],
+  [
+   28.3,
+   32.56
+  ],
+  [
+   35.14,
+   39.52
+  ],
+  [
+   47.16,
+   50.0
+  ],
+  [
+   50.68,
+   58.5
+  ],
+  [
+   58.66,
+   62.14
+  ],
+  [
+   62.5,
+   68.97
+  ],
+  [
+   71.06,
+   72.38
+  ],
+  [
+   4.66,
+   7.44
+  ]
+ ],
+ "titulo": {
+  "rotulo": "Para médicos",
+  "linhas": [
+   "Quanto mais você",
+   "tenta vender,",
+   "menos você vende."
+  ],
+  "destaque": [
+   "menos",
+   "vende."
+  ],
+  "ate": 3.8
+ },
+ "enfase": [
+  2.0,
+  27.26,
+  32.06,
+  38.2,
+  55.12,
+  57.36,
+  65.7,
+  6.86
+ ],
+ "cards": [
+  {
+   "src": [
+    63.4,
+    66.3
+   ],
+   "linhas": [
+    "3",
+    "impactos do problema:",
+    "físico, social",
+    "e emocional"
+   ],
+   "negrito": [
+    "impactos"
+   ]
+  }
+ ],
+ "overlays": [],
+ "legendas": [
+  {
+   "src": [
+    0.62,
+    1.48
+   ],
+   "texto": "Técnicas de venda",
+   "destaque": []
+  },
+  {
+   "src": [
+    1.48,
+    1.66
+   ],
+   "texto": "não",
+   "destaque": []
+  },
+  {
+   "src": [
+    1.66,
+    2.4
+   ],
+   "texto": "é para vender",
+   "destaque": [
+    "vender"
+   ]
+  },
+  {
+   "src": [
+    2.54,
+    3.24
+   ],
+   "texto": "é sobre ajudar",
+   "destaque": []
+  },
+  {
+   "src": [
+    3.24,
+    3.82
+   ],
+   "texto": "o paciente",
+   "destaque": []
+  },
+  {
+   "src": [
+    3.82,
+    4.32
+   ],
+   "texto": "a comprar",
+   "destaque": [
+    "comprar"
+   ]
+  },
+  {
+   "src": [
+    25.08,
+    25.6
+   ],
+   "texto": "quanto mais",
+   "destaque": []
+  },
+  {
+   "src": [
+    25.6,
+    26.34
+   ],
+   "texto": "eu tento vender",
+   "destaque": [
+    "vender"
+   ]
+  },
+  {
+   "src": [
+    26.54,
+    27.52
+   ],
+   "texto": "menos eu vendo",
+   "destaque": [
+    "menos",
+    "vendo"
+   ]
+  },
+  {
+   "src": [
+    28.36,
+    29.18
+   ],
+   "texto": "E o pior",
+   "destaque": []
+  },
+  {
+   "src": [
+    29.48,
+    29.8
+   ],
+   "texto": "às vezes",
+   "destaque": []
+  },
+  {
+   "src": [
+    29.8,
+    30.5
+   ],
+   "texto": "você trata",
+   "destaque": []
+  },
+  {
+   "src": [
+    30.5,
+    31.34
+   ],
+   "texto": "a sua consulta",
+   "destaque": []
+  },
+  {
+   "src": [
+    31.34,
+    32.42
+   ],
+   "texto": "como uma aula",
+   "destaque": [
+    "aula"
+   ]
+  },
+  {
+   "src": [
+    35.2,
+    35.94
+   ],
+   "texto": "e o paciente",
+   "destaque": []
+  },
+  {
+   "src": [
+    35.94,
+    36.64
+   ],
+   "texto": "não compra",
+   "destaque": [
+    "compra"
+   ]
+  },
+  {
+   "src": [
+    36.78,
+    37.42
+   ],
+   "texto": "porque você não",
+   "destaque": []
+  },
+  {
+   "src": [
+    37.42,
+    38.2
+   ],
+   "texto": "ativou o sistema",
+   "destaque": []
+  },
+  {
+   "src": [
+    38.2,
+    39.38
+   ],
+   "texto": "límbico dele",
+   "destaque": [
+    "límbico"
+   ]
+  },
+  {
+   "src": [
+    47.22,
+    48.08
+   ],
+   "texto": "Quando eu ativo",
+   "destaque": []
+  },
+  {
+   "src": [
+    48.08,
+    48.96
+   ],
+   "texto": "o sistema límbico",
+   "destaque": [
+    "límbico"
+   ]
+  },
+  {
+   "src": [
+    48.96,
+    49.8
+   ],
+   "texto": "do meu paciente",
+   "destaque": []
+  },
+  {
+   "src": [
+    50.7,
+    50.98
+   ],
+   "texto": "eu tiro",
+   "destaque": []
+  },
+  {
+   "src": [
+    50.98,
+    51.5
+   ],
+   "texto": "ele apenas",
+   "destaque": []
+  },
+  {
+   "src": [
+    51.5,
+    52.24
+   ],
+   "texto": "do racional",
+   "destaque": [
+    "racional"
+   ]
+  },
+  {
+   "src": [
+    52.5,
+    53.6
+   ],
+   "texto": "o racional sempre",
+   "destaque": [
+    "racional"
+   ]
+  },
+  {
+   "src": [
+    53.6,
+    54.18
+   ],
+   "texto": "vai bater",
+   "destaque": []
+  },
+  {
+   "src": [
+    54.18,
+    54.82
+   ],
+   "texto": "na questão",
+   "destaque": []
+  },
+  {
+   "src": [
+    54.82,
+    55.54
+   ],
+   "texto": "de preço",
+   "destaque": [
+    "preço"
+   ]
+  },
+  {
+   "src": [
+    55.66,
+    56.14
+   ],
+   "texto": "ele não vai",
+   "destaque": []
+  },
+  {
+   "src": [
+    56.14,
+    57.12
+   ],
+   "texto": "entender todo",
+   "destaque": []
+  },
+  {
+   "src": [
+    57.12,
+    57.54
+   ],
+   "texto": "o valor",
+   "destaque": [
+    "valor"
+   ]
+  },
+  {
+   "src": [
+    57.54,
+    57.88
+   ],
+   "texto": "que está",
+   "destaque": []
+  },
+  {
+   "src": [
+    57.88,
+    58.36
+   ],
+   "texto": "por trás",
+   "destaque": []
+  },
+  {
+   "src": [
+    58.72,
+    58.94
+   ],
+   "texto": "E como",
+   "destaque": []
+  },
+  {
+   "src": [
+    58.94,
+    59.04
+   ],
+   "texto": "é",
+   "destaque": []
+  },
+  {
+   "src": [
+    59.04,
+    59.4
+   ],
+   "texto": "que eu faço",
+   "destaque": []
+  },
+  {
+   "src": [
+    59.4,
+    60.28
+   ],
+   "texto": "isso para ativar",
+   "destaque": []
+  },
+  {
+   "src": [
+    60.28,
+    61.22
+   ],
+   "texto": "o sistema límbico",
+   "destaque": [
+    "límbico"
+   ]
+  },
+  {
+   "src": [
+    61.22,
+    62.0
+   ],
+   "texto": "do meu paciente?",
+   "destaque": []
+  },
+  {
+   "src": [
+    62.56,
+    63.46
+   ],
+   "texto": "Eu preciso entender",
+   "destaque": []
+  },
+  {
+   "src": [
+    63.46,
+    63.84
+   ],
+   "texto": "quais são",
+   "destaque": []
+  },
+  {
+   "src": [
+    63.84,
+    64.96
+   ],
+   "texto": "os impactos físicos",
+   "destaque": [
+    "físicos"
+   ]
+  },
+  {
+   "src": [
+    65.12,
+    66.34
+   ],
+   "texto": "sociais e emocionais",
+   "destaque": [
+    "sociais",
+    "emocionais"
+   ]
+  },
+  {
+   "src": [
+    66.34,
+    67.52
+   ],
+   "texto": "que aquele problema",
+   "destaque": []
+  },
+  {
+   "src": [
+    67.52,
+    67.98
+   ],
+   "texto": "que ele está",
+   "destaque": []
+  },
+  {
+   "src": [
+    67.98,
+    68.98
+   ],
+   "texto": "buscando resolver",
+   "destaque": []
+  },
+  {
+   "src": [
+    71.12,
+    71.96
+   ],
+   "texto": "causa na vida",
+   "destaque": []
+  },
+  {
+   "src": [
+    71.96,
+    72.24
+   ],
+   "texto": "dele",
+   "destaque": []
+  },
+  {
+   "src": [
+    4.72,
+    5.2
+   ],
+   "texto": "Quanto mais",
+   "destaque": []
+  },
+  {
+   "src": [
+    5.2,
+    5.58
+   ],
+   "texto": "eu ajudo",
+   "destaque": [
+    "ajudo"
+   ]
+  },
+  {
+   "src": [
+    5.58,
+    6.26
+   ],
+   "texto": "o meu paciente",
+   "destaque": []
+  },
+  {
+   "src": [
+    6.44,
+    7.3
+   ],
+   "texto": "mais ele compra",
+   "destaque": [
+    "compra"
+   ]
+  }
+ ],
+ "negrito": [
+  "vender",
+  "comprar",
+  "compra",
+  "compra.",
+  "menos",
+  "vendo",
+  "aula",
+  "límbico",
+  "racional",
+  "preço",
+  "valor",
+  "físicos",
+  "sociais",
+  "emocionais",
+  "ajudo"
+ ]
+}
