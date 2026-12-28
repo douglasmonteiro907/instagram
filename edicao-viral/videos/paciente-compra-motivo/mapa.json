@@ -1,0 +1,587 @@
+{
+ "fonte": "bruto.mov",
+ "palavras": "palavras.json",
+ "semente": 61,
+ "segmentos": [
+  [
+   322.18,
+   327.86
+  ],
+  [
+   282.5,
+   290.92
+  ],
+  [
+   302.12,
+   305.6
+  ],
+  [
+   307.52,
+   310.46
+  ],
+  [
+   311.1,
+   313.84
+  ],
+  [
+   314.5,
+   315.5
+  ],
+  [
+   315.8,
+   316.62
+  ],
+  [
+   328.56,
+   331.48
+  ],
+  [
+   342.96,
+   349.88
+  ],
+  [
+   350.38,
+   352.06
+  ],
+  [
+   352.54,
+   358.58
+  ],
+  [
+   359.38,
+   362.08
+  ]
+ ],
+ "titulo": {
+  "rotulo": "Para médicos",
+  "linhas": [
+   "Paciente não compra",
+   "tratamento.",
+   "Compra um motivo."
+  ],
+  "destaque": [
+   "Compra",
+   "motivo."
+  ],
+  "ate": 3.8
+ },
+ "enfase": [
+  327.34,
+  290.18,
+  309.16,
+  313.36,
+  330.82,
+  351.48,
+  361.32
+ ],
+ "cards": [],
+ "overlays": [],
+ "legendas": [
+  {
+   "src": [
+    322.24,
+    323.84
+   ],
+   "texto": "eu decidi entrar",
+   "destaque": []
+  },
+  {
+   "src": [
+    323.84,
+    324.48
+   ],
+   "texto": "no protocolo",
+   "destaque": []
+  },
+  {
+   "src": [
+    324.48,
+    325.12
+   ],
+   "texto": "de emagrecimento",
+   "destaque": []
+  },
+  {
+   "src": [
+    325.3,
+    325.7
+   ],
+   "texto": "não mais",
+   "destaque": []
+  },
+  {
+   "src": [
+    325.7,
+    326.08
+   ],
+   "texto": "por mim",
+   "destaque": []
+  },
+  {
+   "src": [
+    326.34,
+    327.34
+   ],
+   "texto": "mais pelos meus",
+   "destaque": []
+  },
+  {
+   "src": [
+    327.34,
+    327.72
+   ],
+   "texto": "filhos",
+   "destaque": [
+    "filhos"
+   ]
+  },
+  {
+   "src": [
+    282.56,
+    283.4
+   ],
+   "texto": "Eu não entrava",
+   "destaque": []
+  },
+  {
+   "src": [
+    283.4,
+    283.92
+   ],
+   "texto": "em roupa",
+   "destaque": [
+    "roupa"
+   ]
+  },
+  {
+   "src": [
+    284.24,
+    284.86
+   ],
+   "texto": "eu não consegui",
+   "destaque": []
+  },
+  {
+   "src": [
+    284.86,
+    285.46
+   ],
+   "texto": "encontrar roupa",
+   "destaque": [
+    "roupa"
+   ]
+  },
+  {
+   "src": [
+    285.46,
+    286.1
+   ],
+   "texto": "com facilidade",
+   "destaque": []
+  },
+  {
+   "src": [
+    286.36,
+    287.0
+   ],
+   "texto": "Eu comecei",
+   "destaque": []
+  },
+  {
+   "src": [
+    287.0,
+    287.8
+   ],
+   "texto": "a evitar ir",
+   "destaque": []
+  },
+  {
+   "src": [
+    287.8,
+    289.08
+   ],
+   "texto": "para lugares porque",
+   "destaque": []
+  },
+  {
+   "src": [
+    289.08,
+    289.9
+   ],
+   "texto": "eu tinha vergonha",
+   "destaque": [
+    "vergonha"
+   ]
+  },
+  {
+   "src": [
+    289.9,
+    290.78
+   ],
+   "texto": "da minha aparência",
+   "destaque": [
+    "aparência"
+   ]
+  },
+  {
+   "src": [
+    302.18,
+    302.36
+   ],
+   "texto": "Mas",
+   "destaque": []
+  },
+  {
+   "src": [
+    302.36,
+    302.74
+   ],
+   "texto": "o que me",
+   "destaque": []
+  },
+  {
+   "src": [
+    302.74,
+    305.46
+   ],
+   "texto": "gerou o gatilho",
+   "destaque": [
+    "gatilho"
+   ]
+  },
+  {
+   "src": [
+    307.58,
+    308.62
+   ],
+   "texto": "foi porque me",
+   "destaque": []
+  },
+  {
+   "src": [
+    308.62,
+    309.5
+   ],
+   "texto": "fizeram uma pergunta",
+   "destaque": [
+    "pergunta"
+   ]
+  },
+  {
+   "src": [
+    309.5,
+    310.32
+   ],
+   "texto": "específica",
+   "destaque": [
+    "específica"
+   ]
+  },
+  {
+   "src": [
+    311.16,
+    312.12
+   ],
+   "texto": "Por quem",
+   "destaque": []
+  },
+  {
+   "src": [
+    312.12,
+    313.1
+   ],
+   "texto": "você está querendo",
+   "destaque": []
+  },
+  {
+   "src": [
+    313.1,
+    313.7
+   ],
+   "texto": "fazer isso?",
+   "destaque": []
+  },
+  {
+   "src": [
+    314.56,
+    315.36
+   ],
+   "texto": "Você tem filho?",
+   "destaque": []
+  },
+  {
+   "src": [
+    315.86,
+    316.04
+   ],
+   "texto": "Aí eu falei",
+   "destaque": []
+  },
+  {
+   "src": [
+    316.24,
+    316.48
+   ],
+   "texto": "tenho",
+   "destaque": []
+  },
+  {
+   "src": [
+    328.62,
+    329.18
+   ],
+   "texto": "Porque eu queria",
+   "destaque": []
+  },
+  {
+   "src": [
+    329.18,
+    329.82
+   ],
+   "texto": "jogar uma bola",
+   "destaque": [
+    "bola"
+   ]
+  },
+  {
+   "src": [
+    329.82,
+    330.18
+   ],
+   "texto": "com ele",
+   "destaque": []
+  },
+  {
+   "src": [
+    330.3,
+    330.4
+   ],
+   "texto": "porque",
+   "destaque": []
+  },
+  {
+   "src": [
+    330.4,
+    330.82
+   ],
+   "texto": "pra ele era",
+   "destaque": []
+  },
+  {
+   "src": [
+    330.82,
+    331.34
+   ],
+   "texto": "importante",
+   "destaque": [
+    "importante"
+   ]
+  },
+  {
+   "src": [
+    343.02,
+    343.26
+   ],
+   "texto": "Então",
+   "destaque": []
+  },
+  {
+   "src": [
+    343.5,
+    344.32
+   ],
+   "texto": "essas perguntas",
+   "destaque": []
+  },
+  {
+   "src": [
+    344.32,
+    344.58
+   ],
+   "texto": "que eu estou",
+   "destaque": []
+  },
+  {
+   "src": [
+    344.58,
+    345.8
+   ],
+   "texto": "gerando aqui sobre",
+   "destaque": []
+  },
+  {
+   "src": [
+    345.8,
+    346.7
+   ],
+   "texto": "o emagrecimento",
+   "destaque": []
+  },
+  {
+   "src": [
+    346.7,
+    347.4
+   ],
+   "texto": "você tem",
+   "destaque": []
+  },
+  {
+   "src": [
+    347.4,
+    348.04
+   ],
+   "texto": "que mapear",
+   "destaque": [
+    "mapear"
+   ]
+  },
+  {
+   "src": [
+    348.04,
+    348.54
+   ],
+   "texto": "para fazer",
+   "destaque": []
+  },
+  {
+   "src": [
+    348.54,
+    348.76
+   ],
+   "texto": "para",
+   "destaque": []
+  },
+  {
+   "src": [
+    348.76,
+    349.42
+   ],
+   "texto": "o seu paciente",
+   "destaque": []
+  },
+  {
+   "src": [
+    349.42,
+    349.74
+   ],
+   "texto": "também",
+   "destaque": []
+  },
+  {
+   "src": [
+    350.44,
+    350.98
+   ],
+   "texto": "Porque aí",
+   "destaque": []
+  },
+  {
+   "src": [
+    350.98,
+    351.36
+   ],
+   "texto": "você sai",
+   "destaque": []
+  },
+  {
+   "src": [
+    351.36,
+    351.92
+   ],
+   "texto": "da técnica",
+   "destaque": [
+    "técnica"
+   ]
+  },
+  {
+   "src": [
+    352.6,
+    353.44
+   ],
+   "texto": "Aí você entra",
+   "destaque": []
+  },
+  {
+   "src": [
+    353.44,
+    355.24
+   ],
+   "texto": "no ambiente onde",
+   "destaque": []
+  },
+  {
+   "src": [
+    355.24,
+    357.28
+   ],
+   "texto": "impacta físico",
+   "destaque": [
+    "físico"
+   ]
+  },
+  {
+   "src": [
+    357.34,
+    358.16
+   ],
+   "texto": "social e emocional",
+   "destaque": [
+    "social",
+    "emocional"
+   ]
+  },
+  {
+   "src": [
+    358.16,
+    358.44
+   ],
+   "texto": "dele",
+   "destaque": []
+  },
+  {
+   "src": [
+    359.44,
+    359.96
+   ],
+   "texto": "Porque aí",
+   "destaque": []
+  },
+  {
+   "src": [
+    359.96,
+    360.92
+   ],
+   "texto": "ele toma decisão",
+   "destaque": []
+  },
+  {
+   "src": [
+    360.92,
+    361.94
+   ],
+   "texto": "de comprar",
+   "destaque": [
+    "comprar"
+   ]
+  }
+ ],
+ "negrito": [
+  "filhos",
+  "filhos.",
+  "roupa",
+  "vergonha",
+  "aparência",
+  "gatilho",
+  "pergunta",
+  "específica",
+  "filho?",
+  "bola",
+  "importante",
+  "mapear",
+  "técnica",
+  "físico",
+  "social",
+  "emocional",
+  "comprar"
+ ]
+}
