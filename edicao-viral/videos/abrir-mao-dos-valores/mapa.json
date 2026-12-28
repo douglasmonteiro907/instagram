@@ -1,0 +1,608 @@
+{
+ "fonte": "bruto.mov",
+ "palavras": "palavras.json",
+ "semente": 73,
+ "segmentos": [
+  [
+   0.15,
+   4.14
+  ],
+  [
+   4.42,
+   8.56
+  ],
+  [
+   8.84,
+   12.0
+  ],
+  [
+   23.98,
+   25.82
+  ],
+  [
+   26.4,
+   29.5
+  ],
+  [
+   32.76,
+   38.52
+  ],
+  [
+   38.92,
+   45.78
+  ],
+  [
+   46.02,
+   47.3
+  ],
+  [
+   47.52,
+   49.32
+  ],
+  [
+   49.42,
+   61.06
+  ]
+ ],
+ "titulo": {
+  "rotulo": "Bastidores",
+  "linhas": [
+   "Toda vez que abro mão",
+   "dos meus valores,",
+   "eu me ferro."
+  ],
+  "destaque": [
+   "me",
+   "ferro."
+  ],
+  "ate": 4.2
+ },
+ "enfase": [
+  1.16,
+  2.24,
+  11.38,
+  48.82,
+  57.32,
+  60.7
+ ],
+ "cards": [],
+ "overlays": [],
+ "legendas": [
+  {
+   "src": [
+    0.18,
+    1.16
+   ],
+   "texto": "Eu sempre me",
+   "destaque": []
+  },
+  {
+   "src": [
+    1.16,
+    1.56
+   ],
+   "texto": "ferro quando",
+   "destaque": [
+    "ferro"
+   ]
+  },
+  {
+   "src": [
+    1.56,
+    1.94
+   ],
+   "texto": "eu abro ",
+   "destaque": []
+  },
+  {
+   "src": [
+    1.94,
+    2.24
+   ],
+   "texto": "mão dos meus",
+   "destaque": []
+  },
+  {
+   "src": [
+    2.24,
+    2.6
+   ],
+   "texto": "valores",
+   "destaque": [
+    "valores"
+   ]
+  },
+  {
+   "src": [
+    2.62,
+    3.7
+   ],
+   "texto": "é impressionante",
+   "destaque": []
+  },
+  {
+   "src": [
+    3.7,
+    4.0
+   ],
+   "texto": "isso",
+   "destaque": []
+  },
+  {
+   "src": [
+    4.48,
+    5.14
+   ],
+   "texto": "Esses dias",
+   "destaque": []
+  },
+  {
+   "src": [
+    5.4,
+    6.06
+   ],
+   "texto": "eu parei",
+   "destaque": []
+  },
+  {
+   "src": [
+    6.06,
+    6.32
+   ],
+   "texto": "para atender",
+   "destaque": []
+  },
+  {
+   "src": [
+    6.32,
+    6.9
+   ],
+   "texto": "um cliente final",
+   "destaque": []
+  },
+  {
+   "src": [
+    6.9,
+    7.28
+   ],
+   "texto": "de semana",
+   "destaque": []
+  },
+  {
+   "src": [
+    7.44,
+    7.76
+   ],
+   "texto": "é a tarde",
+   "destaque": []
+  },
+  {
+   "src": [
+    7.76,
+    8.42
+   ],
+   "texto": "da noite já",
+   "destaque": []
+  },
+  {
+   "src": [
+    8.9,
+    9.6
+   ],
+   "texto": "E eu deixei",
+   "destaque": []
+  },
+  {
+   "src": [
+    9.6,
+    10.14
+   ],
+   "texto": "de cumprir",
+   "destaque": []
+  },
+  {
+   "src": [
+    10.14,
+    11.02
+   ],
+   "texto": "um compromisso",
+   "destaque": []
+  },
+  {
+   "src": [
+    11.02,
+    11.38
+   ],
+   "texto": "com a minha",
+   "destaque": []
+  },
+  {
+   "src": [
+    11.38,
+    11.78
+   ],
+   "texto": "esposa",
+   "destaque": [
+    "esposa"
+   ]
+  },
+  {
+   "src": [
+    24.04,
+    24.2
+   ],
+   "texto": "Mas",
+   "destaque": []
+  },
+  {
+   "src": [
+    24.2,
+    24.7
+   ],
+   "texto": "o que aconteceu?",
+   "destaque": []
+  },
+  {
+   "src": [
+    25.08,
+    25.68
+   ],
+   "texto": "Esse cliente",
+   "destaque": []
+  },
+  {
+   "src": [
+    26.46,
+    27.18
+   ],
+   "texto": "que estava",
+   "destaque": []
+  },
+  {
+   "src": [
+    27.18,
+    27.92
+   ],
+   "texto": "com um problema",
+   "destaque": []
+  },
+  {
+   "src": [
+    27.92,
+    29.28
+   ],
+   "texto": "na equipe interna",
+   "destaque": []
+  },
+  {
+   "src": [
+    29.28,
+    29.48
+   ],
+   "texto": "dele",
+   "destaque": []
+  },
+  {
+   "src": [
+    32.82,
+    33.14
+   ],
+   "texto": "Eu falei",
+   "destaque": []
+  },
+  {
+   "src": [
+    33.14,
+    33.24
+   ],
+   "texto": "o",
+   "destaque": []
+  },
+  {
+   "src": [
+    33.24,
+    33.6
+   ],
+   "texto": "que eu faço",
+   "destaque": []
+  },
+  {
+   "src": [
+    33.6,
+    35.44
+   ],
+   "texto": "baseado na minha",
+   "destaque": []
+  },
+  {
+   "src": [
+    35.44,
+    35.88
+   ],
+   "texto": "clínica",
+   "destaque": []
+  },
+  {
+   "src": [
+    35.98,
+    36.48
+   ],
+   "texto": "no meu dia",
+   "destaque": []
+  },
+  {
+   "src": [
+    36.48,
+    36.88
+   ],
+   "texto": "a dia",
+   "destaque": []
+  },
+  {
+   "src": [
+    37.16,
+    37.9
+   ],
+   "texto": "como gestor",
+   "destaque": []
+  },
+  {
+   "src": [
+    37.9,
+    38.38
+   ],
+   "texto": "de clínica",
+   "destaque": []
+  },
+  {
+   "src": [
+    38.98,
+    39.82
+   ],
+   "texto": "E ele agradeceu",
+   "destaque": []
+  },
+  {
+   "src": [
+    40.0,
+    40.66
+   ],
+   "texto": "disse que clareou",
+   "destaque": []
+  },
+  {
+   "src": [
+    40.66,
+    40.94
+   ],
+   "texto": "bastante",
+   "destaque": []
+  },
+  {
+   "src": [
+    41.32,
+    42.04
+   ],
+   "texto": "as ideias dele",
+   "destaque": []
+  },
+  {
+   "src": [
+    42.04,
+    43.6
+   ],
+   "texto": "deu bastante insight",
+   "destaque": [
+    "insight"
+   ]
+  },
+  {
+   "src": [
+    43.6,
+    44.54
+   ],
+   "texto": "e direção",
+   "destaque": [
+    "direção"
+   ]
+  },
+  {
+   "src": [
+    44.54,
+    44.7
+   ],
+   "texto": "do",
+   "destaque": []
+  },
+  {
+   "src": [
+    44.7,
+    45.28
+   ],
+   "texto": "que ele precisava",
+   "destaque": []
+  },
+  {
+   "src": [
+    45.28,
+    45.64
+   ],
+   "texto": "fazer",
+   "destaque": []
+  },
+  {
+   "src": [
+    46.08,
+    46.24
+   ],
+   "texto": "só",
+   "destaque": []
+  },
+  {
+   "src": [
+    46.24,
+    46.68
+   ],
+   "texto": "que no final",
+   "destaque": []
+  },
+  {
+   "src": [
+    46.68,
+    47.16
+   ],
+   "texto": "o que aconteceu?",
+   "destaque": []
+  },
+  {
+   "src": [
+    47.58,
+    48.2
+   ],
+   "texto": "Apunhalada  ",
+   "destaque": []
+  },
+  {
+   "src": [
+    48.2,
+    49.18
+   ],
+   "texto": "pelas costas",
+   "destaque": [
+    "costas"
+   ]
+  },
+  {
+   "src": [
+    49.48,
+    49.64
+   ],
+   "texto": "O",
+   "destaque": []
+  },
+  {
+   "src": [
+    49.64,
+    50.24
+   ],
+   "texto": "que eu aprendi",
+   "destaque": []
+  },
+  {
+   "src": [
+    50.24,
+    50.7
+   ],
+   "texto": "com isso?",
+   "destaque": []
+  },
+  {
+   "src": [
+    50.96,
+    51.58
+   ],
+   "texto": "Que toda vez",
+   "destaque": []
+  },
+  {
+   "src": [
+    51.58,
+    52.32
+   ],
+   "texto": "que eu preciso",
+   "destaque": []
+  },
+  {
+   "src": [
+    52.32,
+    53.48
+   ],
+   "texto": "tomar uma decisão",
+   "destaque": [
+    "decisão"
+   ]
+  },
+  {
+   "src": [
+    53.68,
+    54.58
+   ],
+   "texto": "que o resultado",
+   "destaque": [
+    "resultado"
+   ]
+  },
+  {
+   "src": [
+    54.58,
+    55.68
+   ],
+   "texto": "final será",
+   "destaque": []
+  },
+  {
+   "src": [
+    55.68,
+    57.32
+   ],
+   "texto": "sacrificar minha",
+   "destaque": [
+    "sacrificar"
+   ]
+  },
+  {
+   "src": [
+    57.32,
+    57.82
+   ],
+   "texto": "família",
+   "destaque": [
+    "família"
+   ]
+  },
+  {
+   "src": [
+    57.96,
+    58.14
+   ],
+   "texto": "mesmo",
+   "destaque": []
+  },
+  {
+   "src": [
+    58.14,
+    60.38
+   ],
+   "texto": "que minimamente não",
+   "destaque": []
+  },
+  {
+   "src": [
+    60.38,
+    60.48
+   ],
+   "texto": "é",
+   "destaque": []
+  },
+  {
+   "src": [
+    60.48,
+    60.92
+   ],
+   "texto": "para eu fazer",
+   "destaque": []
+  }
+ ],
+ "negrito": [
+  "ferro",
+  "valores",
+  "esposa",
+  "resultado",
+  "costas",
+  "família",
+  "decisão",
+  "sacrificar",
+  "insight",
+  "direção"
+ ]
+}
