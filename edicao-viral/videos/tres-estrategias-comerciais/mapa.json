@@ -1,0 +1,622 @@
+{
+ "fonte": "bruto.mov",
+ "palavras": "palavras.json",
+ "semente": 47,
+ "segmentos": [
+  [
+   0,
+   6.95
+  ],
+  [
+   7.44,
+   9.02
+  ],
+  [
+   15.64,
+   20.1
+  ],
+  [
+   31.44,
+   33.9
+  ],
+  [
+   34.2,
+   39.45
+  ],
+  [
+   57.26,
+   60.95
+  ],
+  [
+   70.74,
+   75.7
+  ],
+  [
+   102.13,
+   104.9
+  ],
+  [
+   105.26,
+   111.95
+  ],
+  [
+   138.71,
+   143.0
+  ]
+ ],
+ "titulo": {
+  "rotulo": "Para médicos",
+  "linhas": [
+   "Não falta paciente.",
+   "Falta estratégia",
+   "comercial."
+  ],
+  "destaque": [
+   "estratégia",
+   "comercial."
+  ],
+  "ate": 4.2
+ },
+ "enfase": [
+  2.36,
+  6.46,
+  16.68,
+  37.66,
+  60.36,
+  77.54,
+  104.3,
+  111.41,
+  137.49
+ ],
+ "cards": [
+  {
+   "src": [
+    7.44,
+    9.02
+   ],
+   "linhas": [
+    "3",
+    "estratégias simples,",
+    "baratas e pouco",
+    "exploradas"
+   ],
+   "negrito": [
+    "simples,"
+   ]
+  }
+ ],
+ "overlays": [],
+ "legendas": [
+  {
+   "src": [
+    0.0,
+    0.9
+   ],
+   "texto": "A maioria",
+   "destaque": []
+  },
+  {
+   "src": [
+    0.9,
+    1.86
+   ],
+   "texto": "dos médicos perde",
+   "destaque": []
+  },
+  {
+   "src": [
+    1.86,
+    2.8
+   ],
+   "texto": "muito dinheiro",
+   "destaque": [
+    "dinheiro"
+   ]
+  },
+  {
+   "src": [
+    2.8,
+    2.98
+   ],
+   "texto": "e não",
+   "destaque": []
+  },
+  {
+   "src": [
+    2.98,
+    3.36
+   ],
+   "texto": "por falta",
+   "destaque": []
+  },
+  {
+   "src": [
+    3.36,
+    4.24
+   ],
+   "texto": "de pacientes",
+   "destaque": [
+    "pacientes"
+   ]
+  },
+  {
+   "src": [
+    4.62,
+    5.58
+   ],
+   "texto": "mas porque não",
+   "destaque": []
+  },
+  {
+   "src": [
+    5.58,
+    6.46
+   ],
+   "texto": "tem estratégia",
+   "destaque": [
+    "estratégia"
+   ]
+  },
+  {
+   "src": [
+    6.46,
+    6.930000000000001
+   ],
+   "texto": "comercial",
+   "destaque": [
+    "comercial"
+   ]
+  },
+  {
+   "src": [
+    7.5,
+    7.62
+   ],
+   "texto": "Eu vou",
+   "destaque": []
+  },
+  {
+   "src": [
+    7.62,
+    7.88
+   ],
+   "texto": "te passar",
+   "destaque": []
+  },
+  {
+   "src": [
+    7.88,
+    9.0
+   ],
+   "texto": "a três estratégias",
+   "destaque": []
+  },
+  {
+   "src": [
+    15.7,
+    16.22
+   ],
+   "texto": "A primeira",
+   "destaque": []
+  },
+  {
+   "src": [
+    16.22,
+    17.08
+   ],
+   "texto": "é a esteira",
+   "destaque": [
+    "esteira"
+   ]
+  },
+  {
+   "src": [
+    17.08,
+    17.78
+   ],
+   "texto": "de produtos",
+   "destaque": [
+    "produtos"
+   ]
+  },
+  {
+   "src": [
+    18.02,
+    18.5
+   ],
+   "texto": "que nada mais",
+   "destaque": []
+  },
+  {
+   "src": [
+    18.5,
+    18.62
+   ],
+   "texto": "é",
+   "destaque": []
+  },
+  {
+   "src": [
+    18.62,
+    19.26
+   ],
+   "texto": "que uma escada",
+   "destaque": [
+    "escada"
+   ]
+  },
+  {
+   "src": [
+    19.26,
+    20.04
+   ],
+   "texto": "de tratamento",
+   "destaque": [
+    "tratamento"
+   ]
+  },
+  {
+   "src": [
+    31.5,
+    32.46
+   ],
+   "texto": "eu quero emagrecer",
+   "destaque": []
+  },
+  {
+   "src": [
+    32.68,
+    32.92
+   ],
+   "texto": "depois",
+   "destaque": []
+  },
+  {
+   "src": [
+    32.92,
+    33.8
+   ],
+   "texto": "que eu emagreço",
+   "destaque": []
+  },
+  {
+   "src": [
+    34.26,
+    34.54
+   ],
+   "texto": "qual",
+   "destaque": []
+  },
+  {
+   "src": [
+    34.54,
+    34.92
+   ],
+   "texto": "é o meu",
+   "destaque": []
+  },
+  {
+   "src": [
+    34.92,
+    35.68
+   ],
+   "texto": "próximo passo?",
+   "destaque": []
+  },
+  {
+   "src": [
+    35.84,
+    36.84
+   ],
+   "texto": "De repente manter",
+   "destaque": []
+  },
+  {
+   "src": [
+    37.06,
+    37.46
+   ],
+   "texto": "então o plano",
+   "destaque": []
+  },
+  {
+   "src": [
+    37.46,
+    38.52
+   ],
+   "texto": "de manutenção pode",
+   "destaque": [
+    "manutenção"
+   ]
+  },
+  {
+   "src": [
+    38.52,
+    39.02
+   ],
+   "texto": "ser o próximo",
+   "destaque": []
+  },
+  {
+   "src": [
+    39.02,
+    39.4
+   ],
+   "texto": "passo",
+   "destaque": []
+  },
+  {
+   "src": [
+    57.32,
+    57.9
+   ],
+   "texto": "a segunda",
+   "destaque": []
+  },
+  {
+   "src": [
+    57.9,
+    58.68
+   ],
+   "texto": "estratégia",
+   "destaque": [
+    "estratégia"
+   ]
+  },
+  {
+   "src": [
+    58.86,
+    59.56
+   ],
+   "texto": "pode ser",
+   "destaque": []
+  },
+  {
+   "src": [
+    59.56,
+    60.1
+   ],
+   "texto": "o plano",
+   "destaque": []
+  },
+  {
+   "src": [
+    60.1,
+    60.93
+   ],
+   "texto": "de indicação",
+   "destaque": [
+    "indicação"
+   ]
+  },
+  {
+   "src": [
+    70.8,
+    72.18
+   ],
+   "texto": "Onde eu induzo",
+   "destaque": []
+  },
+  {
+   "src": [
+    72.18,
+    73.16
+   ],
+   "texto": "o meu paciente",
+   "destaque": []
+  },
+  {
+   "src": [
+    73.16,
+    73.94
+   ],
+   "texto": "a me indicar",
+   "destaque": []
+  },
+  {
+   "src": [
+    73.94,
+    74.58
+   ],
+   "texto": "e ele me",
+   "destaque": []
+  },
+  {
+   "src": [
+    74.58,
+    75.38
+   ],
+   "texto": "indicando ele também",
+   "destaque": []
+  },
+  {
+   "src": [
+    75.38,
+    75.68
+   ],
+   "texto": "ganha",
+   "destaque": [
+    "ganha"
+   ]
+  },
+  {
+   "src": [
+    102.19,
+    103.14
+   ],
+   "texto": "A terceira",
+   "destaque": []
+  },
+  {
+   "src": [
+    103.14,
+    103.88
+   ],
+   "texto": "é a consulta",
+   "destaque": [
+    "consulta"
+   ]
+  },
+  {
+   "src": [
+    103.88,
+    104.88000000000001
+   ],
+   "texto": "premium premiada",
+   "destaque": [
+    "premium",
+    "premiada"
+   ]
+  },
+  {
+   "src": [
+    105.32,
+    106.06
+   ],
+   "texto": "que eu só",
+   "destaque": []
+  },
+  {
+   "src": [
+    106.06,
+    106.7
+   ],
+   "texto": "ofereço",
+   "destaque": []
+  },
+  {
+   "src": [
+    106.7,
+    107.72
+   ],
+   "texto": "para os pacientes",
+   "destaque": [
+    "pacientes"
+   ]
+  },
+  {
+   "src": [
+    107.72,
+    108.81
+   ],
+   "texto": "que já compraram",
+   "destaque": []
+  },
+  {
+   "src": [
+    108.81,
+    109.15
+   ],
+   "texto": "de mim",
+   "destaque": []
+  },
+  {
+   "src": [
+    109.15,
+    110.01
+   ],
+   "texto": "em algum momento",
+   "destaque": []
+  },
+  {
+   "src": [
+    110.01,
+    111.41
+   ],
+   "texto": "e que estão",
+   "destaque": []
+  },
+  {
+   "src": [
+    111.41,
+    111.93
+   ],
+   "texto": "adormecidos",
+   "destaque": [
+    "adormecidos"
+   ]
+  },
+  {
+   "src": [
+    138.77,
+    139.45
+   ],
+   "texto": "porque eu não",
+   "destaque": []
+  },
+  {
+   "src": [
+    139.45,
+    140.55
+   ],
+   "texto": "ganho na consulta",
+   "destaque": [
+    "consulta"
+   ]
+  },
+  {
+   "src": [
+    140.63,
+    140.81
+   ],
+   "texto": "eu ganho",
+   "destaque": []
+  },
+  {
+   "src": [
+    140.81,
+    141.27
+   ],
+   "texto": "no plano",
+   "destaque": []
+  },
+  {
+   "src": [
+    141.27,
+    142.07
+   ],
+   "texto": "de acompanhamento",
+   "destaque": [
+    "acompanhamento"
+   ]
+  },
+  {
+   "src": [
+    142.07,
+    142.43
+   ],
+   "texto": "ou no meu",
+   "destaque": []
+  },
+  {
+   "src": [
+    142.43,
+    142.93
+   ],
+   "texto": "tratamento",
+   "destaque": [
+    "tratamento"
+   ]
+  }
+ ],
+ "negrito": [
+  "dinheiro",
+  "pacientes",
+  "estratégia",
+  "comercial",
+  "esteira",
+  "produtos",
+  "escada",
+  "manutenção",
+  "indicação",
+  "ganha",
+  "cashback",
+  "premium",
+  "premiada",
+  "adormecidos",
+  "gratuita",
+  "consulta",
+  "acompanhamento",
+  "tratamento"
+ ]
+}
