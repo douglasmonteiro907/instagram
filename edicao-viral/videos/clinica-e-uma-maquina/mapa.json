@@ -1,0 +1,654 @@
+{
+ "fonte": "bruto.mov",
+ "palavras": "palavras.json",
+ "semente": 103,
+ "segmentos": [
+  [
+   15.28,
+   20.08
+  ],
+  [
+   5.58,
+   6.2
+  ],
+  [
+   6.52,
+   9.26
+  ],
+  [
+   9.62,
+   13.32
+  ],
+  [
+   13.58,
+   15.02
+  ],
+  [
+   20.6,
+   26.42
+  ],
+  [
+   34.02,
+   35.74
+  ],
+  [
+   37.36,
+   40.48
+  ],
+  [
+   41.28,
+   48.72
+  ],
+  [
+   96.14,
+   98.32
+  ],
+  [
+   99.64,
+   104.68
+  ],
+  [
+   105.32,
+   109.12
+  ],
+  [
+   112.04,
+   114.42
+  ]
+ ],
+ "titulo": {
+  "rotulo": "Para médicos",
+  "linhas": [
+   "Sua clínica é",
+   "uma máquina."
+  ],
+  "destaque": [
+   "máquina."
+  ],
+  "ate": 4.0
+ },
+ "enfase": [
+  17.08,
+  19.54,
+  8.56,
+  25.9,
+  38.84,
+  45.88,
+  97.46,
+  108.24,
+  113.68
+ ],
+ "cards": [
+  {
+   "src": [
+    5.6,
+    14.9
+   ],
+   "linhas": [
+    "4",
+    "engrenagens: demanda,",
+    "conversão, venda",
+    "e retenção"
+   ],
+   "negrito": [
+    "retenção"
+   ]
+  }
+ ],
+ "overlays": [],
+ "legendas": [
+  {
+   "src": [
+    15.34,
+    16.24
+   ],
+   "texto": "Quando uma dessas",
+   "destaque": []
+  },
+  {
+   "src": [
+    16.24,
+    18.24
+   ],
+   "texto": "engrenagens quebra",
+   "destaque": [
+    "engrenagens",
+    "quebra"
+   ]
+  },
+  {
+   "src": [
+    18.56,
+    19.44
+   ],
+   "texto": "eu sobrecarrego",
+   "destaque": [
+    "sobrecarrego"
+   ]
+  },
+  {
+   "src": [
+    19.44,
+    19.94
+   ],
+   "texto": "a próxima",
+   "destaque": []
+  },
+  {
+   "src": [
+    5.64,
+    6.06
+   ],
+   "texto": "imagina",
+   "destaque": []
+  },
+  {
+   "src": [
+    6.58,
+    6.88
+   ],
+   "texto": "eu tenho",
+   "destaque": []
+  },
+  {
+   "src": [
+    6.88,
+    7.62
+   ],
+   "texto": "uma máquina",
+   "destaque": [
+    "máquina"
+   ]
+  },
+  {
+   "src": [
+    7.62,
+    8.56
+   ],
+   "texto": "que são quatro",
+   "destaque": []
+  },
+  {
+   "src": [
+    8.56,
+    9.12
+   ],
+   "texto": "pilares",
+   "destaque": [
+    "pilares"
+   ]
+  },
+  {
+   "src": [
+    9.68,
+    11.52
+   ],
+   "texto": "geração de demanda",
+   "destaque": [
+    "demanda"
+   ]
+  },
+  {
+   "src": [
+    11.8,
+    12.34
+   ],
+   "texto": "conversão",
+   "destaque": [
+    "conversão"
+   ]
+  },
+  {
+   "src": [
+    12.34,
+    13.18
+   ],
+   "texto": "da demanda",
+   "destaque": [
+    "demanda"
+   ]
+  },
+  {
+   "src": [
+    13.64,
+    14.88
+   ],
+   "texto": "venda e retenção",
+   "destaque": [
+    "venda",
+    "retenção"
+   ]
+  },
+  {
+   "src": [
+    20.66,
+    20.92
+   ],
+   "texto": "Então",
+   "destaque": []
+  },
+  {
+   "src": [
+    21.04,
+    21.28
+   ],
+   "texto": "se eu não",
+   "destaque": []
+  },
+  {
+   "src": [
+    21.28,
+    22.04
+   ],
+   "texto": "tenho demanda",
+   "destaque": [
+    "demanda"
+   ]
+  },
+  {
+   "src": [
+    22.1,
+    22.4
+   ],
+   "texto": "eu não tenho",
+   "destaque": []
+  },
+  {
+   "src": [
+    22.4,
+    25.28
+   ],
+   "texto": "como consertar",
+   "destaque": []
+  },
+  {
+   "src": [
+    25.28,
+    26.28
+   ],
+   "texto": "a minha conversão",
+   "destaque": [
+    "conversão"
+   ]
+  },
+  {
+   "src": [
+    34.08,
+    34.3
+   ],
+   "texto": "Agora",
+   "destaque": []
+  },
+  {
+   "src": [
+    34.36,
+    34.72
+   ],
+   "texto": "quando eu tenho",
+   "destaque": []
+  },
+  {
+   "src": [
+    34.72,
+    35.62
+   ],
+   "texto": "muita demanda",
+   "destaque": [
+    "demanda"
+   ]
+  },
+  {
+   "src": [
+    37.4,
+    37.74
+   ],
+   "texto": "eu começo",
+   "destaque": []
+  },
+  {
+   "src": [
+    37.74,
+    38.3
+   ],
+   "texto": "a ver",
+   "destaque": []
+  },
+  {
+   "src": [
+    38.3,
+    39.38
+   ],
+   "texto": "os gargalos",
+   "destaque": [
+    "gargalos"
+   ]
+  },
+  {
+   "src": [
+    39.38,
+    39.66
+   ],
+   "texto": "que tem",
+   "destaque": []
+  },
+  {
+   "src": [
+    39.66,
+    40.34
+   ],
+   "texto": "no meu comercial",
+   "destaque": [
+    "comercial"
+   ]
+  },
+  {
+   "src": [
+    41.34,
+    41.64
+   ],
+   "texto": "Então",
+   "destaque": []
+  },
+  {
+   "src": [
+    41.7,
+    42.26
+   ],
+   "texto": "eu preciso corrigir",
+   "destaque": []
+  },
+  {
+   "src": [
+    42.26,
+    42.84
+   ],
+   "texto": "o meu comercial",
+   "destaque": [
+    "comercial"
+   ]
+  },
+  {
+   "src": [
+    42.84,
+    43.16
+   ],
+   "texto": "pra ele não",
+   "destaque": []
+  },
+  {
+   "src": [
+    43.16,
+    43.92
+   ],
+   "texto": "sobrecarregar o quê?",
+   "destaque": []
+  },
+  {
+   "src": [
+    44.08,
+    44.56
+   ],
+   "texto": "A venda",
+   "destaque": [
+    "venda"
+   ]
+  },
+  {
+   "src": [
+    44.82,
+    44.96
+   ],
+   "texto": "Porque",
+   "destaque": []
+  },
+  {
+   "src": [
+    44.96,
+    45.42
+   ],
+   "texto": "se eu não",
+   "destaque": []
+  },
+  {
+   "src": [
+    45.42,
+    45.88
+   ],
+   "texto": "tenho",
+   "destaque": []
+  },
+  {
+   "src": [
+    45.88,
+    47.04
+   ],
+   "texto": "comparecimento",
+   "destaque": [
+    "comparecimento"
+   ]
+  },
+  {
+   "src": [
+    47.22,
+    47.5
+   ],
+   "texto": "eu não tenho",
+   "destaque": []
+  },
+  {
+   "src": [
+    47.5,
+    48.06
+   ],
+   "texto": "oportunidade",
+   "destaque": []
+  },
+  {
+   "src": [
+    48.06,
+    48.58
+   ],
+   "texto": "de venda",
+   "destaque": [
+    "venda"
+   ]
+  },
+  {
+   "src": [
+    48.7,
+    48.699999999999996
+   ],
+   "texto": "entende?",
+   "destaque": []
+  },
+  {
+   "src": [
+    96.2,
+    97.24
+   ],
+   "texto": "A retenção gera",
+   "destaque": [
+    "retenção"
+   ]
+  },
+  {
+   "src": [
+    97.24,
+    97.86
+   ],
+   "texto": "nova demanda",
+   "destaque": [
+    "demanda"
+   ]
+  },
+  {
+   "src": [
+    97.86,
+    98.18
+   ],
+   "texto": "pra mim",
+   "destaque": []
+  },
+  {
+   "src": [
+    99.7,
+    100.12
+   ],
+   "texto": "Se eu tenho",
+   "destaque": []
+  },
+  {
+   "src": [
+    100.12,
+    100.6
+   ],
+   "texto": "essa pessoa",
+   "destaque": []
+  },
+  {
+   "src": [
+    100.6,
+    100.98
+   ],
+   "texto": "que tá tendo",
+   "destaque": []
+  },
+  {
+   "src": [
+    100.98,
+    101.92
+   ],
+   "texto": "um resultado comigo",
+   "destaque": []
+  },
+  {
+   "src": [
+    102.16,
+    102.64
+   ],
+   "texto": "e eu tenho",
+   "destaque": []
+  },
+  {
+   "src": [
+    102.64,
+    103.5
+   ],
+   "texto": "outros produtos",
+   "destaque": []
+  },
+  {
+   "src": [
+    103.5,
+    104.54
+   ],
+   "texto": "dentro da clínica",
+   "destaque": []
+  },
+  {
+   "src": [
+    105.38,
+    105.52
+   ],
+   "texto": "o quê",
+   "destaque": []
+  },
+  {
+   "src": [
+    105.52,
+    106.96
+   ],
+   "texto": "que me impede",
+   "destaque": []
+  },
+  {
+   "src": [
+    106.96,
+    107.36
+   ],
+   "texto": "ela fazer",
+   "destaque": []
+  },
+  {
+   "src": [
+    107.36,
+    108.02
+   ],
+   "texto": "um botox",
+   "destaque": [
+    "botox"
+   ]
+  },
+  {
+   "src": [
+    108.24,
+    108.66
+   ],
+   "texto": "um preenchimento",
+   "destaque": [
+    "preenchimento"
+   ]
+  },
+  {
+   "src": [
+    108.66,
+    108.98
+   ],
+   "texto": "comigo?",
+   "destaque": []
+  },
+  {
+   "src": [
+    112.1,
+    112.56
+   ],
+   "texto": "ela",
+   "destaque": []
+  },
+  {
+   "src": [
+    112.56,
+    113.24
+   ],
+   "texto": "é uma máquina",
+   "destaque": [
+    "máquina"
+   ]
+  },
+  {
+   "src": [
+    113.24,
+    113.42
+   ],
+   "texto": "que",
+   "destaque": []
+  },
+  {
+   "src": [
+    113.42,
+    114.28
+   ],
+   "texto": "ela se retroalimenta",
+   "destaque": [
+    "retroalimenta"
+   ]
+  }
+ ],
+ "negrito": [
+  "engrenagens",
+  "quebra",
+  "sobrecarrego",
+  "máquina",
+  "pilares",
+  "demanda",
+  "conversão",
+  "venda",
+  "retenção",
+  "gargalos",
+  "comercial",
+  "comparecimento",
+  "retroalimenta",
+  "botox",
+  "preenchimento"
+ ]
+}
