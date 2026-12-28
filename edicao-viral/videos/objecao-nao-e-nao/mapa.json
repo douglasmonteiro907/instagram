@@ -1,0 +1,641 @@
+{
+ "fonte": "bruto.mov",
+ "palavras": "palavras.json",
+ "semente": 53,
+ "segmentos": [
+  [
+   122.42,
+   124.95
+  ],
+  [
+   125.76,
+   129.1
+  ],
+  [
+   129.98,
+   133.6
+  ],
+  [
+   134.26,
+   138.3
+  ],
+  [
+   138.7,
+   142.3
+  ],
+  [
+   145.0,
+   146.3
+  ],
+  [
+   146.78,
+   150.5
+  ],
+  [
+   150.92,
+   155.0
+  ],
+  [
+   155.14,
+   162.75
+  ],
+  [
+   176.2,
+   186.2
+  ]
+ ],
+ "titulo": {
+  "rotulo": "Para médicos",
+  "linhas": [
+   "Objeção não é",
+   "um “não”."
+  ],
+  "destaque": [
+   "“não”."
+  ],
+  "ate": 4.0
+ },
+ "enfase": [
+  124.46,
+  128.74,
+  132.3,
+  135.6,
+  141.94,
+  151.84,
+  161.7,
+  185.3
+ ],
+ "cards": [
+  {
+   "src": [
+    129.98,
+    133.6
+   ],
+   "linhas": [
+    "2",
+    "reações: o paciente",
+    "some ou diz",
+    "“tá caro”"
+   ],
+   "negrito": [
+    "some"
+   ]
+  }
+ ],
+ "overlays": [],
+ "legendas": [
+  {
+   "src": [
+    122.48,
+    123.28
+   ],
+   "texto": "A objeção",
+   "destaque": [
+    "objeção"
+   ]
+  },
+  {
+   "src": [
+    123.28,
+    123.98
+   ],
+   "texto": "é normal",
+   "destaque": []
+  },
+  {
+   "src": [
+    124.44,
+    124.9
+   ],
+   "texto": "é natural",
+   "destaque": [
+    "natural"
+   ]
+  },
+  {
+   "src": [
+    125.82,
+    126.82
+   ],
+   "texto": "A objeção nada",
+   "destaque": [
+    "objeção"
+   ]
+  },
+  {
+   "src": [
+    126.82,
+    127.14
+   ],
+   "texto": "mais",
+   "destaque": []
+  },
+  {
+   "src": [
+    127.14,
+    128.16
+   ],
+   "texto": "é a pessoa",
+   "destaque": []
+  },
+  {
+   "src": [
+    128.16,
+    128.74
+   ],
+   "texto": "quer mais",
+   "destaque": []
+  },
+  {
+   "src": [
+    128.74,
+    129.07999999999998
+   ],
+   "texto": "informação",
+   "destaque": [
+    "informação"
+   ]
+  },
+  {
+   "src": [
+    130.04,
+    130.52
+   ],
+   "texto": "Só que",
+   "destaque": []
+  },
+  {
+   "src": [
+    130.58,
+    130.64
+   ],
+   "texto": "ou",
+   "destaque": []
+  },
+  {
+   "src": [
+    130.64,
+    130.82
+   ],
+   "texto": "ela",
+   "destaque": []
+  },
+  {
+   "src": [
+    130.82,
+    131.82
+   ],
+   "texto": "para de responder",
+   "destaque": []
+  },
+  {
+   "src": [
+    131.82,
+    132.6
+   ],
+   "texto": "e some",
+   "destaque": [
+    "some"
+   ]
+  },
+  {
+   "src": [
+    132.86,
+    132.96
+   ],
+   "texto": "que",
+   "destaque": []
+  },
+  {
+   "src": [
+    132.96,
+    133.28
+   ],
+   "texto": "é o mais",
+   "destaque": []
+  },
+  {
+   "src": [
+    133.28,
+    133.57999999999998
+   ],
+   "texto": "comum",
+   "destaque": []
+  },
+  {
+   "src": [
+    134.32,
+    134.84
+   ],
+   "texto": "Ou ela fala",
+   "destaque": []
+  },
+  {
+   "src": [
+    134.84,
+    135.1
+   ],
+   "texto": "o quê?",
+   "destaque": []
+  },
+  {
+   "src": [
+    135.46,
+    136.16
+   ],
+   "texto": "Tá caro",
+   "destaque": [
+    "caro"
+   ]
+  },
+  {
+   "src": [
+    136.54,
+    136.94
+   ],
+   "texto": "não",
+   "destaque": []
+  },
+  {
+   "src": [
+    136.94,
+    137.34
+   ],
+   "texto": "é",
+   "destaque": []
+  },
+  {
+   "src": [
+    137.34,
+    137.42
+   ],
+   "texto": "o",
+   "destaque": []
+  },
+  {
+   "src": [
+    137.42,
+    138.28
+   ],
+   "texto": "que eu quero",
+   "destaque": []
+  },
+  {
+   "src": [
+    138.74,
+    139.5
+   ],
+   "texto": "Porque ela não",
+   "destaque": []
+  },
+  {
+   "src": [
+    139.5,
+    140.54
+   ],
+   "texto": "entendeu ainda",
+   "destaque": []
+  },
+  {
+   "src": [
+    140.54,
+    142.28
+   ],
+   "texto": "os diferenciais",
+   "destaque": [
+    "diferenciais"
+   ]
+  },
+  {
+   "src": [
+    145.06,
+    145.46
+   ],
+   "texto": "Vamos sair",
+   "destaque": []
+  },
+  {
+   "src": [
+    145.46,
+    145.76
+   ],
+   "texto": "da área",
+   "destaque": []
+  },
+  {
+   "src": [
+    145.76,
+    146.28
+   ],
+   "texto": "da medicina",
+   "destaque": [
+    "medicina"
+   ]
+  },
+  {
+   "src": [
+    146.84,
+    147.78
+   ],
+   "texto": "Quando você vai",
+   "destaque": []
+  },
+  {
+   "src": [
+    147.78,
+    148.9
+   ],
+   "texto": "comprar alguma",
+   "destaque": []
+  },
+  {
+   "src": [
+    148.9,
+    149.34
+   ],
+   "texto": "coisa",
+   "destaque": []
+  },
+  {
+   "src": [
+    149.46,
+    149.94
+   ],
+   "texto": "um celular",
+   "destaque": []
+  },
+  {
+   "src": [
+    150.12,
+    150.5
+   ],
+   "texto": "por exemplo",
+   "destaque": []
+  },
+  {
+   "src": [
+    150.98,
+    151.62
+   ],
+   "texto": "Você não faz",
+   "destaque": []
+  },
+  {
+   "src": [
+    151.62,
+    153.2
+   ],
+   "texto": "um contraste entre",
+   "destaque": [
+    "contraste"
+   ]
+  },
+  {
+   "src": [
+    153.2,
+    154.54
+   ],
+   "texto": "custo e benefício",
+   "destaque": [
+    "custo",
+    "benefício"
+   ]
+  },
+  {
+   "src": [
+    154.54,
+    154.98
+   ],
+   "texto": "desse celular",
+   "destaque": []
+  },
+  {
+   "src": [
+    155.18,
+    155.82
+   ],
+   "texto": "Por mais",
+   "destaque": []
+  },
+  {
+   "src": [
+    155.82,
+    156.18
+   ],
+   "texto": "que seja",
+   "destaque": []
+  },
+  {
+   "src": [
+    156.18,
+    156.96
+   ],
+   "texto": "uma Apple",
+   "destaque": []
+  },
+  {
+   "src": [
+    156.96,
+    157.38
+   ],
+   "texto": "da vida",
+   "destaque": []
+  },
+  {
+   "src": [
+    157.66,
+    157.86
+   ],
+   "texto": "por mais",
+   "destaque": []
+  },
+  {
+   "src": [
+    157.86,
+    158.04
+   ],
+   "texto": "que seja",
+   "destaque": []
+  },
+  {
+   "src": [
+    158.04,
+    158.52
+   ],
+   "texto": "um iPhone",
+   "destaque": [
+    "iPhone"
+   ]
+  },
+  {
+   "src": [
+    158.52,
+    159.5
+   ],
+   "texto": "da vida",
+   "destaque": []
+  },
+  {
+   "src": [
+    159.5,
+    160.22
+   ],
+   "texto": "você sempre vai",
+   "destaque": []
+  },
+  {
+   "src": [
+    160.22,
+    161.3
+   ],
+   "texto": "querer comparar",
+   "destaque": []
+  },
+  {
+   "src": [
+    161.3,
+    161.96
+   ],
+   "texto": "com o Samsung",
+   "destaque": [
+    "Samsung"
+   ]
+  },
+  {
+   "src": [
+    161.96,
+    162.36
+   ],
+   "texto": "e",
+   "destaque": []
+  },
+  {
+   "src": [
+    162.36,
+    162.73
+   ],
+   "texto": "com o outro",
+   "destaque": []
+  },
+  {
+   "src": [
+    176.24,
+    176.54
+   ],
+   "texto": "Então",
+   "destaque": []
+  },
+  {
+   "src": [
+    176.72,
+    177.48
+   ],
+   "texto": "a objeção",
+   "destaque": [
+    "objeção"
+   ]
+  },
+  {
+   "src": [
+    177.48,
+    178.22
+   ],
+   "texto": "é natural",
+   "destaque": [
+    "natural"
+   ]
+  },
+  {
+   "src": [
+    178.4,
+    179.24
+   ],
+   "texto": "seja em prestação",
+   "destaque": []
+  },
+  {
+   "src": [
+    179.24,
+    180.0
+   ],
+   "texto": "de serviço",
+   "destaque": []
+  },
+  {
+   "src": [
+    180.2,
+    181.0
+   ],
+   "texto": "consultorias",
+   "destaque": []
+  },
+  {
+   "src": [
+    181.0,
+    182.1
+   ],
+   "texto": "ou no varejo",
+   "destaque": []
+  },
+  {
+   "src": [
+    182.1,
+    183.24
+   ],
+   "texto": "A gente tem",
+   "destaque": []
+  },
+  {
+   "src": [
+    183.24,
+    183.48
+   ],
+   "texto": "que saber",
+   "destaque": []
+  },
+  {
+   "src": [
+    183.48,
+    183.74
+   ],
+   "texto": "o quê?",
+   "destaque": []
+  },
+  {
+   "src": [
+    183.92,
+    185.3
+   ],
+   "texto": "Como contorna essas",
+   "destaque": [
+    "contorna"
+   ]
+  },
+  {
+   "src": [
+    185.3,
+    185.88
+   ],
+   "texto": "objeções",
+   "destaque": [
+    "objeções"
+   ]
+  }
+ ],
+ "negrito": [
+  "objeção",
+  "natural",
+  "informação",
+  "some",
+  "caro",
+  "diferenciais",
+  "medicina",
+  "contraste",
+  "custo",
+  "benefício",
+  "iPhone",
+  "Samsung",
+  "contorna",
+  "objeções"
+ ]
+}
