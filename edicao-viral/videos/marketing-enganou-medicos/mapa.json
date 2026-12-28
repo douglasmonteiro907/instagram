@@ -1,0 +1,613 @@
+{
+ "fonte": "bruto.mov",
+ "palavras": "palavras.json",
+ "semente": 67,
+ "segmentos": [
+  [
+   0,
+   7.46
+  ],
+  [
+   7.72,
+   8.3
+  ],
+  [
+   8.62,
+   14.6
+  ],
+  [
+   14.8,
+   22.52
+  ],
+  [
+   37.58,
+   38.55
+  ],
+  [
+   41.2,
+   45.82
+  ],
+  [
+   66.46,
+   74.1
+  ],
+  [
+   76.44,
+   82.12
+  ],
+  [
+   115.76,
+   117.9
+  ],
+  [
+   121.32,
+   122.55
+  ]
+ ],
+ "titulo": {
+  "rotulo": "Para médicos",
+  "linhas": [
+   "O marketing digital",
+   "enganou os médicos."
+  ],
+  "destaque": [
+   "enganou"
+  ],
+  "ate": 4.0
+ },
+ "enfase": [
+  1.26,
+  7.88,
+  13.62,
+  16.76,
+  21.98,
+  45.08,
+  52.64,
+  81.78,
+  123.62
+ ],
+ "cards": [
+  {
+   "src": [
+    66.48,
+    74.1
+   ],
+   "linhas": [
+    "5 a 8",
+    "contatos para",
+    "fechar uma venda"
+   ],
+   "negrito": [
+    "fechar"
+   ]
+  }
+ ],
+ "overlays": [],
+ "legendas": [
+  {
+   "src": [
+    0.0,
+    1.26
+   ],
+   "texto": "O marketing digital",
+   "destaque": [
+    "marketing"
+   ]
+  },
+  {
+   "src": [
+    1.26,
+    2.7
+   ],
+   "texto": "enganou os médicos",
+   "destaque": [
+    "enganou"
+   ]
+  },
+  {
+   "src": [
+    2.7,
+    3.58
+   ],
+   "texto": "quando prometeu",
+   "destaque": []
+  },
+  {
+   "src": [
+    3.58,
+    5.08
+   ],
+   "texto": "que marketing vai",
+   "destaque": [
+    "marketing"
+   ]
+  },
+  {
+   "src": [
+    5.08,
+    6.22
+   ],
+   "texto": "resolver o problema",
+   "destaque": []
+  },
+  {
+   "src": [
+    6.22,
+    7.32
+   ],
+   "texto": "financeiro dele",
+   "destaque": [
+    "financeiro"
+   ]
+  },
+  {
+   "src": [
+    7.78,
+    8.08
+   ],
+   "texto": "Não vai",
+   "destaque": []
+  },
+  {
+   "src": [
+    8.68,
+    9.08
+   ],
+   "texto": "A primeira coisa",
+   "destaque": []
+  },
+  {
+   "src": [
+    9.08,
+    9.58
+   ],
+   "texto": "que você precisa",
+   "destaque": []
+  },
+  {
+   "src": [
+    9.58,
+    10.1
+   ],
+   "texto": "entender",
+   "destaque": []
+  },
+  {
+   "src": [
+    10.1,
+    11.22
+   ],
+   "texto": "é que marketing",
+   "destaque": [
+    "marketing"
+   ]
+  },
+  {
+   "src": [
+    11.22,
+    12.34
+   ],
+   "texto": "e comercial são",
+   "destaque": [
+    "comercial"
+   ]
+  },
+  {
+   "src": [
+    12.34,
+    12.94
+   ],
+   "texto": "duas coisas",
+   "destaque": []
+  },
+  {
+   "src": [
+    12.94,
+    13.62
+   ],
+   "texto": "completamente",
+   "destaque": []
+  },
+  {
+   "src": [
+    13.62,
+    13.98
+   ],
+   "texto": "diferentes",
+   "destaque": [
+    "diferentes"
+   ]
+  },
+  {
+   "src": [
+    14.86,
+    15.28
+   ],
+   "texto": "A função",
+   "destaque": []
+  },
+  {
+   "src": [
+    15.28,
+    15.94
+   ],
+   "texto": "do marketing",
+   "destaque": [
+    "marketing"
+   ]
+  },
+  {
+   "src": [
+    15.94,
+    16.76
+   ],
+   "texto": "é gerar",
+   "destaque": []
+  },
+  {
+   "src": [
+    16.76,
+    17.44
+   ],
+   "texto": "oportunidade",
+   "destaque": [
+    "oportunidade"
+   ]
+  },
+  {
+   "src": [
+    17.74,
+    18.9
+   ],
+   "texto": "gerar demanda",
+   "destaque": [
+    "demanda"
+   ]
+  },
+  {
+   "src": [
+    19.1,
+    19.12
+   ],
+   "texto": "E",
+   "destaque": []
+  },
+  {
+   "src": [
+    19.12,
+    19.66
+   ],
+   "texto": "o do comercial",
+   "destaque": [
+    "comercial"
+   ]
+  },
+  {
+   "src": [
+    19.66,
+    20.66
+   ],
+   "texto": "é gerar dinheiro",
+   "destaque": [
+    "dinheiro"
+   ]
+  },
+  {
+   "src": [
+    21.06,
+    21.98
+   ],
+   "texto": "é converter aquela",
+   "destaque": [
+    "converter"
+   ]
+  },
+  {
+   "src": [
+    21.98,
+    22.38
+   ],
+   "texto": "demanda",
+   "destaque": [
+    "demanda"
+   ]
+  },
+  {
+   "src": [
+    37.64,
+    38.24
+   ],
+   "texto": "O médico cria",
+   "destaque": []
+  },
+  {
+   "src": [
+    38.24,
+    38.58
+   ],
+   "texto": "conteúdo",
+   "destaque": []
+  },
+  {
+   "src": [
+    41.4,
+    41.8
+   ],
+   "texto": "pra caramba",
+   "destaque": []
+  },
+  {
+   "src": [
+    41.84,
+    42.62
+   ],
+   "texto": "investe em anúncios",
+   "destaque": []
+  },
+  {
+   "src": [
+    42.76,
+    43.26
+   ],
+   "texto": "e a secretária",
+   "destaque": []
+  },
+  {
+   "src": [
+    43.26,
+    43.52
+   ],
+   "texto": "diz",
+   "destaque": []
+  },
+  {
+   "src": [
+    43.52,
+    43.86
+   ],
+   "texto": "que o lead",
+   "destaque": []
+  },
+  {
+   "src": [
+    43.86,
+    44.34
+   ],
+   "texto": "está ruim",
+   "destaque": [
+    "ruim"
+   ]
+  },
+  {
+   "src": [
+    44.74,
+    44.94
+   ],
+   "texto": "que o lead",
+   "destaque": []
+  },
+  {
+   "src": [
+    44.94,
+    45.68
+   ],
+   "texto": "está desqualificado",
+   "destaque": [
+    "desqualificado"
+   ]
+  },
+  {
+   "src": [
+    66.52,
+    67.38
+   ],
+   "texto": "Tem estudos",
+   "destaque": []
+  },
+  {
+   "src": [
+    67.38,
+    67.96
+   ],
+   "texto": "que mostram",
+   "destaque": []
+  },
+  {
+   "src": [
+    67.96,
+    68.72
+   ],
+   "texto": "que para fechar",
+   "destaque": []
+  },
+  {
+   "src": [
+    68.72,
+    69.6
+   ],
+   "texto": "uma venda",
+   "destaque": []
+  },
+  {
+   "src": [
+    69.78,
+    70.4
+   ],
+   "texto": "o comercial precisa",
+   "destaque": [
+    "comercial"
+   ]
+  },
+  {
+   "src": [
+    70.4,
+    71.38
+   ],
+   "texto": "fazer de cinco",
+   "destaque": [
+    "cinco"
+   ]
+  },
+  {
+   "src": [
+    71.38,
+    73.12
+   ],
+   "texto": "a oito contatos",
+   "destaque": [
+    "oito"
+   ]
+  },
+  {
+   "src": [
+    73.12,
+    73.7
+   ],
+   "texto": "para fechar aquela",
+   "destaque": []
+  },
+  {
+   "src": [
+    73.7,
+    73.96
+   ],
+   "texto": "venda",
+   "destaque": []
+  },
+  {
+   "src": [
+    76.5,
+    77.16
+   ],
+   "texto": "às vezes demora",
+   "destaque": []
+  },
+  {
+   "src": [
+    77.16,
+    77.62
+   ],
+   "texto": "a responder",
+   "destaque": []
+  },
+  {
+   "src": [
+    77.72,
+    78.28
+   ],
+   "texto": "não faz follow-up",
+   "destaque": [
+    "follow-up"
+   ]
+  },
+  {
+   "src": [
+    78.28,
+    79.04
+   ],
+   "texto": " não tenta",
+   "destaque": []
+  },
+  {
+   "src": [
+    79.04,
+    79.84
+   ],
+   "texto": "contato em horários",
+   "destaque": []
+  },
+  {
+   "src": [
+    79.84,
+    80.94
+   ],
+   "texto": "diferentes e diz",
+   "destaque": [
+    "diferentes"
+   ]
+  },
+  {
+   "src": [
+    80.94,
+    81.62
+   ],
+   "texto": "que o lead",
+   "destaque": []
+  },
+  {
+   "src": [
+    81.62,
+    81.98
+   ],
+   "texto": "não presta",
+   "destaque": [
+    "presta"
+   ]
+  },
+  {
+   "src": [
+    115.82,
+    115.86
+   ],
+   "texto": "E",
+   "destaque": []
+  },
+  {
+   "src": [
+    115.86,
+    116.34
+   ],
+   "texto": "se você não",
+   "destaque": []
+  },
+  {
+   "src": [
+    116.34,
+    117.1
+   ],
+   "texto": "tiver uma estrutura",
+   "destaque": [
+    "estrutura"
+   ]
+  },
+  {
+   "src": [
+    117.1,
+    117.43
+   ],
+   "texto": "comercial",
+   "destaque": [
+    "comercial"
+   ]
+  },
+  {
+   "src": [
+    121.38,
+    122.10000000000001
+   ],
+   "texto": "vai queimar grana",
+   "destaque": [
+    "grana"
+   ]
+  }
+ ],
+ "negrito": [
+  "enganou",
+  "financeiro",
+  "marketing",
+  "comercial",
+  "diferentes",
+  "demanda",
+  "oportunidade",
+  "dinheiro",
+  "converter",
+  "ruim",
+  "desqualificado",
+  "cinco",
+  "oito",
+  "follow-up",
+  "presta",
+  "estrutura",
+  "grana"
+ ]
+}
