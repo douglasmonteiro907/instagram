@@ -1,0 +1,751 @@
+{
+ "fonte": "bruto.mov",
+ "palavras": "palavras.json",
+ "semente": 113,
+ "segmentos": [
+  [
+   5.86,
+   9.12
+  ],
+  [
+   10.78,
+   11.44
+  ],
+  [
+   11.84,
+   14.38
+  ],
+  [
+   17.24,
+   26.62
+  ],
+  [
+   37.28,
+   40.46
+  ],
+  [
+   46.08,
+   50.84
+  ],
+  [
+   91.82,
+   96.02
+  ],
+  [
+   100.88,
+   103.82
+  ],
+  [
+   104.32,
+   110.54
+  ],
+  [
+   110.8,
+   117.34
+  ]
+ ],
+ "titulo": {
+  "rotulo": "Para médicos",
+  "linhas": [
+   "O procedimento barato",
+   "que vende os caros."
+  ],
+  "destaque": [
+   "vende"
+  ],
+  "ate": 4.0
+ },
+ "enfase": [
+  6.66,
+  8.52,
+  20.74,
+  26.1,
+  39.5,
+  50.26,
+  95.5,
+  103.26,
+  105.38,
+  116.76
+ ],
+ "cards": [
+  {
+   "src": [
+    37.3,
+    40.4
+   ],
+   "linhas": [
+    "15 min",
+    "para apresentar",
+    "os outros",
+    "procedimentos"
+   ],
+   "negrito": [
+    "procedimentos"
+   ]
+  }
+ ],
+ "overlays": [],
+ "legendas": [
+  {
+   "src": [
+    5.9,
+    6.5
+   ],
+   "texto": "pode ser",
+   "destaque": []
+  },
+  {
+   "src": [
+    6.5,
+    7.24
+   ],
+   "texto": "um chamariz",
+   "destaque": [
+    "chamariz"
+   ]
+  },
+  {
+   "src": [
+    7.24,
+    7.54
+   ],
+   "texto": "a porta",
+   "destaque": []
+  },
+  {
+   "src": [
+    7.54,
+    8.02
+   ],
+   "texto": "de entrada",
+   "destaque": [
+    "entrada"
+   ]
+  },
+  {
+   "src": [
+    8.02,
+    8.52
+   ],
+   "texto": "de novos",
+   "destaque": []
+  },
+  {
+   "src": [
+    8.52,
+    8.98
+   ],
+   "texto": "procedimentos",
+   "destaque": [
+    "procedimentos"
+   ]
+  },
+  {
+   "src": [
+    10.84,
+    11.3
+   ],
+   "texto": "Por exemplo",
+   "destaque": []
+  },
+  {
+   "src": [
+    11.9,
+    13.14
+   ],
+   "texto": "e mês passado",
+   "destaque": []
+  },
+  {
+   "src": [
+    13.14,
+    13.58
+   ],
+   "texto": "eu fui",
+   "destaque": []
+  },
+  {
+   "src": [
+    13.58,
+    14.24
+   ],
+   "texto": "pra Cabo Frio",
+   "destaque": []
+  },
+  {
+   "src": [
+    17.3,
+    17.8
+   ],
+   "texto": "E lá",
+   "destaque": []
+  },
+  {
+   "src": [
+    18.16,
+    18.54
+   ],
+   "texto": "a minha esposa",
+   "destaque": []
+  },
+  {
+   "src": [
+    18.54,
+    18.84
+   ],
+   "texto": "falou assim",
+   "destaque": []
+  },
+  {
+   "src": [
+    19.02,
+    19.5
+   ],
+   "texto": " vai ter",
+   "destaque": []
+  },
+  {
+   "src": [
+    19.5,
+    20.02
+   ],
+   "texto": "uma oportunidade",
+   "destaque": []
+  },
+  {
+   "src": [
+    20.02,
+    20.34
+   ],
+   "texto": "de fazer",
+   "destaque": []
+  },
+  {
+   "src": [
+    20.34,
+    21.08
+   ],
+   "texto": "um laser day",
+   "destaque": [
+    "laser",
+    "day"
+   ]
+  },
+  {
+   "src": [
+    21.08,
+    21.3
+   ],
+   "texto": "aqui",
+   "destaque": []
+  },
+  {
+   "src": [
+    21.3,
+    21.66
+   ],
+   "texto": "e eu tava",
+   "destaque": []
+  },
+  {
+   "src": [
+    21.66,
+    22.12
+   ],
+   "texto": "muito afim",
+   "destaque": []
+  },
+  {
+   "src": [
+    22.12,
+    22.54
+   ],
+   "texto": "de fazer",
+   "destaque": []
+  },
+  {
+   "src": [
+    22.72,
+    23.04
+   ],
+   "texto": "E tá muito",
+   "destaque": []
+  },
+  {
+   "src": [
+    23.04,
+    23.5
+   ],
+   "texto": "barato",
+   "destaque": [
+    "barato"
+   ]
+  },
+  {
+   "src": [
+    23.68,
+    23.76
+   ],
+   "texto": "Eu falei",
+   "destaque": []
+  },
+  {
+   "src": [
+    23.82,
+    24.16
+   ],
+   "texto": "tá quanto?",
+   "destaque": []
+  },
+  {
+   "src": [
+    24.32,
+    25.12
+   ],
+   "texto": "Lá 150 reais?",
+   "destaque": []
+  },
+  {
+   "src": [
+    25.2,
+    25.28
+   ],
+   "texto": "Eu falei",
+   "destaque": []
+  },
+  {
+   "src": [
+    25.34,
+    25.98
+   ],
+   "texto": " tá",
+   "destaque": []
+  },
+  {
+   "src": [
+    25.98,
+    26.48
+   ],
+   "texto": "de graça",
+   "destaque": [
+    "graça"
+   ]
+  },
+  {
+   "src": [
+    37.34,
+    37.7
+   ],
+   "texto": "Só",
+   "destaque": []
+  },
+  {
+   "src": [
+    37.7,
+    37.86
+   ],
+   "texto": "que",
+   "destaque": []
+  },
+  {
+   "src": [
+    37.86,
+    37.98
+   ],
+   "texto": "o",
+   "destaque": []
+  },
+  {
+   "src": [
+    37.98,
+    38.44
+   ],
+   "texto": "que que acontece",
+   "destaque": []
+  },
+  {
+   "src": [
+    38.44,
+    39.5
+   ],
+   "texto": "lá é 15",
+   "destaque": [
+    "15"
+   ]
+  },
+  {
+   "src": [
+    39.5,
+    39.96
+   ],
+   "texto": "minutos",
+   "destaque": [
+    "minutos"
+   ]
+  },
+  {
+   "src": [
+    39.96,
+    40.32
+   ],
+   "texto": "praticamente",
+   "destaque": []
+  },
+  {
+   "src": [
+    46.14,
+    46.96
+   ],
+   "texto": "Em 15 minutos",
+   "destaque": [
+    "15",
+    "minutos"
+   ]
+  },
+  {
+   "src": [
+    46.96,
+    48.08
+   ],
+   "texto": "ela tá conversando",
+   "destaque": []
+  },
+  {
+   "src": [
+    48.08,
+    48.9
+   ],
+   "texto": "contigo falando",
+   "destaque": []
+  },
+  {
+   "src": [
+    48.9,
+    49.38
+   ],
+   "texto": "sobre os outros",
+   "destaque": []
+  },
+  {
+   "src": [
+    49.38,
+    49.8
+   ],
+   "texto": "procedimentos",
+   "destaque": [
+    "procedimentos"
+   ]
+  },
+  {
+   "src": [
+    49.8,
+    50.16
+   ],
+   "texto": "que tem",
+   "destaque": []
+  },
+  {
+   "src": [
+    50.16,
+    50.7
+   ],
+   "texto": "na clínica",
+   "destaque": [
+    "clínica"
+   ]
+  },
+  {
+   "src": [
+    91.86,
+    92.38
+   ],
+   "texto": "são pessoas",
+   "destaque": []
+  },
+  {
+   "src": [
+    92.38,
+    93.3
+   ],
+   "texto": "que estão passando",
+   "destaque": []
+  },
+  {
+   "src": [
+    93.3,
+    93.98
+   ],
+   "texto": "a me conhecer",
+   "destaque": [
+    "conhecer"
+   ]
+  },
+  {
+   "src": [
+    93.98,
+    94.7
+   ],
+   "texto": "e conhecer outros",
+   "destaque": [
+    "conhecer"
+   ]
+  },
+  {
+   "src": [
+    94.7,
+    95.04
+   ],
+   "texto": "produtos",
+   "destaque": []
+  },
+  {
+   "src": [
+    95.04,
+    95.36
+   ],
+   "texto": "que eu tenho",
+   "destaque": []
+  },
+  {
+   "src": [
+    95.36,
+    95.88000000000001
+   ],
+   "texto": "na clínica",
+   "destaque": [
+    "clínica"
+   ]
+  },
+  {
+   "src": [
+    100.92,
+    101.54
+   ],
+   "texto": "não tô ganhando",
+   "destaque": []
+  },
+  {
+   "src": [
+    101.54,
+    102.72
+   ],
+   "texto": "dinheiro naquele",
+   "destaque": []
+  },
+  {
+   "src": [
+    102.72,
+    103.26
+   ],
+   "texto": "procedimento",
+   "destaque": []
+  },
+  {
+   "src": [
+    103.26,
+    103.68
+   ],
+   "texto": "específico",
+   "destaque": []
+  },
+  {
+   "src": [
+    104.38,
+    105.04
+   ],
+   "texto": "Eu tô pensando",
+   "destaque": []
+  },
+  {
+   "src": [
+    105.04,
+    105.92
+   ],
+   "texto": "no meu LTV",
+   "destaque": [
+    "LTV"
+   ]
+  },
+  {
+   "src": [
+    106.28,
+    106.88
+   ],
+   "texto": "aquela pessoa",
+   "destaque": []
+  },
+  {
+   "src": [
+    106.98,
+    107.46
+   ],
+   "texto": "vou voltar depois",
+   "destaque": []
+  },
+  {
+   "src": [
+    107.46,
+    107.84
+   ],
+   "texto": "vou fazer",
+   "destaque": []
+  },
+  {
+   "src": [
+    107.84,
+    108.64
+   ],
+   "texto": "um botox comigo",
+   "destaque": [
+    "botox"
+   ]
+  },
+  {
+   "src": [
+    108.76,
+    109.08
+   ],
+   "texto": "que ela sabe",
+   "destaque": []
+  },
+  {
+   "src": [
+    109.08,
+    109.68
+   ],
+   "texto": "que eu faço",
+   "destaque": []
+  },
+  {
+   "src": [
+    109.68,
+    110.4
+   ],
+   "texto": "botox agora",
+   "destaque": [
+    "botox"
+   ]
+  },
+  {
+   "src": [
+    110.86,
+    111.2
+   ],
+   "texto": "ela vai voltar",
+   "destaque": []
+  },
+  {
+   "src": [
+    111.2,
+    111.56
+   ],
+   "texto": "para fazer",
+   "destaque": []
+  },
+  {
+   "src": [
+    111.56,
+    112.12
+   ],
+   "texto": "um peeling",
+   "destaque": [
+    "peeling"
+   ]
+  },
+  {
+   "src": [
+    112.12,
+    112.78
+   ],
+   "texto": "porque sabe",
+   "destaque": []
+  },
+  {
+   "src": [
+    112.78,
+    113.18
+   ],
+   "texto": "que eu faço",
+   "destaque": []
+  },
+  {
+   "src": [
+    113.18,
+    113.52
+   ],
+   "texto": "peeling",
+   "destaque": [
+    "peeling"
+   ]
+  },
+  {
+   "src": [
+    113.62,
+    113.8
+   ],
+   "texto": "como",
+   "destaque": []
+  },
+  {
+   "src": [
+    113.8,
+    114.48
+   ],
+   "texto": "que ela sabe",
+   "destaque": []
+  },
+  {
+   "src": [
+    114.56,
+    115.32
+   ],
+   "texto": "porque ela teve",
+   "destaque": []
+  },
+  {
+   "src": [
+    115.32,
+    116.04
+   ],
+   "texto": "a experiência",
+   "destaque": [
+    "experiência"
+   ]
+  },
+  {
+   "src": [
+    116.04,
+    116.58
+   ],
+   "texto": "de entrar",
+   "destaque": []
+  },
+  {
+   "src": [
+    116.58,
+    117.2
+   ],
+   "texto": "na clínica",
+   "destaque": [
+    "clínica"
+   ]
+  }
+ ],
+ "negrito": [
+  "chamariz",
+  "entrada",
+  "procedimentos",
+  "laser",
+  "day",
+  "barato",
+  "graça",
+  "15",
+  "minutos",
+  "conhecer",
+  "LTV",
+  "botox",
+  "peeling",
+  "experiência",
+  "clínica"
+ ]
+}
