@@ -1,0 +1,589 @@
+{
+ "fonte": "bruto.mov",
+ "palavras": "palavras.json",
+ "semente": 43,
+ "segmentos": [
+  [
+   0,
+   2.44
+  ],
+  [
+   3.48,
+   5.0200000000000005
+  ],
+  [
+   5.26,
+   11.239999999999998
+  ],
+  [
+   32.66,
+   36.8
+  ],
+  [
+   36.86,
+   38.42
+  ],
+  [
+   38.66,
+   44.56
+  ],
+  [
+   44.78,
+   49.88
+  ],
+  [
+   50.36,
+   57.4
+  ],
+  [
+   57.66,
+   60.76
+  ],
+  [
+   61.18,
+   63.04
+  ],
+  [
+   63.16,
+   65.9
+  ],
+  [
+   66.14,
+   68.24000000000001
+  ],
+  [
+   69.22,
+   71.04
+  ]
+ ],
+ "titulo": {
+  "rotulo": "Para médicos",
+  "linhas": [
+   "“Tá caro.”",
+   "“Vou pensar.”"
+  ],
+  "destaque": [
+   "“Vou",
+   "pensar.”"
+  ],
+  "ate": 4.0
+ },
+ "enfase": [
+  9.68,
+  10.68,
+  39.7,
+  46.4,
+  58.12,
+  60.26,
+  70.48
+ ],
+ "cards": [
+  {
+   "src": [
+    44.84,
+    49.4
+   ],
+   "linhas": [
+    "1ª",
+    "parte: a consulta é",
+    "só o pontapé inicial",
+    "do processo"
+   ],
+   "negrito": [
+    "pontapé"
+   ]
+  }
+ ],
+ "overlays": [],
+ "legendas": [
+  {
+   "src": [
+    0.0,
+    1.14
+   ],
+   "texto": "Estava conversando",
+   "destaque": []
+  },
+  {
+   "src": [
+    1.14,
+    1.94
+   ],
+   "texto": "com um colega",
+   "destaque": []
+  },
+  {
+   "src": [
+    1.94,
+    2.26
+   ],
+   "texto": "médico",
+   "destaque": []
+  },
+  {
+   "src": [
+    3.54,
+    3.78
+   ],
+   "texto": "Douglas",
+   "destaque": []
+  },
+  {
+   "src": [
+    3.88,
+    4.16
+   ],
+   "texto": "pelo amor",
+   "destaque": []
+  },
+  {
+   "src": [
+    4.16,
+    4.48
+   ],
+   "texto": "de Deus",
+   "destaque": []
+  },
+  {
+   "src": [
+    4.54,
+    4.84
+   ],
+   "texto": "meu irmão",
+   "destaque": []
+  },
+  {
+   "src": [
+    5.32,
+    5.62
+   ],
+   "texto": "Eu já não",
+   "destaque": []
+  },
+  {
+   "src": [
+    5.62,
+    6.4
+   ],
+   "texto": "aguento mais",
+   "destaque": []
+  },
+  {
+   "src": [
+    6.4,
+    8.0
+   ],
+   "texto": "o paciente sempre",
+   "destaque": []
+  },
+  {
+   "src": [
+    8.0,
+    9.68
+   ],
+   "texto": "falar que tá",
+   "destaque": []
+  },
+  {
+   "src": [
+    9.68,
+    10.2
+   ],
+   "texto": "caro",
+   "destaque": [
+    "caro"
+   ]
+  },
+  {
+   "src": [
+    10.2,
+    10.68
+   ],
+   "texto": "ou que vai",
+   "destaque": []
+  },
+  {
+   "src": [
+    10.68,
+    11.06
+   ],
+   "texto": "pensar",
+   "destaque": [
+    "pensar"
+   ]
+  },
+  {
+   "src": [
+    32.72,
+    33.24
+   ],
+   "texto": "Você vai dar",
+   "destaque": []
+  },
+  {
+   "src": [
+    33.24,
+    33.64
+   ],
+   "texto": "quase",
+   "destaque": []
+  },
+  {
+   "src": [
+    33.64,
+    34.34
+   ],
+   "texto": "que uma aula",
+   "destaque": [
+    "aula"
+   ]
+  },
+  {
+   "src": [
+    34.34,
+    34.6
+   ],
+   "texto": "para",
+   "destaque": []
+  },
+  {
+   "src": [
+    34.6,
+    36.28
+   ],
+   "texto": "ele do problema",
+   "destaque": []
+  },
+  {
+   "src": [
+    36.28,
+    36.62
+   ],
+   "texto": "dele",
+   "destaque": []
+  },
+  {
+   "src": [
+    36.92,
+    37.6
+   ],
+   "texto": "Só que qual",
+   "destaque": []
+  },
+  {
+   "src": [
+    37.6,
+    38.24
+   ],
+   "texto": "é o problema?",
+   "destaque": []
+  },
+  {
+   "src": [
+    38.72,
+    39.46
+   ],
+   "texto": "O excesso",
+   "destaque": []
+  },
+  {
+   "src": [
+    39.46,
+    40.18
+   ],
+   "texto": "de informação",
+   "destaque": [
+    "informação"
+   ]
+  },
+  {
+   "src": [
+    40.44,
+    41.16
+   ],
+   "texto": "porque você quer",
+   "destaque": []
+  },
+  {
+   "src": [
+    41.16,
+    42.64
+   ],
+   "texto": "tratar a consulta",
+   "destaque": []
+  },
+  {
+   "src": [
+    42.64,
+    44.38
+   ],
+   "texto": "como o todo",
+   "destaque": []
+  },
+  {
+   "src": [
+    44.84,
+    45.44
+   ],
+   "texto": "E a consulta",
+   "destaque": []
+  },
+  {
+   "src": [
+    45.44,
+    45.64
+   ],
+   "texto": "é só",
+   "destaque": []
+  },
+  {
+   "src": [
+    45.64,
+    46.82
+   ],
+   "texto": "o pontapé inicial",
+   "destaque": [
+    "pontapé"
+   ]
+  },
+  {
+   "src": [
+    47.08,
+    47.36
+   ],
+   "texto": "É só",
+   "destaque": []
+  },
+  {
+   "src": [
+    47.36,
+    48.38
+   ],
+   "texto": "a primeira parte",
+   "destaque": []
+  },
+  {
+   "src": [
+    48.38,
+    49.08
+   ],
+   "texto": "de todo",
+   "destaque": []
+  },
+  {
+   "src": [
+    49.08,
+    49.7
+   ],
+   "texto": "um processo",
+   "destaque": [
+    "processo"
+   ]
+  },
+  {
+   "src": [
+    50.42,
+    52.32
+   ],
+   "texto": "E tem técnicas",
+   "destaque": [
+    "técnicas"
+   ]
+  },
+  {
+   "src": [
+    52.32,
+    53.62
+   ],
+   "texto": "para você conseguir",
+   "destaque": []
+  },
+  {
+   "src": [
+    53.62,
+    55.02
+   ],
+   "texto": "conduzir o paciente",
+   "destaque": []
+  },
+  {
+   "src": [
+    55.02,
+    56.16
+   ],
+   "texto": "até o sim",
+   "destaque": [
+    "sim"
+   ]
+  },
+  {
+   "src": [
+    56.16,
+    57.22
+   ],
+   "texto": "Gerando valor",
+   "destaque": [
+    "valor"
+   ]
+  },
+  {
+   "src": [
+    57.72,
+    58.78
+   ],
+   "texto": "quebrando objeções",
+   "destaque": [
+    "objeções"
+   ]
+  },
+  {
+   "src": [
+    58.78,
+    60.1
+   ],
+   "texto": "antes de informar",
+   "destaque": []
+  },
+  {
+   "src": [
+    60.1,
+    60.58
+   ],
+   "texto": "o preço",
+   "destaque": [
+    "preço"
+   ]
+  },
+  {
+   "src": [
+    61.24,
+    61.74
+   ],
+   "texto": "Então tudo isso",
+   "destaque": []
+  },
+  {
+   "src": [
+    61.74,
+    62.3
+   ],
+   "texto": "é técnica",
+   "destaque": []
+  },
+  {
+   "src": [
+    62.3,
+    62.86
+   ],
+   "texto": "de venda",
+   "destaque": [
+    "venda"
+   ]
+  },
+  {
+   "src": [
+    63.22,
+    63.44
+   ],
+   "texto": "E mesmo",
+   "destaque": []
+  },
+  {
+   "src": [
+    63.44,
+    64.1
+   ],
+   "texto": "que você fale",
+   "destaque": []
+  },
+  {
+   "src": [
+    64.14,
+    64.34
+   ],
+   "texto": "ah",
+   "destaque": []
+  },
+  {
+   "src": [
+    64.38,
+    65.04
+   ],
+   "texto": "eu não gosto",
+   "destaque": []
+  },
+  {
+   "src": [
+    65.04,
+    65.72
+   ],
+   "texto": "de vender",
+   "destaque": []
+  },
+  {
+   "src": [
+    66.2,
+    66.72
+   ],
+   "texto": "você gosta",
+   "destaque": []
+  },
+  {
+   "src": [
+    66.72,
+    67.18
+   ],
+   "texto": "de vender",
+   "destaque": []
+  },
+  {
+   "src": [
+    67.38,
+    68.06
+   ],
+   "texto": "Você vende",
+   "destaque": []
+  },
+  {
+   "src": [
+    69.28,
+    69.46
+   ],
+   "texto": "só",
+   "destaque": []
+  },
+  {
+   "src": [
+    69.46,
+    70.16
+   ],
+   "texto": "que você vende",
+   "destaque": []
+  },
+  {
+   "src": [
+    70.16,
+    70.86
+   ],
+   "texto": "do jeito errado",
+   "destaque": [
+    "errado"
+   ]
+  }
+ ],
+ "negrito": [
+  "caro",
+  "pensar",
+  "aula",
+  "informação",
+  "pontapé",
+  "processo",
+  "técnicas",
+  "valor",
+  "objeções",
+  "preço",
+  "venda",
+  "errado",
+  "sim"
+ ]
+}
