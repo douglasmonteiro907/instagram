@@ -1,0 +1,584 @@
+{
+ "fonte": "bruto.mov",
+ "palavras": "palavras.json",
+ "semente": 79,
+ "segmentos": [
+  [
+   0.07,
+   6.49
+  ],
+  [
+   6.85,
+   14.29
+  ],
+  [
+   14.41,
+   20.05
+  ],
+  [
+   49.39,
+   59.03
+  ],
+  [
+   68.99,
+   79.09
+  ],
+  [
+   79.61,
+   81.02
+  ],
+  [
+   88.09,
+   90.69
+  ]
+ ],
+ "titulo": {
+  "rotulo": "Bastidores",
+  "linhas": [
+   "Perto dos filhos,",
+   "mas ausente."
+  ],
+  "destaque": [
+   "ausente."
+  ],
+  "ate": 4.0
+ },
+ "enfase": [
+  0.57,
+  6.07,
+  15.93,
+  57.45,
+  73.37,
+  80.47,
+  89.31
+ ],
+ "cards": [],
+ "overlays": [],
+ "legendas": [
+  {
+   "src": [
+    0.13,
+    1.05
+   ],
+   "texto": "Eu errei bastante",
+   "destaque": [
+    "errei"
+   ]
+  },
+  {
+   "src": [
+    1.05,
+    1.75
+   ],
+   "texto": "com meus filhos",
+   "destaque": [
+    "filhos"
+   ]
+  },
+  {
+   "src": [
+    1.75,
+    2.47
+   ],
+   "texto": "e eu confesso",
+   "destaque": []
+  },
+  {
+   "src": [
+    2.47,
+    2.99
+   ],
+   "texto": "que erro até",
+   "destaque": []
+  },
+  {
+   "src": [
+    2.99,
+    3.23
+   ],
+   "texto": "hoje",
+   "destaque": []
+  },
+  {
+   "src": [
+    3.31,
+    3.39
+   ],
+   "texto": "tá?",
+   "destaque": []
+  },
+  {
+   "src": [
+    3.49,
+    3.77
+   ],
+   "texto": "Eu tento me",
+   "destaque": []
+  },
+  {
+   "src": [
+    3.77,
+    4.27
+   ],
+   "texto": "policiar",
+   "destaque": []
+  },
+  {
+   "src": [
+    4.33,
+    5.09
+   ],
+   "texto": "mas é muito",
+   "destaque": []
+  },
+  {
+   "src": [
+    5.09,
+    5.51
+   ],
+   "texto": "difícil",
+   "destaque": [
+    "difícil"
+   ]
+  },
+  {
+   "src": [
+    5.69,
+    6.35
+   ],
+   "texto": "muito difícil mesmo",
+   "destaque": [
+    "difícil"
+   ]
+  },
+  {
+   "src": [
+    6.91,
+    7.41
+   ],
+   "texto": "Às vezes",
+   "destaque": []
+  },
+  {
+   "src": [
+    7.75,
+    8.29
+   ],
+   "texto": "o Bernardo",
+   "destaque": []
+  },
+  {
+   "src": [
+    8.29,
+    8.67
+   ],
+   "texto": "e a Maite",
+   "destaque": []
+  },
+  {
+   "src": [
+    8.81,
+    9.25
+   ],
+   "texto": "eles vêm falar",
+   "destaque": []
+  },
+  {
+   "src": [
+    9.25,
+    9.71
+   ],
+   "texto": "comigo",
+   "destaque": []
+  },
+  {
+   "src": [
+    10.09,
+    10.59
+   ],
+   "texto": "mas eu ainda",
+   "destaque": []
+  },
+  {
+   "src": [
+    10.59,
+    11.21
+   ],
+   "texto": "não estou 100%",
+   "destaque": []
+  },
+  {
+   "src": [
+    11.21,
+    12.51
+   ],
+   "texto": " desligado",
+   "destaque": []
+  },
+  {
+   "src": [
+    12.51,
+    13.61
+   ],
+   "texto": "das minhas demandas",
+   "destaque": []
+  },
+  {
+   "src": [
+    13.61,
+    13.89
+   ],
+   "texto": "do dia",
+   "destaque": []
+  },
+  {
+   "src": [
+    13.89,
+    14.15
+   ],
+   "texto": "a dia",
+   "destaque": []
+  },
+  {
+   "src": [
+    14.47,
+    14.67
+   ],
+   "texto": "Parece",
+   "destaque": []
+  },
+  {
+   "src": [
+    14.67,
+    14.91
+   ],
+   "texto": "que eu estou",
+   "destaque": []
+  },
+  {
+   "src": [
+    14.91,
+    15.93
+   ],
+   "texto": "cheio de abas",
+   "destaque": [
+    "abas"
+   ]
+  },
+  {
+   "src": [
+    15.93,
+    16.59
+   ],
+   "texto": "abertas ainda",
+   "destaque": []
+  },
+  {
+   "src": [
+    16.73,
+    16.87
+   ],
+   "texto": "sabe?",
+   "destaque": []
+  },
+  {
+   "src": [
+    17.07,
+    17.59
+   ],
+   "texto": "Não consigo",
+   "destaque": []
+  },
+  {
+   "src": [
+    17.69,
+    18.19
+   ],
+   "texto": "de fato",
+   "destaque": []
+  },
+  {
+   "src": [
+    18.39,
+    19.15
+   ],
+   "texto": "prestar atenção",
+   "destaque": [
+    "atenção"
+   ]
+  },
+  {
+   "src": [
+    19.15,
+    19.53
+   ],
+   "texto": "no que eles",
+   "destaque": []
+  },
+  {
+   "src": [
+    19.53,
+    19.91
+   ],
+   "texto": "estão falando",
+   "destaque": []
+  },
+  {
+   "src": [
+    49.45,
+    49.89
+   ],
+   "texto": "porque no final",
+   "destaque": []
+  },
+  {
+   "src": [
+    49.89,
+    50.31
+   ],
+   "texto": "das contas",
+   "destaque": []
+  },
+  {
+   "src": [
+    50.31,
+    51.15
+   ],
+   "texto": "a gente vive",
+   "destaque": []
+  },
+  {
+   "src": [
+    51.15,
+    52.21
+   ],
+   "texto": "essa loucura porque",
+   "destaque": []
+  },
+  {
+   "src": [
+    52.21,
+    52.43
+   ],
+   "texto": "a gente quer",
+   "destaque": []
+  },
+  {
+   "src": [
+    52.43,
+    52.95
+   ],
+   "texto": "proporcionar",
+   "destaque": []
+  },
+  {
+   "src": [
+    52.95,
+    53.31
+   ],
+   "texto": "uma qualidade",
+   "destaque": []
+  },
+  {
+   "src": [
+    53.31,
+    53.97
+   ],
+   "texto": "de vida melhor",
+   "destaque": []
+  },
+  {
+   "src": [
+    53.97,
+    54.75
+   ],
+   "texto": "pra nossa família",
+   "destaque": [
+    "família"
+   ]
+  },
+  {
+   "src": [
+    54.75,
+    55.43
+   ],
+   "texto": "Mas quando",
+   "destaque": []
+  },
+  {
+   "src": [
+    55.43,
+    55.83
+   ],
+   "texto": "a gente tá",
+   "destaque": []
+  },
+  {
+   "src": [
+    55.83,
+    56.77
+   ],
+   "texto": "próximo deles",
+   "destaque": []
+  },
+  {
+   "src": [
+    57.05,
+    57.45
+   ],
+   "texto": "a gente tá",
+   "destaque": []
+  },
+  {
+   "src": [
+    57.45,
+    58.45
+   ],
+   "texto": "ausente ao mesmo",
+   "destaque": [
+    "ausente"
+   ]
+  },
+  {
+   "src": [
+    58.45,
+    58.89
+   ],
+   "texto": "tempo",
+   "destaque": []
+  },
+  {
+   "src": [
+    69.05,
+    71.11
+   ],
+   "texto": "porque pra eles",
+   "destaque": []
+  },
+  {
+   "src": [
+    71.11,
+    71.85
+   ],
+   "texto": "é muito mais",
+   "destaque": []
+  },
+  {
+   "src": [
+    71.85,
+    73.13
+   ],
+   "texto": "importante a gente",
+   "destaque": []
+  },
+  {
+   "src": [
+    73.13,
+    73.93
+   ],
+   "texto": "estar presente",
+   "destaque": [
+    "presente"
+   ]
+  },
+  {
+   "src": [
+    73.93,
+    75.09
+   ],
+   "texto": "brincar",
+   "destaque": [
+    "brincar"
+   ]
+  },
+  {
+   "src": [
+    75.43,
+    76.41
+   ],
+   "texto": "ser presente",
+   "destaque": [
+    "presente"
+   ]
+  },
+  {
+   "src": [
+    76.41,
+    77.87
+   ],
+   "texto": "do que proporcionar",
+   "destaque": []
+  },
+  {
+   "src": [
+    77.87,
+    78.95
+   ],
+   "texto": "festas",
+   "destaque": [
+    "festas"
+   ]
+  },
+  {
+   "src": [
+    79.67,
+    80.19
+   ],
+   "texto": "viagens",
+   "destaque": [
+    "viagens"
+   ]
+  },
+  {
+   "src": [
+    80.47,
+    80.88000000000001
+   ],
+   "texto": "presentes",
+   "destaque": [
+    "presentes"
+   ]
+  },
+  {
+   "src": [
+    88.15,
+    88.91
+   ],
+   "texto": "criar momentos",
+   "destaque": []
+  },
+  {
+   "src": [
+    89.13,
+    90.05
+   ],
+   "texto": "criar memórias",
+   "destaque": [
+    "memórias"
+   ]
+  },
+  {
+   "src": [
+    90.05,
+    90.55
+   ],
+   "texto": "principalmente",
+   "destaque": []
+  }
+ ],
+ "negrito": [
+  "errei",
+  "filhos",
+  "difícil",
+  "abas",
+  "atenção",
+  "família",
+  "ausente",
+  "presente",
+  "brincar",
+  "festas",
+  "viagens",
+  "presentes",
+  "memórias"
+ ]
+}
