@@ -1,0 +1,574 @@
+{
+ "fonte": "bruto.mov",
+ "palavras": "palavras.json",
+ "semente": 23,
+ "segmentos": [
+  [
+   1.66,
+   5.06
+  ],
+  [
+   102.86,
+   106.3
+  ],
+  [
+   107.38,
+   113.98
+  ],
+  [
+   114.4,
+   119.85
+  ],
+  [
+   120.26,
+   122.25
+  ],
+  [
+   123.28,
+   129.62
+  ],
+  [
+   130.08,
+   133.3
+  ],
+  [
+   133.78,
+   139.5
+  ],
+  [
+   139.84,
+   141.45
+  ],
+  [
+   142.85,
+   143.8
+  ]
+ ],
+ "titulo": {
+  "rotulo": "Para médicos",
+  "linhas": [
+   "O que o paciente",
+   "não quer pagar,",
+   "vira bônus."
+  ],
+  "destaque": [
+   "bônus."
+  ],
+  "ate": 4.0
+ },
+ "enfase": [
+  2.72,
+  4.7,
+  110.96,
+  112.86,
+  117.96,
+  125.7,
+  131.32,
+  143.46
+ ],
+ "cards": [
+  {
+   "src": [
+    123.3,
+    126.4
+   ],
+   "linhas": [
+    "1",
+    "mesmo entregável,",
+    "outra percepção",
+    "de valor"
+   ],
+   "negrito": [
+    "percepção"
+   ]
+  }
+ ],
+ "overlays": [],
+ "legendas": [
+  {
+   "src": [
+    1.72,
+    2.18
+   ],
+   "texto": "a venda",
+   "destaque": []
+  },
+  {
+   "src": [
+    2.34,
+    3.52
+   ],
+   "texto": "ela é emocional",
+   "destaque": [
+    "emocional"
+   ]
+  },
+  {
+   "src": [
+    3.72,
+    4.38
+   ],
+   "texto": "a gente justifica",
+   "destaque": []
+  },
+  {
+   "src": [
+    4.38,
+    5.04
+   ],
+   "texto": "com a razão",
+   "destaque": [
+    "razão"
+   ]
+  },
+  {
+   "src": [
+    102.92,
+    103.1
+   ],
+   "texto": "tudo",
+   "destaque": []
+  },
+  {
+   "src": [
+    103.1,
+    103.88
+   ],
+   "texto": "que a pessoa",
+   "destaque": []
+  },
+  {
+   "src": [
+    103.88,
+    104.52
+   ],
+   "texto": "vê",
+   "destaque": []
+  },
+  {
+   "src": [
+    104.74,
+    105.22
+   ],
+   "texto": "que eu não",
+   "destaque": []
+  },
+  {
+   "src": [
+    105.22,
+    106.28
+   ],
+   "texto": "quero isso aqui",
+   "destaque": []
+  },
+  {
+   "src": [
+    107.44,
+    108.36
+   ],
+   "texto": "e abra",
+   "destaque": []
+  },
+  {
+   "src": [
+    108.36,
+    108.98
+   ],
+   "texto": "a margem",
+   "destaque": []
+  },
+  {
+   "src": [
+    108.98,
+    109.92
+   ],
+   "texto": "para ela negociar",
+   "destaque": []
+  },
+  {
+   "src": [
+    110.1,
+    110.96
+   ],
+   "texto": "você coloca como",
+   "destaque": []
+  },
+  {
+   "src": [
+    110.96,
+    111.52
+   ],
+   "texto": "bônus",
+   "destaque": [
+    "bônus"
+   ]
+  },
+  {
+   "src": [
+    111.7,
+    112.76
+   ],
+   "texto": "porque muda",
+   "destaque": []
+  },
+  {
+   "src": [
+    112.76,
+    113.28
+   ],
+   "texto": "a percepção",
+   "destaque": [
+    "percepção"
+   ]
+  },
+  {
+   "src": [
+    113.28,
+    113.96
+   ],
+   "texto": "de valor dela",
+   "destaque": [
+    "valor"
+   ]
+  },
+  {
+   "src": [
+    114.46,
+    114.8
+   ],
+   "texto": "Ao invés",
+   "destaque": []
+  },
+  {
+   "src": [
+    114.8,
+    115.28
+   ],
+   "texto": "de ela ver",
+   "destaque": []
+  },
+  {
+   "src": [
+    115.28,
+    115.82
+   ],
+   "texto": "que está pagando",
+   "destaque": []
+  },
+  {
+   "src": [
+    115.82,
+    116.1
+   ],
+   "texto": "por algo",
+   "destaque": []
+  },
+  {
+   "src": [
+    116.1,
+    116.48
+   ],
+   "texto": "que ela não",
+   "destaque": []
+  },
+  {
+   "src": [
+    116.48,
+    116.76
+   ],
+   "texto": "quer",
+   "destaque": []
+  },
+  {
+   "src": [
+    117.18,
+    117.34
+   ],
+   "texto": "não",
+   "destaque": []
+  },
+  {
+   "src": [
+    117.7,
+    118.42
+   ],
+   "texto": "ela vai receber",
+   "destaque": [
+    "receber"
+   ]
+  },
+  {
+   "src": [
+    118.42,
+    119.78
+   ],
+   "texto": "algo a mais",
+   "destaque": [
+    "mais"
+   ]
+  },
+  {
+   "src": [
+    120.32,
+    121.38
+   ],
+   "texto": "por apenas aquilo",
+   "destaque": []
+  },
+  {
+   "src": [
+    121.38,
+    121.68
+   ],
+   "texto": "que ela está",
+   "destaque": []
+  },
+  {
+   "src": [
+    121.68,
+    122.22
+   ],
+   "texto": "pagando ali",
+   "destaque": []
+  },
+  {
+   "src": [
+    123.32,
+    123.78
+   ],
+   "texto": "Já muda",
+   "destaque": []
+  },
+  {
+   "src": [
+    123.78,
+    124.36
+   ],
+   "texto": "completamente",
+   "destaque": []
+  },
+  {
+   "src": [
+    124.36,
+    125.3
+   ],
+   "texto": "a percepção",
+   "destaque": [
+    "percepção"
+   ]
+  },
+  {
+   "src": [
+    125.4,
+    125.7
+   ],
+   "texto": "é o mesmo",
+   "destaque": []
+  },
+  {
+   "src": [
+    125.7,
+    126.36
+   ],
+   "texto": "entregável",
+   "destaque": [
+    "entregável"
+   ]
+  },
+  {
+   "src": [
+    126.4,
+    126.92
+   ],
+   "texto": "mas a forma",
+   "destaque": []
+  },
+  {
+   "src": [
+    126.92,
+    128.22
+   ],
+   "texto": "como você oferece",
+   "destaque": [
+    "oferece"
+   ]
+  },
+  {
+   "src": [
+    128.22,
+    129.6
+   ],
+   "texto": "muda completamente",
+   "destaque": []
+  },
+  {
+   "src": [
+    130.14,
+    130.42
+   ],
+   "texto": "e tem",
+   "destaque": []
+  },
+  {
+   "src": [
+    130.42,
+    130.98
+   ],
+   "texto": "a forma até",
+   "destaque": []
+  },
+  {
+   "src": [
+    130.98,
+    132.08
+   ],
+   "texto": "de você precificar",
+   "destaque": [
+    "precificar"
+   ]
+  },
+  {
+   "src": [
+    132.08,
+    133.26
+   ],
+   "texto": "as suas ofertas",
+   "destaque": []
+  },
+  {
+   "src": [
+    133.84,
+    134.5
+   ],
+   "texto": "para",
+   "destaque": []
+  },
+  {
+   "src": [
+    134.5,
+    135.38
+   ],
+   "texto": "que a sempre",
+   "destaque": []
+  },
+  {
+   "src": [
+    135.38,
+    136.14
+   ],
+   "texto": "a mais cara",
+   "destaque": [
+    "mais",
+    "cara"
+   ]
+  },
+  {
+   "src": [
+    136.14,
+    137.06
+   ],
+   "texto": "pareça ser",
+   "destaque": []
+  },
+  {
+   "src": [
+    137.06,
+    137.62
+   ],
+   "texto": "a melhor oferta",
+   "destaque": []
+  },
+  {
+   "src": [
+    137.62,
+    138.06
+   ],
+   "texto": "do mundo",
+   "destaque": []
+  },
+  {
+   "src": [
+    138.44,
+    139.16
+   ],
+   "texto": "que ela está",
+   "destaque": []
+  },
+  {
+   "src": [
+    139.16,
+    139.58
+   ],
+   "texto": "perdendo uma",
+   "destaque": []
+  },
+  {
+   "src": [
+    139.78,
+    140.36
+   ],
+   "texto": "oportunidade",
+   "destaque": []
+  },
+  {
+   "src": [
+    140.36,
+    140.66
+   ],
+   "texto": "se ela não",
+   "destaque": []
+  },
+  {
+   "src": [
+    140.66,
+    141.16
+   ],
+   "texto": "fechar a mais",
+   "destaque": [
+    "mais"
+   ]
+  },
+  {
+   "src": [
+    141.16,
+    141.4
+   ],
+   "texto": "cara",
+   "destaque": [
+    "cara"
+   ]
+  },
+  {
+   "src": [
+    142.9,
+    143.3
+   ],
+   "texto": "Isso tudo",
+   "destaque": []
+  },
+  {
+   "src": [
+    143.3,
+    143.76
+   ],
+   "texto": "é técnica",
+   "destaque": [
+    "técnica"
+   ]
+  }
+ ],
+ "negrito": [
+  "emocional",
+  "razão",
+  "bônus",
+  "percepção",
+  "valor",
+  "receber",
+  "mais",
+  "entregável",
+  "oferece",
+  "precificar",
+  "cara",
+  "técnica"
+ ]
+}
