@@ -1,0 +1,584 @@
+{
+ "fonte": "bruto.mov",
+ "palavras": "palavras.json",
+ "semente": 151,
+ "segmentos": [
+  [
+   0,
+   7.34
+  ],
+  [
+   7.6,
+   9.04
+  ],
+  [
+   9.42,
+   17.44
+  ],
+  [
+   17.78,
+   18.5
+  ],
+  [
+   18.74,
+   21.6
+  ],
+  [
+   21.86,
+   30.36
+  ],
+  [
+   30.6,
+   35.08
+  ],
+  [
+   35.5,
+   41.1
+  ]
+ ],
+ "titulo": {
+  "rotulo": "Para médicos",
+  "linhas": [
+   "Por que o paciente",
+   "não volta?"
+  ],
+  "destaque": [
+   "não",
+   "volta?"
+  ],
+  "ate": 4.0
+ },
+ "enfase": [
+  6.3,
+  10.94,
+  16.86,
+  27.26,
+  31.98,
+  40.76
+ ],
+ "cards": [],
+ "overlays": [],
+ "legendas": [
+  {
+   "src": [
+    0.0,
+    0.94
+   ],
+   "texto": "Você investe",
+   "destaque": []
+  },
+  {
+   "src": [
+    0.94,
+    1.42
+   ],
+   "texto": "em anúncios",
+   "destaque": []
+  },
+  {
+   "src": [
+    1.5,
+    1.96
+   ],
+   "texto": "já contratou",
+   "destaque": []
+  },
+  {
+   "src": [
+    1.96,
+    2.24
+   ],
+   "texto": "a agência",
+   "destaque": []
+  },
+  {
+   "src": [
+    2.24,
+    2.84
+   ],
+   "texto": "para fazer seus",
+   "destaque": []
+  },
+  {
+   "src": [
+    2.84,
+    3.44
+   ],
+   "texto": "posts no Instagram",
+   "destaque": []
+  },
+  {
+   "src": [
+    3.8,
+    4.02
+   ],
+   "texto": "já fez",
+   "destaque": []
+  },
+  {
+   "src": [
+    4.02,
+    4.44
+   ],
+   "texto": "um monte",
+   "destaque": []
+  },
+  {
+   "src": [
+    4.44,
+    5.06
+   ],
+   "texto": "de mentoria",
+   "destaque": []
+  },
+  {
+   "src": [
+    5.06,
+    5.86
+   ],
+   "texto": "e mesmo assim",
+   "destaque": []
+  },
+  {
+   "src": [
+    5.86,
+    6.58
+   ],
+   "texto": "não consegue crescer",
+   "destaque": []
+  },
+  {
+   "src": [
+    6.58,
+    7.2
+   ],
+   "texto": "seu consultório",
+   "destaque": []
+  },
+  {
+   "src": [
+    7.66,
+    8.04
+   ],
+   "texto": "Vou te explicar",
+   "destaque": []
+  },
+  {
+   "src": [
+    8.04,
+    8.48
+   ],
+   "texto": "o que está",
+   "destaque": []
+  },
+  {
+   "src": [
+    8.48,
+    8.9
+   ],
+   "texto": "acontecendo",
+   "destaque": []
+  },
+  {
+   "src": [
+    9.48,
+    10.72
+   ],
+   "texto": "O problema está",
+   "destaque": []
+  },
+  {
+   "src": [
+    10.72,
+    11.82
+   ],
+   "texto": "na consulta",
+   "destaque": []
+  },
+  {
+   "src": [
+    12.18,
+    12.6
+   ],
+   "texto": "Não é falta",
+   "destaque": []
+  },
+  {
+   "src": [
+    12.6,
+    13.16
+   ],
+   "texto": "de técnica",
+   "destaque": []
+  },
+  {
+   "src": [
+    13.46,
+    13.92
+   ],
+   "texto": "o problema",
+   "destaque": []
+  },
+  {
+   "src": [
+    13.92,
+    14.44
+   ],
+   "texto": "é a maneira",
+   "destaque": []
+  },
+  {
+   "src": [
+    14.44,
+    15.68
+   ],
+   "texto": "como você conduz",
+   "destaque": [
+    "conduz"
+   ]
+  },
+  {
+   "src": [
+    15.68,
+    16.28
+   ],
+   "texto": "a consulta",
+   "destaque": []
+  },
+  {
+   "src": [
+    16.28,
+    16.76
+   ],
+   "texto": "e como",
+   "destaque": []
+  },
+  {
+   "src": [
+    16.76,
+    17.3
+   ],
+   "texto": "ela termina",
+   "destaque": []
+  },
+  {
+   "src": [
+    17.84,
+    18.36
+   ],
+   "texto": "Você atende bem",
+   "destaque": []
+  },
+  {
+   "src": [
+    18.8,
+    20.0
+   ],
+   "texto": "explica o problema",
+   "destaque": []
+  },
+  {
+   "src": [
+    20.3,
+    21.46
+   ],
+   "texto": "indica o tratamento",
+   "destaque": []
+  },
+  {
+   "src": [
+    21.92,
+    22.46
+   ],
+   "texto": "Aí o paciente",
+   "destaque": [
+    "paciente"
+   ]
+  },
+  {
+   "src": [
+    22.46,
+    23.18
+   ],
+   "texto": "agradece",
+   "destaque": []
+  },
+  {
+   "src": [
+    23.52,
+    23.6
+   ],
+   "texto": "diz",
+   "destaque": []
+  },
+  {
+   "src": [
+    23.6,
+    24.22
+   ],
+   "texto": "que sua consulta",
+   "destaque": []
+  },
+  {
+   "src": [
+    24.22,
+    25.4
+   ],
+   "texto": "foi  maravilhosa",
+   "destaque": []
+  },
+  {
+   "src": [
+    25.78,
+    26.2
+   ],
+   "texto": "diz que vai",
+   "destaque": []
+  },
+  {
+   "src": [
+    26.2,
+    27.26
+   ],
+   "texto": "pensar e não",
+   "destaque": [
+    "pensar"
+   ]
+  },
+  {
+   "src": [
+    27.26,
+    27.48
+   ],
+   "texto": "volta",
+   "destaque": []
+  },
+  {
+   "src": [
+    27.48,
+    28.58
+   ],
+   "texto": "O paciente até",
+   "destaque": [
+    "paciente"
+   ]
+  },
+  {
+   "src": [
+    28.58,
+    29.1
+   ],
+   "texto": "entende",
+   "destaque": []
+  },
+  {
+   "src": [
+    29.1,
+    29.64
+   ],
+   "texto": "o que precisa",
+   "destaque": []
+  },
+  {
+   "src": [
+    29.64,
+    30.22
+   ],
+   "texto": "ser feito",
+   "destaque": []
+  },
+  {
+   "src": [
+    30.66,
+    31.32
+   ],
+   "texto": "mas ele não",
+   "destaque": []
+  },
+  {
+   "src": [
+    31.32,
+    32.14
+   ],
+   "texto": "entendeu o valor",
+   "destaque": [
+    "valor"
+   ]
+  },
+  {
+   "src": [
+    32.14,
+    32.66
+   ],
+   "texto": "daquilo",
+   "destaque": []
+  },
+  {
+   "src": [
+    32.66,
+    33.14
+   ],
+   "texto": "que você está",
+   "destaque": []
+  },
+  {
+   "src": [
+    33.14,
+    34.02
+   ],
+   "texto": "oferecendo para ele",
+   "destaque": []
+  },
+  {
+   "src": [
+    34.16,
+    34.94
+   ],
+   "texto": "como solução",
+   "destaque": []
+  },
+  {
+   "src": [
+    35.56,
+    36.0
+   ],
+   "texto": "Resultado",
+   "destaque": []
+  },
+  {
+   "src": [
+    36.2,
+    36.54
+   ],
+   "texto": "ele fica",
+   "destaque": []
+  },
+  {
+   "src": [
+    36.54,
+    37.22
+   ],
+   "texto": "na consulta",
+   "destaque": []
+  },
+  {
+   "src": [
+    37.22,
+    37.86
+   ],
+   "texto": "e você precisa",
+   "destaque": []
+  },
+  {
+   "src": [
+    37.86,
+    39.24
+   ],
+   "texto": "de outro paciente",
+   "destaque": [
+    "outro",
+    "paciente"
+   ]
+  },
+  {
+   "src": [
+    39.24,
+    39.82
+   ],
+   "texto": "para fechar",
+   "destaque": []
+  },
+  {
+   "src": [
+    39.82,
+    40.24
+   ],
+   "texto": "a conta",
+   "destaque": []
+  },
+  {
+   "src": [
+    40.24,
+    40.64
+   ],
+   "texto": "no final",
+   "destaque": []
+  },
+  {
+   "src": [
+    40.64,
+    40.96
+   ],
+   "texto": "do mês",
+   "destaque": []
+  }
+ ],
+ "negrito": [
+  "consultório.",
+  "consulta.",
+  "técnica,",
+  "conduz",
+  "termina.",
+  "pensar",
+  "volta.",
+  "valor",
+  "solução.",
+  "outro",
+  "paciente",
+  "mês."
+ ],
+ "motions": [
+  {
+   "tipo": "comparar",
+   "src": [
+    11.9,
+    17.3
+   ],
+   "titulo": "O problema não é técnico",
+   "negrito": [
+    "não"
+   ],
+   "itens": [
+    {
+     "texto": "Técnica",
+     "sub": "você já tem",
+     "marca": "x",
+     "src": 12.4
+    },
+    {
+     "texto": "Condução",
+     "sub": "como a consulta termina",
+     "marca": "ok",
+     "src": 14.7
+    }
+   ]
+  },
+  {
+   "tipo": "fluxo",
+   "src": [
+    17.7,
+    27.5
+   ],
+   "titulo": "Toda consulta igual",
+   "destaca_ultimo": true,
+   "itens": [
+    {
+     "texto": "Atende bem",
+     "src": 17.84
+    },
+    {
+     "texto": "Explica o problema",
+     "src": 18.8
+    },
+    {
+     "texto": "Indica o tratamento",
+     "src": 20.3
+    },
+    {
+     "texto": "\"Vou pensar\"",
+     "src": 26.0
+    }
+   ]
+  }
+ ]
+}

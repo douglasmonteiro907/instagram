@@ -19,6 +19,7 @@ from PIL import Image, ImageDraw, ImageFont, ImageFilter
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from renderizar import montar_base, Tempo, centro_rosto, ease, colar, run  # noqa: E402
 from renderizar2 import mixar, zoom_blur, SONS  # noqa: E402
+import motions as MO  # noqa: E402
 
 RAIZ = Path(__file__).resolve().parent.parent
 FONTES = RAIZ / "fontes"
@@ -244,6 +245,16 @@ def main():
         if o.get("rotulo"): o["rot"] = caixa_rgba([o["rotulo"].split()], 50, {limpa(w) for w in o["rotulo"].split()}, pad=(30, 16))
         ovs.append(o); eventos.append((max(a - 0.15, 0), "whoosh1.wav", 0.10))
 
+    mots = []
+    for m in mapa.get("motions", []):
+        a, b = tempo.out(m["src"][0]), tempo.out(m["src"][1])
+        if a is None or b is None: continue
+        m = dict(m, a=a, b=b, itens=[dict(it) for it in m.get("itens", [])])
+        for it in m["itens"]:
+            if it.get("src") is not None:
+                o = tempo.out(it["src"]); it["t"] = (o - a) if o is not None else None
+        mots.append(m); eventos.append((max(a - 0.15, 0), "whoosh1.wav", 0.10))
+
     mixado = trab / "mix3.wav"
     mus = mapa.get("musica", str(SONS / "trilha1.m4a"))
     mixar(trab / "voz.wav", mixado, tempo.total, eventos, rel(mus) if mus else None, mapa.get("vol_musica", 0.08))
@@ -262,6 +273,7 @@ def main():
         ok, fr = cap.read()
         if not ok: fr = prev if prev is not None else np.zeros((H, W, 3), np.uint8)
         fr = grade(fr)
+        fr_cheio = fr
         while pi < len(pls) - 1 and t >= pls[pi]["b"]: pi += 1
         p = pls[pi]; u = (t - p["a"]) / max(p["b"] - p["a"], 1e-3)
         z = p["z"] * (1 + 0.04 * (ease(u) if p["dir"] > 0 else 1 - ease(u)))
@@ -299,6 +311,22 @@ def main():
             colar(out, o["img"], W / 2, cy, fade, esc)
             if "rot" in o:
                 colar(out, o["rot"], W / 2, cy - o["img"].shape[0] * esc / 2 - 10, fade * ease((ui - 0.12) / 0.25))
+
+        for m in mots:
+            if not (m["a"] - 0.01 <= t < m["b"]): continue
+            cheio = True
+            ui, uo, dur = t - m["a"], m["b"] - t, m["b"] - m["a"]
+            fade = min(ease(ui / 0.3), ease(uo / 0.25))
+            P = MO.painel(m, ui, dur)
+            esc = 0.6 + 0.4 * ease((ui - 0.1) / 0.45)
+            comp = MO.compor(P, fr_cheio, (fx, fy, fh), 1.0, esc)
+            if fade < 1:
+                r = int(np.hypot(W, H) / 2 * fade)
+                mk = np.zeros((H, W), np.uint8); cv2.circle(mk, (W // 2, MO.PIP_Y), max(r, 1), 255, -1, cv2.LINE_AA)
+                mk = mk.astype(np.float32)[..., None] / 255
+                out = (comp * mk + out * (1 - mk)).astype(np.uint8)
+            else:
+                out = comp
 
         if tit is not None and t < tit_ate + 0.3:
             fi = ease((t - 0.15) / 0.35); fo = ease((tit_ate + 0.3 - t) / 0.3) if t > tit_ate else 1

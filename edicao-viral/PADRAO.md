@@ -85,3 +85,6 @@ O v2 foi reprovado ("muito bruto, sem branding, falta sofisticação"). Entre 3 
 ## Ordem da fila (pedido do Douglas, 29/12)
 Não publicar na ordem de edição. Vídeos com o mesmo cenário e a mesma roupa não podem sair em dias seguidos.
 Ao adicionar um vídeo novo em fila.tsv, coloque-o numa posição em que o vizinho de cima e o de baixo tenham cenário/roupa diferentes (compare um quadro de cada reel).
+
+## Motions (pedido do Douglas, 29/12)
+Edição nova: mais da imagem do Douglas, com 2 ou 3 momentos de motion que desenham o que ele está dizendo (ferramentas/motions.py, chave "motions" no mapa). O painel claro entra com uma transição circular, o diagrama se desenha no ritmo da fala ("src" de cada item = quando ele fala aquilo), e o Douglas continua falando num círculo embaixo. Use cards só quando um motion não couber. Motions somados devem ocupar no máximo ~35% do vídeo.
