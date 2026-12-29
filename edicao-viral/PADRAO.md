@@ -81,3 +81,7 @@ O v2 foi reprovado ("muito bruto, sem branding, falta sofisticação"). Entre 3 
 - Cor natural, cortes 1,3–1,9 s com zoom suave, push-in leve nas ênfases, zoom leve nas emendas. Sem flash, sem tremida.
 - Trilha baixa (0,08) e só whoosh discreto no título, cartões e provas.
 - APROVADO por Douglas em 27/12 ("Aprovado"). Todos os próximos vídeos saem neste estilo B.
+
+## Ordem da fila (pedido do Douglas, 29/12)
+Não publicar na ordem de edição. Vídeos com o mesmo cenário e a mesma roupa não podem sair em dias seguidos.
+Ao adicionar um vídeo novo em fila.tsv, coloque-o numa posição em que o vizinho de cima e o de baixo tenham cenário/roupa diferentes (compare um quadro de cada reel).
