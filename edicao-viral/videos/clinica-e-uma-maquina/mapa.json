@@ -25,6 +25,10 @@
   ],
   [
    20.6,
+   22.1
+  ],
+  [
+   23.37,
    26.42
   ],
   [
@@ -48,12 +52,12 @@
    104.68
   ],
   [
-   105.32,
+   105.8,
    109.12
   ],
   [
    112.04,
-   114.42
+   115.2
   ]
  ],
  "titulo": {
@@ -78,48 +82,31 @@
   108.24,
   113.68
  ],
- "cards": [
-  {
-   "src": [
-    5.6,
-    14.9
-   ],
-   "linhas": [
-    "4",
-    "engrenagens: demanda,",
-    "conversão, venda",
-    "e retenção"
-   ],
-   "negrito": [
-    "retenção"
-   ]
-  }
- ],
+ "cards": [],
  "overlays": [],
  "legendas": [
   {
    "src": [
-    15.34,
-    16.24
+    15.23,
+    16.25
    ],
    "texto": "Quando uma dessas",
    "destaque": []
   },
   {
    "src": [
-    16.24,
-    18.24
+    16.25,
+    18.25
    ],
    "texto": "engrenagens quebra",
    "destaque": [
-    "engrenagens",
-    "quebra"
+    "engrenagens"
    ]
   },
   {
    "src": [
-    18.56,
-    19.44
+    18.63,
+    19.45
    ],
    "texto": "eu sobrecarrego",
    "destaque": [
@@ -128,32 +115,32 @@
   },
   {
    "src": [
-    19.44,
-    19.94
+    19.45,
+    19.75
    ],
    "texto": "a próxima",
    "destaque": []
   },
   {
    "src": [
-    5.64,
-    6.06
+    5.53,
+    6.07
    ],
-   "texto": "imagina",
+   "texto": " imagina",
    "destaque": []
   },
   {
    "src": [
-    6.58,
-    6.88
+    6.47,
+    6.91
    ],
-   "texto": "eu tenho",
+   "texto": "Eu tenho",
    "destaque": []
   },
   {
    "src": [
-    6.88,
-    7.62
+    6.91,
+    7.61
    ],
    "texto": "uma máquina",
    "destaque": [
@@ -162,161 +149,148 @@
   },
   {
    "src": [
-    7.62,
-    8.56
+    7.61,
+    8.57
    ],
    "texto": "que são quatro",
+   "destaque": [
+    "quatro"
+   ]
+  },
+  {
+   "src": [
+    8.57,
+    9.09
+   ],
+   "texto": "pilares",
    "destaque": []
   },
   {
    "src": [
-    8.56,
-    9.12
+    9.57,
+    11.53
    ],
-   "texto": "pilares",
-   "destaque": [
-    "pilares"
-   ]
+   "texto": "Geração de demanda",
+   "destaque": []
   },
   {
    "src": [
-    9.68,
-    11.52
-   ],
-   "texto": "geração de demanda",
-   "destaque": [
-    "demanda"
-   ]
-  },
-  {
-   "src": [
-    11.8,
-    12.34
+    11.53,
+    12.35
    ],
    "texto": "conversão",
-   "destaque": [
-    "conversão"
-   ]
+   "destaque": []
   },
   {
    "src": [
-    12.34,
-    13.18
+    12.35,
+    13.11
    ],
    "texto": "da demanda",
-   "destaque": [
-    "demanda"
-   ]
+   "destaque": []
   },
   {
    "src": [
-    13.64,
-    14.88
+    13.53,
+    14.93
    ],
-   "texto": "venda e retenção",
+   "texto": "Venda e retenção",
    "destaque": [
-    "venda",
     "retenção"
    ]
   },
   {
    "src": [
-    20.66,
-    20.92
+    20.55,
+    20.93
    ],
    "texto": "Então",
    "destaque": []
   },
   {
    "src": [
-    21.04,
-    21.28
+    21.03,
+    21.27
    ],
    "texto": "se eu não",
    "destaque": []
   },
   {
    "src": [
-    21.28,
-    22.04
+    21.27,
+    22.05
    ],
    "texto": "tenho demanda",
-   "destaque": [
-    "demanda"
-   ]
+   "destaque": []
   },
   {
    "src": [
-    22.1,
-    22.4
+    23.39,
+    23.73
    ],
    "texto": "eu não tenho",
    "destaque": []
   },
   {
    "src": [
-    22.4,
-    25.28
+    23.73,
+    25.31
    ],
    "texto": "como consertar",
    "destaque": []
   },
   {
    "src": [
-    25.28,
-    26.28
+    25.31,
+    26.400000000000002
    ],
    "texto": "a minha conversão",
-   "destaque": [
-    "conversão"
-   ]
+   "destaque": []
   },
   {
    "src": [
-    34.08,
-    34.3
+    33.97,
+    34.31
    ],
    "texto": "Agora",
    "destaque": []
   },
   {
    "src": [
-    34.36,
-    34.72
+    34.41,
+    34.75
    ],
    "texto": "quando eu tenho",
    "destaque": []
   },
   {
    "src": [
-    34.72,
-    35.62
+    34.75,
+    35.71
    ],
    "texto": "muita demanda",
-   "destaque": [
-    "demanda"
-   ]
-  },
-  {
-   "src": [
-    37.4,
-    37.74
-   ],
-   "texto": "eu começo",
    "destaque": []
   },
   {
    "src": [
-    37.74,
-    38.3
+    37.31,
+    37.75
+   ],
+   "texto": "Eu começo",
+   "destaque": []
+  },
+  {
+   "src": [
+    37.75,
+    38.29
    ],
    "texto": "a ver",
    "destaque": []
   },
   {
    "src": [
-    38.3,
-    39.38
+    38.29,
+    39.43
    ],
    "texto": "os gargalos",
    "destaque": [
@@ -325,146 +299,128 @@
   },
   {
    "src": [
-    39.38,
-    39.66
+    39.43,
+    39.65
    ],
    "texto": "que tem",
    "destaque": []
   },
   {
    "src": [
-    39.66,
-    40.34
+    39.65,
+    40.09
    ],
    "texto": "no meu comercial",
-   "destaque": [
-    "comercial"
-   ]
-  },
-  {
-   "src": [
-    41.34,
-    41.64
-   ],
-   "texto": "Então",
    "destaque": []
   },
   {
    "src": [
-    41.7,
-    42.26
+    41.23,
+    41.87
    ],
-   "texto": "eu preciso corrigir",
+   "texto": "Então eu preciso",
    "destaque": []
   },
   {
    "src": [
-    42.26,
-    42.84
+    41.87,
+    42.39
    ],
-   "texto": "o meu comercial",
-   "destaque": [
-    "comercial"
-   ]
+   "texto": "corrigir o meu",
+   "destaque": []
   },
   {
    "src": [
-    42.84,
-    43.16
+    42.39,
+    42.85
+   ],
+   "texto": "comercial",
+   "destaque": []
+  },
+  {
+   "src": [
+    42.85,
+    43.15
    ],
    "texto": "pra ele não",
    "destaque": []
   },
   {
    "src": [
-    43.16,
-    43.92
+    43.15,
+    43.93
    ],
    "texto": "sobrecarregar o quê?",
    "destaque": []
   },
   {
    "src": [
-    44.08,
-    44.56
+    44.07,
+    44.59
    ],
    "texto": "A venda",
-   "destaque": [
-    "venda"
-   ]
+   "destaque": []
   },
   {
    "src": [
-    44.82,
-    44.96
+    44.81,
+    44.97
    ],
    "texto": "Porque",
    "destaque": []
   },
   {
    "src": [
-    44.96,
-    45.42
+    44.97,
+    45.43
    ],
    "texto": "se eu não",
    "destaque": []
   },
   {
    "src": [
-    45.42,
-    45.88
+    45.43,
+    45.91
    ],
    "texto": "tenho",
    "destaque": []
   },
   {
    "src": [
-    45.88,
-    47.04
+    45.91,
+    47.11
    ],
    "texto": "comparecimento",
-   "destaque": [
-    "comparecimento"
-   ]
+   "destaque": []
   },
   {
    "src": [
-    47.22,
-    47.5
+    47.21,
+    47.49
    ],
    "texto": "eu não tenho",
    "destaque": []
   },
   {
    "src": [
-    47.5,
-    48.06
+    47.49,
+    48.07
    ],
    "texto": "oportunidade",
    "destaque": []
   },
   {
    "src": [
-    48.06,
-    48.58
+    48.07,
+    48.59
    ],
    "texto": "de venda",
-   "destaque": [
-    "venda"
-   ]
-  },
-  {
-   "src": [
-    48.7,
-    48.699999999999996
-   ],
-   "texto": "entende?",
    "destaque": []
   },
   {
    "src": [
-    96.2,
-    97.24
+    96.09,
+    97.25
    ],
    "texto": "A retenção gera",
    "destaque": [
@@ -473,116 +429,124 @@
   },
   {
    "src": [
-    97.24,
-    97.86
+    97.25,
+    97.91
    ],
    "texto": "nova demanda",
    "destaque": [
-    "demanda"
+    "nova"
    ]
   },
   {
    "src": [
-    97.86,
-    98.18
+    97.91,
+    98.17
    ],
    "texto": "pra mim",
    "destaque": []
   },
   {
    "src": [
-    99.7,
-    100.12
+    99.59,
+    100.13
    ],
    "texto": "Se eu tenho",
    "destaque": []
   },
   {
    "src": [
-    100.12,
-    100.6
+    100.13,
+    100.59
    ],
    "texto": "essa pessoa",
    "destaque": []
   },
   {
    "src": [
-    100.6,
-    100.98
+    100.59,
+    101.01
    ],
-   "texto": "que tá tendo",
+   "texto": "que está tendo",
    "destaque": []
   },
   {
    "src": [
-    100.98,
-    101.92
+    101.01,
+    101.89
    ],
    "texto": "um resultado comigo",
-   "destaque": []
+   "destaque": [
+    "resultado"
+   ]
   },
   {
    "src": [
-    102.16,
-    102.64
+    102.17,
+    102.63
    ],
    "texto": "e eu tenho",
    "destaque": []
   },
   {
    "src": [
-    102.64,
-    103.5
+    102.63,
+    103.53
    ],
    "texto": "outros produtos",
    "destaque": []
   },
   {
    "src": [
-    103.5,
-    104.54
+    103.53,
+    104.66000000000001
    ],
    "texto": "dentro da clínica",
    "destaque": []
   },
   {
    "src": [
-    105.38,
-    105.52
+    105.83,
+    106.29
    ],
-   "texto": "o quê",
+   "texto": "o",
    "destaque": []
   },
   {
    "src": [
-    105.52,
-    106.96
+    106.29,
+    106.59
    ],
-   "texto": "que me impede",
+   "texto": "que que me",
    "destaque": []
   },
   {
    "src": [
-    106.96,
-    107.36
+    106.59,
+    106.99
    ],
-   "texto": "ela fazer",
+   "texto": "impede",
    "destaque": []
   },
   {
    "src": [
-    107.36,
-    108.02
+    106.99,
+    107.37
+   ],
+   "texto": "de ela fazer",
+   "destaque": []
+  },
+  {
+   "src": [
+    107.37,
+    108.03
    ],
    "texto": "um botox",
-   "destaque": [
-    "botox"
-   ]
+   "destaque": []
   },
   {
    "src": [
-    108.24,
-    108.66
+    108.19,
+    108.73
    ],
    "texto": "um preenchimento",
    "destaque": [
@@ -591,24 +555,24 @@
   },
   {
    "src": [
-    108.66,
-    108.98
+    108.73,
+    108.97
    ],
    "texto": "comigo?",
    "destaque": []
   },
   {
    "src": [
-    112.1,
-    112.56
+    111.99,
+    112.53
    ],
-   "texto": "ela",
+   "texto": "Ela",
    "destaque": []
   },
   {
    "src": [
-    112.56,
-    113.24
+    112.53,
+    113.23
    ],
    "texto": "é uma máquina",
    "destaque": [
@@ -617,38 +581,146 @@
   },
   {
    "src": [
-    113.24,
-    113.42
+    113.23,
+    113.41
    ],
    "texto": "que",
    "destaque": []
   },
   {
    "src": [
-    113.42,
-    114.28
+    113.41,
+    114.4
    ],
    "texto": "ela se retroalimenta",
-   "destaque": [
-    "retroalimenta"
-   ]
+   "destaque": []
   }
  ],
  "negrito": [
   "engrenagens",
-  "quebra",
+  "quebra,",
   "sobrecarrego",
   "máquina",
-  "pilares",
-  "demanda",
-  "conversão",
-  "venda",
-  "retenção",
+  "quatro",
+  "demanda,",
+  "demanda.",
+  "conversão.",
   "gargalos",
-  "comercial",
-  "comparecimento",
-  "retroalimenta",
-  "botox",
-  "preenchimento"
+  "comercial.",
+  "comparecimento,",
+  "venda.",
+  "retenção",
+  "nova",
+  "resultado",
+  "botox,",
+  "preenchimento",
+  "retroalimenta."
+ ],
+ "motions": [
+  {
+   "tipo": "ciclo",
+   "src": [
+    9.0,
+    15.02
+   ],
+   "titulo": "Sua clínica tem 4 engrenagens",
+   "negrito": [
+    "4"
+   ],
+   "centro": "máquina",
+   "itens": [
+    {
+     "texto": "Demanda",
+     "src": 9.7
+    },
+    {
+     "texto": "Conversão",
+     "src": 11.8
+    },
+    {
+     "texto": "Venda",
+     "src": 13.6
+    },
+    {
+     "texto": "Retenção",
+     "src": 14.3
+    }
+   ]
+  },
+  {
+   "tipo": "fluxo",
+   "src": [
+    42.0,
+    48.72
+   ],
+   "titulo": "Uma quebra sobrecarrega a outra",
+   "negrito": [
+    "sobrecarrega"
+   ],
+   "itens": [
+    {
+     "texto": "Comercial",
+     "src": 42.3
+    },
+    {
+     "texto": "Comparecimento",
+     "src": 45.6
+    },
+    {
+     "texto": "Oportunidade de venda",
+     "src": 47.3
+    }
+   ]
+  }
+ ],
+ "broll": [
+  {
+   "arquivo": "px_8347237.mp4",
+   "src": [
+    21.0,
+    22.1
+   ],
+   "inicio": 2
+  },
+  {
+   "arquivo": "px_3197799.mp4",
+   "src": [
+    34.02,
+    35.74
+   ],
+   "inicio": 2
+  },
+  {
+   "arquivo": "px_8530312.mp4",
+   "src": [
+    37.36,
+    40.48
+   ],
+   "inicio": 3
+  },
+  {
+   "arquivo": "px_5669040.mp4",
+   "src": [
+    99.64,
+    102.1
+   ],
+   "inicio": 2
+  },
+  {
+   "arquivo": "px_7581709.mp4",
+   "src": [
+    106.4,
+    109.12
+   ],
+   "inicio": 2
+  },
+  {
+   "arquivo": "px_3372074.mp4",
+   "src": [
+    112.04,
+    115.2
+   ],
+   "inicio": 2
+  }
  ]
 }
