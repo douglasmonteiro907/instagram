@@ -1,0 +1,521 @@
+{
+ "fonte": "bruto.mp4",
+ "palavras": "palavras.json",
+ "semente": 163,
+ "segmentos": [
+  [
+   0,
+   8.34
+  ],
+  [
+   8.62,
+   13.62
+  ],
+  [
+   13.84,
+   21.38
+  ],
+  [
+   21.9,
+   26.62
+  ],
+  [
+   32.86,
+   37.22
+  ],
+  [
+   37.62,
+   42.2
+  ]
+ ],
+ "titulo": {
+  "rotulo": "Para médicos",
+  "linhas": [
+   "Mais 30 pacientes",
+   "= mais lucro?"
+  ],
+  "destaque": [
+   "lucro?"
+  ],
+  "ate": 4.0
+ },
+ "enfase": [
+  1.4,
+  5.92,
+  7.92,
+  16.2,
+  18.52,
+  26.14,
+  36.16,
+  40.28
+ ],
+ "cards": [],
+ "overlays": [],
+ "legendas": [
+  {
+   "src": [
+    0.0,
+    1.16
+   ],
+   "texto": "Se eu colocasse",
+   "destaque": []
+  },
+  {
+   "src": [
+    1.16,
+    2.3
+   ],
+   "texto": "mais 30 pacientes",
+   "destaque": [
+    "30"
+   ]
+  },
+  {
+   "src": [
+    2.3,
+    2.96
+   ],
+   "texto": "na sua agenda",
+   "destaque": []
+  },
+  {
+   "src": [
+    2.96,
+    3.78
+   ],
+   "texto": "no próximo mês",
+   "destaque": []
+  },
+  {
+   "src": [
+    4.06,
+    4.64
+   ],
+   "texto": "seu  consultório",
+   "destaque": []
+  },
+  {
+   "src": [
+    4.64,
+    5.92
+   ],
+   "texto": "realmente daria mais",
+   "destaque": []
+  },
+  {
+   "src": [
+    5.92,
+    6.48
+   ],
+   "texto": "lucro",
+   "destaque": [
+    "lucro"
+   ]
+  },
+  {
+   "src": [
+    6.48,
+    7.26
+   ],
+   "texto": "ou você só",
+   "destaque": []
+  },
+  {
+   "src": [
+    7.26,
+    8.2
+   ],
+   "texto": "trabalharia mais?",
+   "destaque": []
+  },
+  {
+   "src": [
+    8.68,
+    9.1
+   ],
+   "texto": "Pensa antes",
+   "destaque": []
+  },
+  {
+   "src": [
+    9.1,
+    9.56
+   ],
+   "texto": "de responder",
+   "destaque": []
+  },
+  {
+   "src": [
+    9.78,
+    10.08
+   ],
+   "texto": "porque eu sei",
+   "destaque": []
+  },
+  {
+   "src": [
+    10.08,
+    11.18
+   ],
+   "texto": "que parece estranho",
+   "destaque": []
+  },
+  {
+   "src": [
+    11.48,
+    12.32
+   ],
+   "texto": "mas pensa comigo",
+   "destaque": []
+  },
+  {
+   "src": [
+    12.7,
+    13.48
+   ],
+   "texto": "o paciente chega",
+   "destaque": [
+    "paciente"
+   ]
+  },
+  {
+   "src": [
+    13.9,
+    14.36
+   ],
+   "texto": "você resolve",
+   "destaque": []
+  },
+  {
+   "src": [
+    14.36,
+    14.92
+   ],
+   "texto": "a queixa dele",
+   "destaque": []
+  },
+  {
+   "src": [
+    15.26,
+    15.74
+   ],
+   "texto": "ele paga",
+   "destaque": [
+    "paga"
+   ]
+  },
+  {
+   "src": [
+    15.74,
+    16.48
+   ],
+   "texto": "e vai embora",
+   "destaque": []
+  },
+  {
+   "src": [
+    16.8,
+    17.3
+   ],
+   "texto": "No mês seguinte",
+   "destaque": []
+  },
+  {
+   "src": [
+    17.3,
+    17.9
+   ],
+   "texto": "você precisa",
+   "destaque": []
+  },
+  {
+   "src": [
+    17.9,
+    18.52
+   ],
+   "texto": "de um novo",
+   "destaque": [
+    "novo"
+   ]
+  },
+  {
+   "src": [
+    18.52,
+    19.7
+   ],
+   "texto": "paciente para pagar",
+   "destaque": [
+    "paciente"
+   ]
+  },
+  {
+   "src": [
+    19.7,
+    20.2
+   ],
+   "texto": "as contas",
+   "destaque": [
+    "contas"
+   ]
+  },
+  {
+   "src": [
+    20.2,
+    21.24
+   ],
+   "texto": "e assim vai",
+   "destaque": []
+  },
+  {
+   "src": [
+    21.96,
+    22.62
+   ],
+   "texto": "É por isso",
+   "destaque": []
+  },
+  {
+   "src": [
+    22.62,
+    22.94
+   ],
+   "texto": "que",
+   "destaque": []
+  },
+  {
+   "src": [
+    22.94,
+    23.92
+   ],
+   "texto": "tanto o médico",
+   "destaque": []
+  },
+  {
+   "src": [
+    23.92,
+    24.86
+   ],
+   "texto": "trabalha muito",
+   "destaque": [
+    "trabalha",
+    "muito"
+   ]
+  },
+  {
+   "src": [
+    24.86,
+    25.18
+   ],
+   "texto": "e sente",
+   "destaque": []
+  },
+  {
+   "src": [
+    25.18,
+    25.82
+   ],
+   "texto": "que o consultório",
+   "destaque": []
+  },
+  {
+   "src": [
+    25.82,
+    26.48
+   ],
+   "texto": "não se paga",
+   "destaque": [
+    "paga"
+   ]
+  },
+  {
+   "src": [
+    26.48,
+    26.48
+   ],
+   "texto": "e",
+   "destaque": []
+  },
+  {
+   "src": [
+    32.92,
+    33.5
+   ],
+   "texto": "esse médico aqui",
+   "destaque": []
+  },
+  {
+   "src": [
+    33.52,
+    34.06
+   ],
+   "texto": " ele trabalhou",
+   "destaque": []
+  },
+  {
+   "src": [
+    34.06,
+    34.9
+   ],
+   "texto": "apenas 10 dias",
+   "destaque": [
+    "10",
+    "dias"
+   ]
+  },
+  {
+   "src": [
+    34.9,
+    35.7
+   ],
+   "texto": "e faturou mais",
+   "destaque": []
+  },
+  {
+   "src": [
+    35.7,
+    36.46
+   ],
+   "texto": "de 300 mil",
+   "destaque": [
+    "300"
+   ]
+  },
+  {
+   "src": [
+    36.46,
+    37.08
+   ],
+   "texto": "reais no mês",
+   "destaque": []
+  },
+  {
+   "src": [
+    37.68,
+    38.3
+   ],
+   "texto": "Esse outro médico",
+   "destaque": []
+  },
+  {
+   "src": [
+    38.3,
+    38.72
+   ],
+   "texto": "aqui também",
+   "destaque": []
+  },
+  {
+   "src": [
+    38.98,
+    39.78
+   ],
+   "texto": "ele fez mais",
+   "destaque": []
+  },
+  {
+   "src": [
+    39.78,
+    40.64
+   ],
+   "texto": "de 170 mil",
+   "destaque": [
+    "170"
+   ]
+  },
+  {
+   "src": [
+    40.64,
+    41.0
+   ],
+   "texto": "reais",
+   "destaque": []
+  },
+  {
+   "src": [
+    41.0,
+    41.62
+   ],
+   "texto": "em um único",
+   "destaque": []
+  },
+  {
+   "src": [
+    41.62,
+    41.73
+   ],
+   "texto": "mês",
+   "destaque": []
+  }
+ ],
+ "negrito": [
+  "30",
+  "lucro",
+  "mais?",
+  "embora.",
+  "novo",
+  "paciente",
+  "contas",
+  "trabalha",
+  "muito",
+  "paga",
+  "10",
+  "dias",
+  "300",
+  "170",
+  "mês."
+ ],
+ "motions": [
+  {
+   "tipo": "ciclo",
+   "src": [
+    12.6,
+    21.2
+   ],
+   "titulo": "O ciclo que não paga a conta",
+   "negrito": [
+    "não"
+   ],
+   "centro": "todo mês",
+   "itens": [
+    {
+     "texto": "Paciente chega",
+     "src": 12.8
+    },
+    {
+     "texto": "Resolve a queixa",
+     "src": 13.9
+    },
+    {
+     "texto": "Paga e vai embora",
+     "src": 15.26
+    },
+    {
+     "texto": "Precisa de outro",
+     "src": 17.3
+    }
+   ]
+  },
+  {
+   "tipo": "barras",
+   "src": [
+    32.88,
+    42.2
+   ],
+   "titulo": "Médicos que saíram do ciclo",
+   "prefixo": "R$ ",
+   "unidade": " mil",
+   "itens": [
+    {
+     "texto": "em 10 dias",
+     "valor": 300,
+     "src": 34.1
+    },
+    {
+     "texto": "em 1 mês",
+     "valor": 170,
+     "src": 39.9
+    }
+   ]
+  }
+ ]
+}

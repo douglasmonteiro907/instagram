@@ -278,7 +278,7 @@ def m_ciclo(d, m, t, dur, top):
         caixa(d, (px - 165, py - 62, px + 165, py + 62), u, it["texto"], 46, cheia=(i == 0))
     if m.get("centro"):
         a = ease((t - ts[-1] - 0.4) / 0.5)
-        if a > 0: d.text((cx, cy), m["centro"], font=fnt(56, "ExtraBold"), fill=mistura(VERDE, a), anchor="mm")
+        if a > 0: d.text((cx, cy), m["centro"], font=fnt(40, "ExtraBold"), fill=mistura(VERDE, a), anchor="mm")
 
 
 def m_numero(d, m, t, dur, top):
@@ -312,7 +312,7 @@ def painel(m, t, dur):
             f = fnt(34, "Bold"); txt = m["rotulo"].upper(); w = f.getlength(txt) + 48
             d.rounded_rectangle([540 - w / 2, 150, 540 + w / 2, 208], 29, fill=mistura(VERDE, a))
             d.text((540, 179), txt, font=f, fill=mistura(BRANCO, a, mistura(VERDE, a)), anchor="mm")
-        h = texto_rico(d, 540, 236, m["titulo"], 74, {limpa(w) for w in m.get("negrito", [])}, alpha=a, maxw=900)
+        h = texto_rico(d, 540, 236, m["titulo"], 70, {limpa(w) for w in m.get("negrito", [])}, alpha=a, maxw=980)
         top = 236 + h + 90
     TIPOS[m["tipo"]](d, m, t, dur, top)
     return cv2.cvtColor(np.array(im), cv2.COLOR_RGB2BGR)
