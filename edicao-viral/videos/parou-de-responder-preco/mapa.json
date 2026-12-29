@@ -1,0 +1,556 @@
+{
+ "fonte": "bruto.mov",
+ "palavras": "palavras.json",
+ "semente": 131,
+ "segmentos": [
+  [
+   59.28,
+   64.08
+  ],
+  [
+   64.32,
+   65.6
+  ],
+  [
+   65.8,
+   68.74
+  ],
+  [
+   169.38,
+   172.67
+  ],
+  [
+   173.9,
+   180.4
+  ],
+  [
+   183.04,
+   186.24
+  ],
+  [
+   188.12,
+   193.1
+  ],
+  [
+   193.78,
+   197.8
+  ],
+  [
+   212.2,
+   213.46
+  ],
+  [
+   213.72,
+   214.08
+  ],
+  [
+   214.4,
+   215.72
+  ],
+  [
+   219.34,
+   221.74
+  ],
+  [
+   266.22,
+   270.55
+  ],
+  [
+   271.4,
+   272.07
+  ]
+ ],
+ "titulo": {
+  "rotulo": "Para médicos",
+  "linhas": [
+   "Parou de responder",
+   "depois do preço?"
+  ],
+  "destaque": [
+   "preço?"
+  ],
+  "ate": 4.0
+ },
+ "enfase": [
+  63.32,
+  67.9,
+  172.46,
+  186.0,
+  194.56,
+  213.78,
+  215.48,
+  221.02,
+  271.64
+ ],
+ "cards": [],
+ "overlays": [],
+ "legendas": [
+  {
+   "src": [
+    59.34,
+    60.68
+   ],
+   "texto": "Nem todo mundo",
+   "destaque": []
+  },
+  {
+   "src": [
+    60.68,
+    61.04
+   ],
+   "texto": "que",
+   "destaque": []
+  },
+  {
+   "src": [
+    61.04,
+    61.96
+   ],
+   "texto": "para de responder",
+   "destaque": []
+  },
+  {
+   "src": [
+    61.96,
+    62.84
+   ],
+   "texto": "depois do valor",
+   "destaque": [
+    "valor"
+   ]
+  },
+  {
+   "src": [
+    62.84,
+    63.94
+   ],
+   "texto": "é  desqualificado",
+   "destaque": []
+  },
+  {
+   "src": [
+    64.38,
+    64.98
+   ],
+   "texto": "muito pelo",
+   "destaque": []
+  },
+  {
+   "src": [
+    64.98,
+    65.13000000000001
+   ],
+   "texto": "contrário",
+   "destaque": []
+  },
+  {
+   "src": [
+    65.86,
+    66.3
+   ],
+   "texto": "Às vezes essa",
+   "destaque": []
+  },
+  {
+   "src": [
+    66.3,
+    67.14
+   ],
+   "texto": "pessoa só está",
+   "destaque": []
+  },
+  {
+   "src": [
+    67.14,
+    67.56
+   ],
+   "texto": "fazendo",
+   "destaque": []
+  },
+  {
+   "src": [
+    67.56,
+    68.72
+   ],
+   "texto": "um comparativo e",
+   "destaque": [
+    "comparativo"
+   ]
+  },
+  {
+   "src": [
+    169.44,
+    170.22
+   ],
+   "texto": "Às vezes",
+   "destaque": []
+  },
+  {
+   "src": [
+    170.22,
+    171.36
+   ],
+   "texto": "eu visualizo ali",
+   "destaque": []
+  },
+  {
+   "src": [
+    171.42,
+    171.9
+   ],
+   "texto": "mas estou fazendo",
+   "destaque": []
+  },
+  {
+   "src": [
+    171.9,
+    172.53
+   ],
+   "texto": "outra coisa",
+   "destaque": [
+    "outra"
+   ]
+  },
+  {
+   "src": [
+    173.96,
+    175.46
+   ],
+   "texto": "Cansei de mandar",
+   "destaque": []
+  },
+  {
+   "src": [
+    175.46,
+    176.28
+   ],
+   "texto": "mensagem",
+   "destaque": []
+  },
+  {
+   "src": [
+    176.28,
+    177.14
+   ],
+   "texto": "para resolver alguma",
+   "destaque": []
+  },
+  {
+   "src": [
+    177.14,
+    177.48
+   ],
+   "texto": "coisa",
+   "destaque": []
+  },
+  {
+   "src": [
+    177.56,
+    177.7
+   ],
+   "texto": "por exemplo",
+   "destaque": []
+  },
+  {
+   "src": [
+    177.96,
+    178.1
+   ],
+   "texto": "o curso",
+   "destaque": []
+  },
+  {
+   "src": [
+    178.1,
+    178.54
+   ],
+   "texto": "de inglês",
+   "destaque": []
+  },
+  {
+   "src": [
+    178.54,
+    179.08
+   ],
+   "texto": "das crianças",
+   "destaque": []
+  },
+  {
+   "src": [
+    179.22,
+    179.56
+   ],
+   "texto": "quando eu estava",
+   "destaque": []
+  },
+  {
+   "src": [
+    179.56,
+    179.66
+   ],
+   "texto": "pesquisando",
+   "destaque": []
+  },
+  {
+   "src": [
+    183.1,
+    183.96
+   ],
+   "texto": "eu perguntei",
+   "destaque": []
+  },
+  {
+   "src": [
+    183.96,
+    184.26
+   ],
+   "texto": "o preço",
+   "destaque": [
+    "preço"
+   ]
+  },
+  {
+   "src": [
+    184.26,
+    184.9
+   ],
+   "texto": "e me responderam",
+   "destaque": []
+  },
+  {
+   "src": [
+    184.9,
+    185.4
+   ],
+   "texto": "o preço",
+   "destaque": [
+    "preço"
+   ]
+  },
+  {
+   "src": [
+    185.72,
+    186.1
+   ],
+   "texto": "eu estava dirigindo",
+   "destaque": []
+  },
+  {
+   "src": [
+    188.18,
+    188.82
+   ],
+   "texto": "E aí",
+   "destaque": []
+  },
+  {
+   "src": [
+    188.82,
+    189.82
+   ],
+   "texto": "eu visualizei",
+   "destaque": []
+  },
+  {
+   "src": [
+    189.82,
+    190.58
+   ],
+   "texto": "a mensagem",
+   "destaque": []
+  },
+  {
+   "src": [
+    190.98,
+    191.94
+   ],
+   "texto": "mas eu não",
+   "destaque": []
+  },
+  {
+   "src": [
+    191.94,
+    192.48
+   ],
+   "texto": "consegui responder",
+   "destaque": []
+  },
+  {
+   "src": [
+    193.84,
+    194.26
+   ],
+   "texto": "E a mensagem",
+   "destaque": []
+  },
+  {
+   "src": [
+    194.26,
+    195.14
+   ],
+   "texto": "ficou esquecida",
+   "destaque": []
+  },
+  {
+   "src": [
+    195.46,
+    196.2
+   ],
+   "texto": "porque começou",
+   "destaque": []
+  },
+  {
+   "src": [
+    196.2,
+    196.78
+   ],
+   "texto": "a vir outras",
+   "destaque": []
+  },
+  {
+   "src": [
+    196.78,
+    197.66
+   ],
+   "texto": "mensagens por cima",
+   "destaque": []
+  },
+  {
+   "src": [
+    212.26,
+    212.8
+   ],
+   "texto": "deixei",
+   "destaque": []
+  },
+  {
+   "src": [
+    212.8,
+    213.32
+   ],
+   "texto": "de matricular?",
+   "destaque": []
+  },
+  {
+   "src": [
+    213.78,
+    213.94
+   ],
+   "texto": "Não",
+   "destaque": []
+  },
+  {
+   "src": [
+    214.46,
+    215.18
+   ],
+   "texto": "Deixei de pagar?",
+   "destaque": []
+  },
+  {
+   "src": [
+    215.48,
+    215.57999999999998
+   ],
+   "texto": "Não",
+   "destaque": []
+  },
+  {
+   "src": [
+    219.4,
+    220.1
+   ],
+   "texto": "Mas eu não",
+   "destaque": []
+  },
+  {
+   "src": [
+    220.1,
+    220.82
+   ],
+   "texto": "respondi depois",
+   "destaque": []
+  },
+  {
+   "src": [
+    220.82,
+    221.34
+   ],
+   "texto": "do preço",
+   "destaque": [
+    "preço"
+   ]
+  },
+  {
+   "src": [
+    221.5,
+    221.6
+   ],
+   "texto": "entende?",
+   "destaque": []
+  },
+  {
+   "src": [
+    266.28,
+    267.18
+   ],
+   "texto": "Então não veja",
+   "destaque": []
+  },
+  {
+   "src": [
+    267.18,
+    267.7
+   ],
+   "texto": "o parou",
+   "destaque": []
+  },
+  {
+   "src": [
+    267.7,
+    268.1
+   ],
+   "texto": "de responder",
+   "destaque": []
+  },
+  {
+   "src": [
+    268.1,
+    268.92
+   ],
+   "texto": "desqualificado",
+   "destaque": []
+  },
+  {
+   "src": [
+    269.14,
+    270.38
+   ],
+   "texto": "Não necessariamente",
+   "destaque": []
+  },
+  {
+   "src": [
+    271.46,
+    271.93
+   ],
+   "texto": "Não necessariamente",
+   "destaque": []
+  }
+ ],
+ "negrito": [
+  "desqualificado,",
+  "desqualificado.",
+  "valor",
+  "comparativo",
+  "outra",
+  "coisa.",
+  "preço,",
+  "preço",
+  "dirigindo.",
+  "esquecida,",
+  "Não.",
+  "necessariamente.",
+  "necessariamente,"
+ ]
+}
