@@ -1,0 +1,605 @@
+{
+ "fonte": "bruto.mov",
+ "palavras": "palavras.json",
+ "semente": 127,
+ "segmentos": [
+  [
+   3.44,
+   5.5
+  ],
+  [
+   9.08,
+   14.32
+  ],
+  [
+   16.24,
+   16.82
+  ],
+  [
+   17.34,
+   21.72
+  ],
+  [
+   21.94,
+   23.84
+  ],
+  [
+   24.64,
+   26.24
+  ],
+  [
+   36.8,
+   42.52
+  ],
+  [
+   43.98,
+   45.02
+  ],
+  [
+   45.36,
+   49.3
+  ],
+  [
+   49.68,
+   51.05
+  ],
+  [
+   51.06,
+   56.02
+  ],
+  [
+   60.16,
+   63.7
+  ],
+  [
+   63.98,
+   64.6
+  ],
+  [
+   64.84,
+   70.05
+  ]
+ ],
+ "titulo": {
+  "rotulo": "Para médicos",
+  "linhas": [
+   "Sua consulta é ótima.",
+   "Mas não vende."
+  ],
+  "destaque": [
+   "não",
+   "vende."
+  ],
+  "ate": 4.0
+ },
+ "enfase": [
+  5.14,
+  11.0,
+  13.76,
+  22.32,
+  25.76,
+  41.94,
+  55.42,
+  62.12,
+  65.18,
+  69.18
+ ],
+ "cards": [],
+ "overlays": [],
+ "legendas": [
+  {
+   "src": [
+    3.5,
+    4.24
+   ],
+   "texto": "A tua consulta",
+   "destaque": []
+  },
+  {
+   "src": [
+    4.24,
+    4.64
+   ],
+   "texto": "pode ser",
+   "destaque": []
+  },
+  {
+   "src": [
+    4.64,
+    4.9
+   ],
+   "texto": "a melhor",
+   "destaque": [
+    "melhor"
+   ]
+  },
+  {
+   "src": [
+    4.9,
+    5.42
+   ],
+   "texto": "do mundo",
+   "destaque": []
+  },
+  {
+   "src": [
+    9.14,
+    9.4
+   ],
+   "texto": "Só",
+   "destaque": []
+  },
+  {
+   "src": [
+    9.4,
+    9.66
+   ],
+   "texto": "que a tua",
+   "destaque": []
+  },
+  {
+   "src": [
+    9.66,
+    10.04
+   ],
+   "texto": "consulta",
+   "destaque": []
+  },
+  {
+   "src": [
+    10.04,
+    10.2
+   ],
+   "texto": "às vezes",
+   "destaque": []
+  },
+  {
+   "src": [
+    10.4,
+    10.78
+   ],
+   "texto": "pode estar sendo",
+   "destaque": []
+  },
+  {
+   "src": [
+    10.78,
+    11.48
+   ],
+   "texto": "muito técnica",
+   "destaque": [
+    "técnica"
+   ]
+  },
+  {
+   "src": [
+    11.48,
+    12.66
+   ],
+   "texto": "e sem alguns",
+   "destaque": []
+  },
+  {
+   "src": [
+    12.66,
+    14.18
+   ],
+   "texto": "elementos de venda",
+   "destaque": [
+    "venda"
+   ]
+  },
+  {
+   "src": [
+    16.3,
+    16.68
+   ],
+   "texto": "Por exemplo",
+   "destaque": []
+  },
+  {
+   "src": [
+    17.4,
+    18.26
+   ],
+   "texto": "a pessoa chega",
+   "destaque": []
+  },
+  {
+   "src": [
+    18.26,
+    18.84
+   ],
+   "texto": "ali e",
+   "destaque": []
+  },
+  {
+   "src": [
+    18.92,
+    19.16
+   ],
+   "texto": "no meio",
+   "destaque": []
+  },
+  {
+   "src": [
+    19.16,
+    19.88
+   ],
+   "texto": "da conversa",
+   "destaque": []
+  },
+  {
+   "src": [
+    19.96,
+    20.26
+   ],
+   "texto": "eu percebo",
+   "destaque": []
+  },
+  {
+   "src": [
+    20.26,
+    20.68
+   ],
+   "texto": "que ela já",
+   "destaque": []
+  },
+  {
+   "src": [
+    20.68,
+    21.58
+   ],
+   "texto": "tem alguma objeção",
+   "destaque": [
+    "objeção"
+   ]
+  },
+  {
+   "src": [
+    22.0,
+    23.1
+   ],
+   "texto": "Eu posso antecipar",
+   "destaque": [
+    "antecipar"
+   ]
+  },
+  {
+   "src": [
+    23.1,
+    23.7
+   ],
+   "texto": "essa objeção",
+   "destaque": [
+    "objeção"
+   ]
+  },
+  {
+   "src": [
+    24.7,
+    25.14
+   ],
+   "texto": "Como?",
+   "destaque": []
+  },
+  {
+   "src": [
+    25.46,
+    26.1
+   ],
+   "texto": "Com prova social",
+   "destaque": [
+    "prova",
+    "social"
+   ]
+  },
+  {
+   "src": [
+    36.86,
+    37.2
+   ],
+   "texto": "Por exemplo",
+   "destaque": []
+  },
+  {
+   "src": [
+    37.38,
+    37.84
+   ],
+   "texto": "eu cheguei lá",
+   "destaque": []
+  },
+  {
+   "src": [
+    37.84,
+    38.74
+   ],
+   "texto": "para fazer",
+   "destaque": []
+  },
+  {
+   "src": [
+    38.74,
+    39.26
+   ],
+   "texto": "uma consulta",
+   "destaque": []
+  },
+  {
+   "src": [
+    39.26,
+    39.94
+   ],
+   "texto": "de emagrecimento",
+   "destaque": []
+  },
+  {
+   "src": [
+    40.08,
+    40.42
+   ],
+   "texto": "Eu falo assim",
+   "destaque": []
+  },
+  {
+   "src": [
+    40.54,
+    41.08
+   ],
+   "texto": "eu já tentei",
+   "destaque": []
+  },
+  {
+   "src": [
+    41.08,
+    41.54
+   ],
+   "texto": "dieta e não",
+   "destaque": [
+    "dieta"
+   ]
+  },
+  {
+   "src": [
+    41.54,
+    42.38
+   ],
+   "texto": "consegui emagrecer",
+   "destaque": [
+    "emagrecer"
+   ]
+  },
+  {
+   "src": [
+    44.04,
+    44.879999999999995
+   ],
+   "texto": "isso acontece muito",
+   "destaque": []
+  },
+  {
+   "src": [
+    45.42,
+    45.88
+   ],
+   "texto": "Inclusive",
+   "destaque": []
+  },
+  {
+   "src": [
+    46.22,
+    47.76
+   ],
+   "texto": "olha o Saulo",
+   "destaque": []
+  },
+  {
+   "src": [
+    48.04,
+    48.76
+   ],
+   "texto": "Tinha mesmo problema",
+   "destaque": []
+  },
+  {
+   "src": [
+    48.76,
+    49.16
+   ],
+   "texto": "com você",
+   "destaque": []
+  },
+  {
+   "src": [
+    49.74,
+    50.36
+   ],
+   "texto": "Olha o resultado",
+   "destaque": [
+    "resultado"
+   ]
+  },
+  {
+   "src": [
+    50.36,
+    50.98
+   ],
+   "texto": "do Saulo",
+   "destaque": []
+  },
+  {
+   "src": [
+    51.12,
+    51.86
+   ],
+   "texto": "E ele também",
+   "destaque": []
+  },
+  {
+   "src": [
+    51.86,
+    52.92
+   ],
+   "texto": "tinha tentado dieta",
+   "destaque": [
+    "dieta"
+   ]
+  },
+  {
+   "src": [
+    53.2,
+    53.76
+   ],
+   "texto": "Tinha tentado",
+   "destaque": []
+  },
+  {
+   "src": [
+    53.76,
+    54.52
+   ],
+   "texto": "medicamento",
+   "destaque": [
+    "medicamento"
+   ]
+  },
+  {
+   "src": [
+    54.76,
+    55.42
+   ],
+   "texto": "Tinha tentado",
+   "destaque": []
+  },
+  {
+   "src": [
+    55.42,
+    55.879999999999995
+   ],
+   "texto": "Mounjaro",
+   "destaque": [
+    "Mounjaro"
+   ]
+  },
+  {
+   "src": [
+    60.22,
+    60.76
+   ],
+   "texto": "Olha o resultado",
+   "destaque": [
+    "resultado"
+   ]
+  },
+  {
+   "src": [
+    60.76,
+    61.34
+   ],
+   "texto": "dele depois",
+   "destaque": []
+  },
+  {
+   "src": [
+    61.34,
+    61.96
+   ],
+   "texto": "de três meses",
+   "destaque": [
+    "três",
+    "meses"
+   ]
+  },
+  {
+   "src": [
+    61.96,
+    62.54
+   ],
+   "texto": "de tratamento",
+   "destaque": []
+  },
+  {
+   "src": [
+    62.68,
+    63.24
+   ],
+   "texto": "É uma prova",
+   "destaque": [
+    "prova"
+   ]
+  },
+  {
+   "src": [
+    63.24,
+    63.56
+   ],
+   "texto": "social",
+   "destaque": [
+    "social"
+   ]
+  },
+  {
+   "src": [
+    64.04,
+    64.46
+   ],
+   "texto": "Ou seja",
+   "destaque": []
+  },
+  {
+   "src": [
+    64.9,
+    67.02
+   ],
+   "texto": "eu estou antecipando",
+   "destaque": []
+  },
+  {
+   "src": [
+    67.02,
+    68.04
+   ],
+   "texto": "uma  ",
+   "destaque": []
+  },
+  {
+   "src": [
+    68.04,
+    68.8
+   ],
+   "texto": "objeção antes",
+   "destaque": [
+    "objeção"
+   ]
+  },
+  {
+   "src": [
+    68.8,
+    69.56
+   ],
+   "texto": "de mostrar valor",
+   "destaque": [
+    "valor"
+   ]
+  }
+ ],
+ "negrito": [
+  "melhor",
+  "especialista",
+  "técnica",
+  "venda",
+  "objeção",
+  "antecipar",
+  "prova",
+  "social",
+  "dieta",
+  "emagrecer",
+  "resultado",
+  "medicamento",
+  "Mounjaro",
+  "três",
+  "meses",
+  "valor"
+ ]
+}
