@@ -74,23 +74,7 @@
   236.0,
   321.74
  ],
- "cards": [
-  {
-   "src": [
-    241.4,
-    250.9
-   ],
-   "linhas": [
-    "3",
-    "objetivos:",
-    "personalizar,",
-    "confirmar e aquecer"
-   ],
-   "negrito": [
-    "aquecer"
-   ]
-  }
- ],
+ "cards": [],
  "overlays": [],
  "legendas": [
   {
@@ -557,5 +541,59 @@
   "resultado",
   "preparando",
   "no-show,"
+ ],
+ "motions": [
+  {
+   "tipo": "fluxo",
+   "src": [
+    241.8,
+    254.7
+   ],
+   "titulo": "3 objetivos entre agendar e consultar",
+   "negrito": [
+    "3"
+   ],
+   "itens": [
+    {
+     "texto": "Personalizar",
+     "src": 242.3
+    },
+    {
+     "texto": "Confirmar",
+     "src": 248.5
+    },
+    {
+     "texto": "Aquecer para compra",
+     "src": 252.3
+    }
+   ]
+  },
+  {
+   "tipo": "lista",
+   "src": [
+    206.26,
+    227.08
+   ],
+   "titulo": "Prova social na confirmação",
+   "negrito": [
+    "Prova",
+    "social"
+   ],
+   "itens": [
+    {
+     "texto": "Antes e depois",
+     "sub": "não é obrigatório",
+     "src": 207.0
+    },
+    {
+     "texto": "Avaliação no Google",
+     "src": 211.4
+    },
+    {
+     "texto": "Resultado de paciente",
+     "src": 223.3
+    }
+   ]
+  }
  ]
 }
