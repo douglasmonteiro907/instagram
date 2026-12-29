@@ -29,23 +29,7 @@
   ],
   [
    89.94,
-   91.62
-  ],
-  [
-   95.6,
-   97.22
-  ],
-  [
-   97.66,
-   101.65
-  ],
-  [
-   101.76,
-   106.62
-  ],
-  [
-   115.0,
-   119.35
+   91.61999999999999
   ]
  ],
  "titulo": {
@@ -65,10 +49,7 @@
   68.1,
   78.56,
   85.96,
-  90.86,
-  98.92,
-  105.94,
-  118.36
+  90.86
  ],
  "overlays": [],
  "legendas": [
@@ -424,150 +405,6 @@
    ],
    "texto": "para você?",
    "destaque": []
-  },
-  {
-   "src": [
-    95.66,
-    96.32
-   ],
-   "texto": "fala que não",
-   "destaque": []
-  },
-  {
-   "src": [
-    96.42,
-    97.18
-   ],
-   "texto": "você tenta entender",
-   "destaque": []
-  },
-  {
-   "src": [
-    97.7,
-    99.38
-   ],
-   "texto": "mas você desistiu",
-   "destaque": [
-    "desistiu"
-   ]
-  },
-  {
-   "src": [
-    99.38,
-    99.98
-   ],
-   "texto": "de emagrecer?",
-   "destaque": [
-    "emagrecer"
-   ]
-  },
-  {
-   "src": [
-    100.68,
-    101.6
-   ],
-   "texto": "conta para mim",
-   "destaque": []
-  },
-  {
-   "src": [
-    101.8,
-    103.4
-   ],
-   "texto": "já está fazendo",
-   "destaque": []
-  },
-  {
-   "src": [
-    103.4,
-    104.1
-   ],
-   "texto": "tratamento em outro",
-   "destaque": []
-  },
-  {
-   "src": [
-    104.1,
-    104.56
-   ],
-   "texto": "lugar",
-   "destaque": []
-  },
-  {
-   "src": [
-    105.08,
-    105.26
-   ],
-   "texto": "como",
-   "destaque": []
-  },
-  {
-   "src": [
-    105.26,
-    105.5
-   ],
-   "texto": "é que está",
-   "destaque": []
-  },
-  {
-   "src": [
-    105.5,
-    105.94
-   ],
-   "texto": "sendo essa",
-   "destaque": []
-  },
-  {
-   "src": [
-    105.94,
-    106.58
-   ],
-   "texto": "experiência?",
-   "destaque": [
-    "experiência"
-   ]
-  },
-  {
-   "src": [
-    115.08,
-    116.76
-   ],
-   "texto": "se não atender",
-   "destaque": []
-  },
-  {
-   "src": [
-    116.76,
-    117.42
-   ],
-   "texto": "a ligação",
-   "destaque": []
-  },
-  {
-   "src": [
-    117.76,
-    117.98
-   ],
-   "texto": "a gente vai",
-   "destaque": []
-  },
-  {
-   "src": [
-    117.98,
-    118.6
-   ],
-   "texto": "mandar o script",
-   "destaque": []
-  },
-  {
-   "src": [
-    118.6,
-    119.28
-   ],
-   "texto": "em texto",
-   "destaque": [
-    "texto"
-   ]
   }
  ],
  "negrito": [
