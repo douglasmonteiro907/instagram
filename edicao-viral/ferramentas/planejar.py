@@ -29,7 +29,7 @@ def legendas_auto(pal, segs, correcoes=None, destaques=(), max_pal=3, max_chars=
     dest = [d.lower() for d in destaques]
     legs = []
     for a, b in segs:
-        ws = [p for p in pal if p["s"] >= a and p["e"] <= b + 0.05]
+        ws = [p for p in pal if p["s"] >= a - 0.12 and p["s"] < b and p["e"] <= b + 0.05]
         grupo = []
         def fecha():
             if not grupo: return

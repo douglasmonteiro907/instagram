@@ -358,7 +358,7 @@ def main():
             ui, uo, dur = t - m["a"], m["b"] - t, m["b"] - m["a"]
             fade = min(ease(ui / 0.3), ease(uo / 0.25))
             P = MO.painel(m, ui, dur)
-            esc = 0.6 + 0.4 * ease((ui - 0.1) / 0.45)
+            esc = 0.4 + 0.6 * MO.back((ui - 0.05) / 0.45)
             comp = MO.compor(P, fr_cheio, (fx, fy, fh), 1.0, esc)
             if fade < 1:
                 r = int(np.hypot(W, H) / 2 * fade)

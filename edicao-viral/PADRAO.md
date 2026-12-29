@@ -91,3 +91,6 @@ Edição nova: mais da imagem do Douglas, com 2 ou 3 momentos de motion que dese
 
 ## Imagens e vídeos de apoio (pedido do Douglas, 29/12)
 Intercalar b-roll do Pexels (gratuito) no que ele está falando: chave "broll" no mapa ({"arquivo","src":[a,b],"inicio","cy"}), tela cheia, legenda continua. Buscar por título no índice do HF (jovianzm/Pexels-400k, arquivo pexels-320k.parquetr) e baixar com ferramentas/pexels_baixar.py <id>. Os arquivos px_<id>.mp4 não vão para o git. Evitar clipes com texto em outro idioma ou marcas.
+
+## Gaguejadas (pedido do Douglas, 29/12)
+Antes de renderizar, rode gagueira.verbatim(bruto, segmentos) e gagueira.cortar(): o whisper só mostra a gaguejada quando o trecho é transcrito sozinho. Confira o vídeo final transcrevendo de novo; se ainda aparecer repetição ("em tanto, em tanto"), transcreva só aquele pedaço e corte na mão.

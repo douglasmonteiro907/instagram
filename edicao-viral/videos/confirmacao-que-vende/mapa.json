@@ -8,7 +8,11 @@
    146.72
   ],
   [
-   240.36,
+   240.78,
+   241.48
+  ],
+  [
+   242.88,
    248.08
   ],
   [
@@ -33,6 +37,10 @@
   ],
   [
    223.04,
+   225.14
+  ],
+  [
+   225.68,
    227.08
   ],
   [
@@ -79,68 +87,60 @@
  "legendas": [
   {
    "src": [
-    140.54,
-    141.64
+    140.43,
+    141.67
    ],
    "texto": "E essa confirmação",
    "destaque": []
   },
   {
    "src": [
-    141.64,
-    142.74
+    141.67,
+    142.73
    ],
    "texto": "você utilizar como",
    "destaque": []
   },
   {
    "src": [
-    142.74,
-    143.64
+    142.73,
+    143.71
    ],
-   "texto": "pré-aquecimento ",
+   "texto": "pré-aquecimento",
    "destaque": [
     "pré-aquecimento"
    ]
   },
   {
    "src": [
-    143.64,
-    144.24
+    143.71,
+    144.51
    ],
-   "texto": "para a pessoa",
+   "texto": "pra pessoa já",
    "destaque": []
   },
   {
    "src": [
-    144.24,
-    144.92
+    144.51,
+    145.49
    ],
-   "texto": "já ir mais",
+   "texto": "ir mais inclinada",
    "destaque": []
   },
   {
    "src": [
-    144.92,
-    145.22
+    145.49,
+    145.89
    ],
-   "texto": "inclinada",
-   "destaque": []
-  },
-  {
-   "src": [
-    145.48,
-    145.88
-   ],
-   "texto": "para fechar",
+   "texto": "pra fechar",
    "destaque": [
     "fechar"
    ]
   },
   {
    "src": [
-    145.88,
-    146.57999999999998
+    145.89,
+    146.61
    ],
    "texto": "o tratamento também",
    "destaque": [
@@ -149,42 +149,42 @@
   },
   {
    "src": [
-    240.42,
-    240.42
+    240.83,
+    241.45999999999998
    ],
-   "texto": "Então",
+   "texto": "esse fluxo",
    "destaque": []
   },
   {
    "src": [
-    240.46,
-    241.9
+    242.91,
+    243.63
    ],
-   "texto": "esse fluxo tem",
-   "destaque": []
-  },
-  {
-   "src": [
-    241.9,
-    244.36
-   ],
-   "texto": "três objetivos",
+   "texto": "ele tem três",
    "destaque": [
     "três"
    ]
   },
   {
    "src": [
-    244.36,
-    244.66
+    243.63,
+    244.39
    ],
-   "texto": "Um",
+   "texto": "objetivos",
    "destaque": []
   },
   {
    "src": [
-    244.82,
-    245.8
+    244.51,
+    244.67
+   ],
+   "texto": "um",
+   "destaque": []
+  },
+  {
+   "src": [
+    244.85,
+    245.81
    ],
    "texto": "personalizar o teu",
    "destaque": [
@@ -193,64 +193,64 @@
   },
   {
    "src": [
-    245.8,
-    247.04
+    245.81,
+    246.57
    ],
-   "texto": "atendimento dentro",
+   "texto": "atendimento",
    "destaque": []
   },
   {
    "src": [
-    247.04,
-    247.46
+    246.57,
+    247.21
    ],
-   "texto": "do WhatsApp",
+   "texto": "no WhatsApp",
    "destaque": []
   },
   {
    "src": [
-    247.7,
-    247.94
+    247.21,
+    247.91
    ],
    "texto": "E outro",
    "destaque": []
   },
   {
    "src": [
-    248.5,
-    249.04
+    248.39,
+    249.09
    ],
-   "texto": "confirmar",
+   "texto": "Confirmar",
    "destaque": []
   },
   {
    "src": [
-    249.22,
-    249.8
+    249.17,
+    249.85
    ],
    "texto": "gerar um fluxo",
    "destaque": []
   },
   {
    "src": [
-    249.8,
-    250.76
+    249.85,
+    250.71
    ],
    "texto": "de confirmação",
    "destaque": []
   },
   {
    "src": [
-    251.34,
-    252.1
+    251.23,
+    252.07
    ],
    "texto": "E o outro",
    "destaque": []
   },
   {
    "src": [
-    252.32,
-    253.26
+    252.25,
+    253.27
    ],
    "texto": "aquecer o teu",
    "destaque": [
@@ -259,32 +259,24 @@
   },
   {
    "src": [
-    253.26,
-    253.94
+    253.27,
+    254.67999999999998
    ],
-   "texto": "paciente",
+   "texto": "paciente pra compra",
    "destaque": []
   },
   {
    "src": [
-    253.94,
-    254.6
+    203.21,
+    204.49
    ],
-   "texto": "para compra",
+   "texto": "Você pode mandar",
    "destaque": []
   },
   {
    "src": [
-    203.32,
-    204.48
-   ],
-   "texto": "você pode mandar",
-   "destaque": []
-  },
-  {
-   "src": [
-    204.48,
-    205.76
+    204.49,
+    205.69
    ],
    "texto": "uma prova social",
    "destaque": [
@@ -294,132 +286,140 @@
   },
   {
    "src": [
-    205.76,
-    205.88
+    205.69,
+    206.0
    ],
    "texto": "também",
    "destaque": []
   },
   {
    "src": [
-    206.32,
-    206.78
+    206.21,
+    206.77
    ],
    "texto": "Não precisa",
    "destaque": []
   },
   {
    "src": [
-    206.78,
-    207.66
+    206.77,
+    207.67
    ],
    "texto": "necessariamente ser",
    "destaque": []
   },
   {
    "src": [
-    207.66,
-    207.94
+    207.67,
+    207.95
    ],
    "texto": "um antes",
    "destaque": []
   },
   {
    "src": [
-    207.94,
-    208.4
+    207.95,
+    208.35
    ],
    "texto": "e depois",
    "destaque": []
   },
   {
    "src": [
-    211.34,
-    211.86
+    211.23,
+    211.41
+   ],
+   "texto": "olha",
+   "destaque": []
+  },
+  {
+   "src": [
+    211.49,
+    211.89
    ],
    "texto": "uma avaliação",
    "destaque": []
   },
   {
    "src": [
-    211.86,
-    212.26
+    211.89,
+    212.25
    ],
    "texto": "do Google",
    "destaque": []
   },
   {
    "src": [
-    212.4,
-    212.57999999999998
+    212.39,
+    212.61
    ],
    "texto": "por exemplo",
    "destaque": []
   },
   {
    "src": [
-    223.1,
-    223.76
+    222.99,
+    223.81
    ],
-   "texto": "olha o resultado",
+   "texto": "Olha o resultado",
    "destaque": [
     "resultado"
    ]
   },
   {
    "src": [
-    223.76,
-    224.82
+    223.81,
+    224.87
    ],
    "texto": "que esse paciente",
    "destaque": []
   },
   {
    "src": [
-    224.82,
-    225.14
+    224.87,
+    226.7
    ],
-   "texto": "teve",
+   "texto": "teve em tanto tempo",
    "destaque": []
   },
   {
    "src": [
-    225.14,
-    226.94
+    228.19,
+    228.85
    ],
-   "texto": "em tanto tempo",
-   "destaque": []
-  },
-  {
-   "src": [
-    228.3,
-    228.92999999999998
-   ],
-   "texto": "Com tratamento XPTO",
+   "texto": "Com tratamento",
    "destaque": [
     "tratamento"
    ]
   },
   {
    "src": [
-    230.0,
-    230.34
+    228.97,
+    229.45
+   ],
+   "texto": "XPTO",
+   "destaque": []
+  },
+  {
+   "src": [
+    229.89,
+    230.35
    ],
    "texto": "Esse",
    "destaque": []
   },
   {
    "src": [
-    230.34,
-    230.66
+    230.35,
+    230.67
    ],
    "texto": "é o mesmo",
    "destaque": []
   },
   {
    "src": [
-    230.66,
-    231.14
+    230.67,
+    231.17
    ],
    "texto": "tratamento",
    "destaque": [
@@ -428,40 +428,40 @@
   },
   {
    "src": [
-    231.14,
-    232.02
+    231.17,
+    232.01
    ],
    "texto": "que você terá",
    "destaque": []
   },
   {
    "src": [
-    232.02,
-    233.2
+    232.01,
+    233.21
    ],
    "texto": "acesso no dia",
    "destaque": []
   },
   {
    "src": [
-    233.2,
-    234.36
+    233.21,
+    234.31
    ],
    "texto": "da nossa avaliação",
    "destaque": []
   },
   {
    "src": [
-    235.34,
-    235.6
+    235.23,
+    235.59
    ],
    "texto": "Então",
    "destaque": []
   },
   {
    "src": [
-    235.66,
-    236.52
+    235.67,
+    236.55
    ],
    "texto": "já vou preparando",
    "destaque": [
@@ -470,56 +470,56 @@
   },
   {
    "src": [
-    236.52,
-    237.28
+    236.55,
+    237.25
    ],
    "texto": "aquela pessoa",
    "destaque": []
   },
   {
    "src": [
-    237.28,
-    238.26
+    237.25,
+    238.27
    ],
    "texto": "para uma possível",
    "destaque": []
   },
   {
    "src": [
-    238.26,
-    238.38
+    238.27,
+    238.85
    ],
    "texto": "compra",
    "destaque": []
   },
   {
    "src": [
-    318.44,
-    319.3
+    318.33,
+    319.31
    ],
    "texto": "É uma maneira",
    "destaque": []
   },
   {
    "src": [
-    319.3,
-    320.66
+    319.31,
+    320.67
    ],
    "texto": "de eu conseguir",
    "destaque": []
   },
   {
    "src": [
-    320.66,
-    321.74
+    320.67,
+    321.73
    ],
    "texto": "diminuir esse",
    "destaque": []
   },
   {
    "src": [
-    321.74,
-    321.88
+    321.73,
+    321.89
    ],
    "texto": "no-show",
    "destaque": []
@@ -546,7 +546,7 @@
   {
    "tipo": "fluxo",
    "src": [
-    241.8,
+    242.9,
     254.7
    ],
    "titulo": "3 objetivos entre agendar e consultar",
@@ -556,7 +556,7 @@
    "itens": [
     {
      "texto": "Personalizar",
-     "src": 242.3
+     "src": 244.5
     },
     {
      "texto": "Confirmar",

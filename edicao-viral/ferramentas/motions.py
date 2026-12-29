@@ -55,6 +55,12 @@ def ease(x):
 def limpa(w): return w.lower().strip(".,!?:;\"'")
 
 
+def back(x, k=1.9):
+    """Ease com impulso (passa um pouco do alvo e volta)."""
+    x = min(max(x, 0.0), 1.0) - 1
+    return 1 + (k + 1) * x ** 3 + k * x ** 2
+
+
 _fundo = None
 
 
@@ -106,13 +112,13 @@ def caixa(d, box, u, texto, tam=54, negrito=(), cheia=False):
     """Caixa arredondada cujo contorno se desenha (u 0..1) e o texto aparece no fim."""
     if u <= 0: return
     x0, y0, x1, y1 = box
-    a = ease(u / 0.6)
+    a = ease(u / 0.3)
     fill = mistura(VERDE if cheia else BRANCO, a)
     borda = mistura(VERDE, a)
-    sx = (x0 + x1) / 2; s = 0.9 + 0.1 * a
+    sx = (x0 + x1) / 2; s = 0.55 + 0.45 * back(u / 0.4)
     bw, bh = (x1 - x0) * s, (y1 - y0) * s; cy = (y0 + y1) / 2
     d.rounded_rectangle([sx - bw / 2, cy - bh / 2, sx + bw / 2, cy + bh / 2], 22, fill=fill, outline=borda, width=5)
-    ta = ease((u - 0.35) / 0.5)
+    ta = ease((u - 0.2) / 0.3)
     if ta > 0:
         cor = BRANCO if cheia else PRETO
         f = fnt(tam, "Bold")
@@ -173,11 +179,11 @@ def m_fluxo(d, m, t, dur, top):
     gap = min(gap, 110)
     total = bh * n + gap * (n - 1); y = top + (area - total) / 2
     for i, it in enumerate(its):
-        u = (t - ts[i]) / 0.55
+        u = (t - ts[i])
         box = (170, y, 910, y + bh)
         caixa(d, box, u, it["texto"], 56 if bh >= 120 else 48, cheia=(i == n - 1 and m.get("destaca_ultimo", True)))
         if i < n - 1:
-            su = (t - ts[i] - 0.35) / max(ts[i + 1] - ts[i] - 0.35, 0.25)
+            su = (t - ts[i + 1] + 0.3) / 0.25
             seta(d, (540, y + bh + 10), (540, y + bh + gap - 12), ease(su))
         y += bh + gap
 
@@ -188,9 +194,9 @@ def m_lista(d, m, t, dur, top):
     for i, it in enumerate(its):
         u = t - ts[i]
         if u <= 0: y += alt; continue
-        check(d, 190, y + alt / 2, u / 0.6)
-        a = ease((u - 0.15) / 0.4)
-        f = fnt(58, "Bold"); x = 260 + 30 * (1 - a)
+        check(d, 190, y + alt / 2, u / 0.35)
+        a = ease((u - 0.08) / 0.25)
+        f = fnt(58, "Bold"); x = 260 + 80 * (1 - back((u - 0.08) / 0.35))
         d.text((x, y + alt / 2), it["texto"], font=f, fill=mistura(PRETO, a), anchor="lm")
         if it.get("sub"):
             d.text((x, y + alt / 2 + 52), it["sub"], font=fnt(38, "Regular"), fill=mistura(CINZA, a), anchor="lm")
@@ -206,9 +212,9 @@ def m_comparar(d, m, t, dur, top):
     for i, it in enumerate(its):
         u = t - ts[i]
         if u <= 0: continue
-        a = ease(u / 0.45)
+        a = ease(u / 0.25)
         cor = VERDE if it.get("marca") == "ok" else (VERMELHO if it.get("marca") == "x" else PRETO)
-        r = 150 * (0.85 + 0.15 * a)
+        r = 150 * (0.5 + 0.5 * back(u / 0.4))
         d.ellipse([xs[i] - r, cy - 120 - r, xs[i] + r, cy - 120 + r], outline=mistura(cor, a), width=6, fill=mistura(BRANCO, a))
         f = fnt(70 if len(it["texto"]) <= 6 else 56, "ExtraBold")
         d.text((xs[i], cy - 120), it["texto"], font=f, fill=mistura(cor, ease((u - 0.2) / 0.4)), anchor="mm")
@@ -228,7 +234,7 @@ def m_barras(d, m, t, dur, top):
     x = 140 + (800 - (bw * n + gap * (n - 1))) / 2
     d.line([(120, base_y), (960, base_y)], fill=(190, 187, 179), width=4)
     for i, it in enumerate(its):
-        u = ease((t - ts[i]) / 0.8)
+        u = back((t - ts[i]) / 0.55, 1.2)
         if u > 0:
             h = hmax * float(it["valor"]) / vmax * u
             cor = VERDE if i == n - 1 or it.get("destaque") else (150, 170, 162)
@@ -244,7 +250,7 @@ def m_funil(d, m, t, dur, top):
     its = m["itens"]; n = len(its); ts = _tempos(m, n, dur)
     area = 1280 - top; bh = min(150, area / n - 18); y = top + (area - (bh + 18) * n) / 2
     for i, it in enumerate(its):
-        u = ease((t - ts[i]) / 0.5)
+        u = ease((t - ts[i]) / 0.3)
         w0 = 860 - i * (520 / max(n - 1, 1)); w1 = w0 - 520 / max(n - 1, 1) if i < n - 1 else w0 - 60
         if u > 0:
             cor = mistura(VERDE, (0.35 + 0.65 * (i + 1) / n) * u)
@@ -260,7 +266,7 @@ def m_ciclo(d, m, t, dur, top):
     cx, cy = 540, top + (1300 - top) / 2; R = 300
     angs = [-math.pi / 2 + 2 * math.pi * i / n for i in range(n)]
     for i in range(n):
-        su = ease((t - ts[i] - 0.3) / 0.6)
+        su = ease((t - ts[i] - 0.2) / 0.4)
         if su > 0:
             a0 = angs[i] + 0.42; a1 = angs[i] + 2 * math.pi / n - 0.42
             a = a0 + (a1 - a0) * su
@@ -273,7 +279,7 @@ def m_ciclo(d, m, t, dur, top):
                            (px - s * math.cos(tg) + 14 * math.cos(a), py - s * math.sin(tg) + 14 * math.sin(a)),
                            (px - s * math.cos(tg) - 14 * math.cos(a), py - s * math.sin(tg) - 14 * math.sin(a))], fill=VERDE)
     for i, it in enumerate(its):
-        u = (t - ts[i]) / 0.5
+        u = (t - ts[i])
         px, py = cx + R * math.cos(angs[i]), cy + R * math.sin(angs[i])
         caixa(d, (px - 165, py - 62, px + 165, py + 62), u, it["texto"], 46, cheia=(i == 0))
     if m.get("centro"):
@@ -312,10 +318,13 @@ def painel(m, t, dur):
             f = fnt(34, "Bold"); txt = m["rotulo"].upper(); w = f.getlength(txt) + 48
             d.rounded_rectangle([540 - w / 2, 150, 540 + w / 2, 208], 29, fill=mistura(VERDE, a))
             d.text((540, 179), txt, font=f, fill=mistura(BRANCO, a, mistura(VERDE, a)), anchor="mm")
-        h = texto_rico(d, 540, 236, m["titulo"], 70, {limpa(w) for w in m.get("negrito", [])}, alpha=a, maxw=980)
+        h = texto_rico(d, 540, 236 - 30 * (1 - a), m["titulo"], 70, {limpa(w) for w in m.get("negrito", [])}, alpha=a, maxw=980)
         top = 236 + h + 90
     TIPOS[m["tipo"]](d, m, t, dur, top)
-    return cv2.cvtColor(np.array(im), cv2.COLOR_RGB2BGR)
+    out = cv2.cvtColor(np.array(im), cv2.COLOR_RGB2BGR)
+    z = 1.0 + 0.045 * min(t / max(dur, 0.1), 1.0)          # empurrão lento contínuo
+    M = np.array([[z, 0, W / 2 * (1 - z)], [0, z, 700 * (1 - z)]], np.float32)
+    return cv2.warpAffine(out, M, (W, H), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REPLICATE)
 
 
 _mask = None
