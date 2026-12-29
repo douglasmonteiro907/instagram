@@ -146,6 +146,15 @@ def grade(fr):
 
 
 # ---------------------------------------------------------------- planos
+def cover(img, cy=0.5, z=1.0):
+    h, w = img.shape[:2]
+    s = max(W / w, H / h) * z
+    nw, nh = int(w * s + 0.5), int(h * s + 0.5)
+    r = cv2.resize(img, (nw, nh), interpolation=cv2.INTER_AREA if s < 1 else cv2.INTER_LINEAR)
+    x0 = (nw - W) // 2; y0 = int(min(max((nh - H) * cy, 0), nh - H))
+    return r[y0:y0 + H, x0:x0 + W]
+
+
 def planos(tempo, pal_out, enf_out, rnd, tit_ate):
     bordas = [0.0] + tempo.juncoes() + [tempo.total]
     fins = sorted(p["e"] for p in pal_out)
@@ -255,6 +264,19 @@ def main():
                 o = tempo.out(it["src"]); it["t"] = (o - a) if o is not None else None
         mots.append(m); eventos.append((max(a - 0.15, 0), "whoosh1.wav", 0.10))
 
+    brs = []
+    for b_ in mapa.get("broll", []):
+        a, b = tempo.out(b_["src"][0]), tempo.out(b_["src"][1])
+        if a is None or b is None: continue
+        arq = rel(b_["arquivo"]); d = dict(b_, a=a, b=b)
+        if arq.suffix.lower() in (".jpg", ".jpeg", ".png", ".webp"):
+            d["img"] = cv2.imread(str(arq))
+        else:
+            cv = cv2.VideoCapture(str(arq)); fps_b = cv.get(cv2.CAP_PROP_FPS) or 30
+            cv.set(cv2.CAP_PROP_POS_MSEC, 1000 * b_.get("inicio", 0.5))
+            d["cap"], d["fps"], d["lidos"], d["ult"] = cv, fps_b, 0, None
+        brs.append(d)
+
     mixado = trab / "mix3.wav"
     mus = mapa.get("musica", str(SONS / "trilha1.m4a"))
     mixar(trab / "voz.wav", mixado, tempo.total, eventos, rel(mus) if mus else None, mapa.get("vol_musica", 0.08))
@@ -296,6 +318,24 @@ def main():
                 d = t - q["a"]
                 if -0.08 <= d < 0.12:
                     out = zoom_blur(out, 0.6 * (1 - abs(d) / (0.08 if d < 0 else 0.12)), passos=(1.02, 1.04))
+
+        for d in brs:
+            if not (d["a"] <= t < d["b"]): continue
+            u = (t - d["a"]) / max(d["b"] - d["a"], 1e-3)
+            if "img" in d:
+                z = 1.0 + 0.10 * (u if d.get("zoom", 1) > 0 else 1 - u)
+                bimg = cover(d["img"], 0.5, z)
+            else:
+                k = int((t - d["a"]) * d["fps"])
+                while d["lidos"] <= k:
+                    ok, f = d["cap"].read()
+                    if not ok: break
+                    d["ult"] = f; d["lidos"] += 1
+                bimg = cover(d["ult"], d.get("cy", 0.5), 1.0 + 0.05 * u)
+            bimg = grade(bimg)
+            ui = t - d["a"]
+            if ui < 0.12: bimg = zoom_blur(bimg, 0.6 * (1 - ui / 0.12), passos=(1.02, 1.04))
+            out = bimg
 
         cheio = False
         for o in ovs + cards:

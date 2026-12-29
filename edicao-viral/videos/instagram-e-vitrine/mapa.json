@@ -603,5 +603,56 @@
   "compra",
   "conduzir",
   "venda"
+ ],
+ "broll": [
+  {
+   "arquivo": "px_2252824.mp4",
+   "src": [
+    117.56,
+    119.0
+   ],
+   "inicio": 3
+  },
+  {
+   "arquivo": "px_6120780.mp4",
+   "src": [
+    120.0,
+    122.9
+   ],
+   "inicio": 5
+  },
+  {
+   "arquivo": "px_6127664.mp4",
+   "src": [
+    125.4,
+    126.95
+   ],
+   "inicio": 8
+  },
+  {
+   "arquivo": "px_5520099.mp4",
+   "src": [
+    127.4,
+    128.84
+   ],
+   "inicio": 4
+  },
+  {
+   "arquivo": "px_6565809.mp4",
+   "src": [
+    130.3,
+    132.45
+   ],
+   "inicio": 1
+  },
+  {
+   "arquivo": "px_5890245.mp4",
+   "src": [
+    142.9,
+    144.9
+   ],
+   "inicio": 1,
+   "cy": 0.35
+  }
  ]
 }

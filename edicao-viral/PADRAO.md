@@ -88,3 +88,6 @@ Ao adicionar um vídeo novo em fila.tsv, coloque-o numa posição em que o vizin
 
 ## Motions (pedido do Douglas, 29/12)
 Edição nova: mais da imagem do Douglas, com 2 ou 3 momentos de motion que desenham o que ele está dizendo (ferramentas/motions.py, chave "motions" no mapa). O painel claro entra com uma transição circular, o diagrama se desenha no ritmo da fala ("src" de cada item = quando ele fala aquilo), e o Douglas continua falando num círculo embaixo. Use cards só quando um motion não couber. Motions somados devem ocupar no máximo ~35% do vídeo.
+
+## Imagens e vídeos de apoio (pedido do Douglas, 29/12)
+Intercalar b-roll do Pexels (gratuito) no que ele está falando: chave "broll" no mapa ({"arquivo","src":[a,b],"inicio","cy"}), tela cheia, legenda continua. Buscar por título no índice do HF (jovianzm/Pexels-400k, arquivo pexels-320k.parquetr) e baixar com ferramentas/pexels_baixar.py <id>. Os arquivos px_<id>.mp4 não vão para o git. Evitar clipes com texto em outro idioma ou marcas.
