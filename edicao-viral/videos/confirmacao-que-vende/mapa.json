@@ -1,0 +1,561 @@
+{
+ "fonte": "bruto.mov",
+ "palavras": "palavras.json",
+ "semente": 137,
+ "segmentos": [
+  [
+   140.48,
+   146.72
+  ],
+  [
+   240.36,
+   248.08
+  ],
+  [
+   248.44,
+   250.9
+  ],
+  [
+   251.28,
+   254.7
+  ],
+  [
+   203.26,
+   206.02
+  ],
+  [
+   206.26,
+   208.66
+  ],
+  [
+   211.28,
+   212.72
+  ],
+  [
+   223.04,
+   227.08
+  ],
+  [
+   228.24,
+   229.5
+  ],
+  [
+   229.94,
+   234.4
+  ],
+  [
+   235.28,
+   239.25
+  ],
+  [
+   318.38,
+   322.12
+  ]
+ ],
+ "titulo": {
+  "rotulo": "Para médicos",
+  "linhas": [
+   "A confirmação",
+   "que já vende."
+  ],
+  "destaque": [
+   "vende."
+  ],
+  "ate": 4.0
+ },
+ "enfase": [
+  143.08,
+  145.62,
+  243.6,
+  248.5,
+  252.32,
+  205.24,
+  223.36,
+  236.0,
+  321.74
+ ],
+ "cards": [
+  {
+   "src": [
+    241.4,
+    250.9
+   ],
+   "linhas": [
+    "3",
+    "objetivos:",
+    "personalizar,",
+    "confirmar e aquecer"
+   ],
+   "negrito": [
+    "aquecer"
+   ]
+  }
+ ],
+ "overlays": [],
+ "legendas": [
+  {
+   "src": [
+    140.54,
+    141.64
+   ],
+   "texto": "E essa confirmação",
+   "destaque": []
+  },
+  {
+   "src": [
+    141.64,
+    142.74
+   ],
+   "texto": "você utilizar como",
+   "destaque": []
+  },
+  {
+   "src": [
+    142.74,
+    143.64
+   ],
+   "texto": "pré-aquecimento ",
+   "destaque": [
+    "pré-aquecimento"
+   ]
+  },
+  {
+   "src": [
+    143.64,
+    144.24
+   ],
+   "texto": "para a pessoa",
+   "destaque": []
+  },
+  {
+   "src": [
+    144.24,
+    144.92
+   ],
+   "texto": "já ir mais",
+   "destaque": []
+  },
+  {
+   "src": [
+    144.92,
+    145.22
+   ],
+   "texto": "inclinada",
+   "destaque": []
+  },
+  {
+   "src": [
+    145.48,
+    145.88
+   ],
+   "texto": "para fechar",
+   "destaque": [
+    "fechar"
+   ]
+  },
+  {
+   "src": [
+    145.88,
+    146.57999999999998
+   ],
+   "texto": "o tratamento também",
+   "destaque": [
+    "tratamento"
+   ]
+  },
+  {
+   "src": [
+    240.42,
+    240.42
+   ],
+   "texto": "Então",
+   "destaque": []
+  },
+  {
+   "src": [
+    240.46,
+    241.9
+   ],
+   "texto": "esse fluxo tem",
+   "destaque": []
+  },
+  {
+   "src": [
+    241.9,
+    244.36
+   ],
+   "texto": "três objetivos",
+   "destaque": [
+    "três"
+   ]
+  },
+  {
+   "src": [
+    244.36,
+    244.66
+   ],
+   "texto": "Um",
+   "destaque": []
+  },
+  {
+   "src": [
+    244.82,
+    245.8
+   ],
+   "texto": "personalizar o teu",
+   "destaque": [
+    "personalizar"
+   ]
+  },
+  {
+   "src": [
+    245.8,
+    247.04
+   ],
+   "texto": "atendimento dentro",
+   "destaque": []
+  },
+  {
+   "src": [
+    247.04,
+    247.46
+   ],
+   "texto": "do WhatsApp",
+   "destaque": []
+  },
+  {
+   "src": [
+    247.7,
+    247.94
+   ],
+   "texto": "E outro",
+   "destaque": []
+  },
+  {
+   "src": [
+    248.5,
+    249.04
+   ],
+   "texto": "confirmar",
+   "destaque": []
+  },
+  {
+   "src": [
+    249.22,
+    249.8
+   ],
+   "texto": "gerar um fluxo",
+   "destaque": []
+  },
+  {
+   "src": [
+    249.8,
+    250.76
+   ],
+   "texto": "de confirmação",
+   "destaque": []
+  },
+  {
+   "src": [
+    251.34,
+    252.1
+   ],
+   "texto": "E o outro",
+   "destaque": []
+  },
+  {
+   "src": [
+    252.32,
+    253.26
+   ],
+   "texto": "aquecer o teu",
+   "destaque": [
+    "aquecer"
+   ]
+  },
+  {
+   "src": [
+    253.26,
+    253.94
+   ],
+   "texto": "paciente",
+   "destaque": []
+  },
+  {
+   "src": [
+    253.94,
+    254.6
+   ],
+   "texto": "para compra",
+   "destaque": []
+  },
+  {
+   "src": [
+    203.32,
+    204.48
+   ],
+   "texto": "você pode mandar",
+   "destaque": []
+  },
+  {
+   "src": [
+    204.48,
+    205.76
+   ],
+   "texto": "uma prova social",
+   "destaque": [
+    "prova",
+    "social"
+   ]
+  },
+  {
+   "src": [
+    205.76,
+    205.88
+   ],
+   "texto": "também",
+   "destaque": []
+  },
+  {
+   "src": [
+    206.32,
+    206.78
+   ],
+   "texto": "Não precisa",
+   "destaque": []
+  },
+  {
+   "src": [
+    206.78,
+    207.66
+   ],
+   "texto": "necessariamente ser",
+   "destaque": []
+  },
+  {
+   "src": [
+    207.66,
+    207.94
+   ],
+   "texto": "um antes",
+   "destaque": []
+  },
+  {
+   "src": [
+    207.94,
+    208.4
+   ],
+   "texto": "e depois",
+   "destaque": []
+  },
+  {
+   "src": [
+    211.34,
+    211.86
+   ],
+   "texto": "uma avaliação",
+   "destaque": []
+  },
+  {
+   "src": [
+    211.86,
+    212.26
+   ],
+   "texto": "do Google",
+   "destaque": []
+  },
+  {
+   "src": [
+    212.4,
+    212.57999999999998
+   ],
+   "texto": "por exemplo",
+   "destaque": []
+  },
+  {
+   "src": [
+    223.1,
+    223.76
+   ],
+   "texto": "olha o resultado",
+   "destaque": [
+    "resultado"
+   ]
+  },
+  {
+   "src": [
+    223.76,
+    224.82
+   ],
+   "texto": "que esse paciente",
+   "destaque": []
+  },
+  {
+   "src": [
+    224.82,
+    225.14
+   ],
+   "texto": "teve",
+   "destaque": []
+  },
+  {
+   "src": [
+    225.14,
+    226.94
+   ],
+   "texto": "em tanto tempo",
+   "destaque": []
+  },
+  {
+   "src": [
+    228.3,
+    228.92999999999998
+   ],
+   "texto": "Com tratamento XPTO",
+   "destaque": [
+    "tratamento"
+   ]
+  },
+  {
+   "src": [
+    230.0,
+    230.34
+   ],
+   "texto": "Esse",
+   "destaque": []
+  },
+  {
+   "src": [
+    230.34,
+    230.66
+   ],
+   "texto": "é o mesmo",
+   "destaque": []
+  },
+  {
+   "src": [
+    230.66,
+    231.14
+   ],
+   "texto": "tratamento",
+   "destaque": [
+    "tratamento"
+   ]
+  },
+  {
+   "src": [
+    231.14,
+    232.02
+   ],
+   "texto": "que você terá",
+   "destaque": []
+  },
+  {
+   "src": [
+    232.02,
+    233.2
+   ],
+   "texto": "acesso no dia",
+   "destaque": []
+  },
+  {
+   "src": [
+    233.2,
+    234.36
+   ],
+   "texto": "da nossa avaliação",
+   "destaque": []
+  },
+  {
+   "src": [
+    235.34,
+    235.6
+   ],
+   "texto": "Então",
+   "destaque": []
+  },
+  {
+   "src": [
+    235.66,
+    236.52
+   ],
+   "texto": "já vou preparando",
+   "destaque": [
+    "preparando"
+   ]
+  },
+  {
+   "src": [
+    236.52,
+    237.28
+   ],
+   "texto": "aquela pessoa",
+   "destaque": []
+  },
+  {
+   "src": [
+    237.28,
+    238.26
+   ],
+   "texto": "para uma possível",
+   "destaque": []
+  },
+  {
+   "src": [
+    238.26,
+    238.38
+   ],
+   "texto": "compra",
+   "destaque": []
+  },
+  {
+   "src": [
+    318.44,
+    319.3
+   ],
+   "texto": "É uma maneira",
+   "destaque": []
+  },
+  {
+   "src": [
+    319.3,
+    320.66
+   ],
+   "texto": "de eu conseguir",
+   "destaque": []
+  },
+  {
+   "src": [
+    320.66,
+    321.74
+   ],
+   "texto": "diminuir esse",
+   "destaque": []
+  },
+  {
+   "src": [
+    321.74,
+    321.88
+   ],
+   "texto": "no-show",
+   "destaque": []
+  }
+ ],
+ "negrito": [
+  "pré-aquecimento",
+  "fechar",
+  "tratamento",
+  "três",
+  "objetivos.",
+  "personalizar",
+  "confirmar,",
+  "aquecer",
+  "compra,",
+  "prova",
+  "social",
+  "Google,",
+  "resultado",
+  "preparando",
+  "no-show,"
+ ]
+}
