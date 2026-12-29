@@ -1,5 +1,5 @@
 {
- "fonte": "drive 1AbpYCuB-vC37aDX6Vcawyu5kzbfMGu-A (IMG_9345.MOV, reunião de 43 min; trechos 146-190 s e 317-320 s)",
+ "fonte": "bruto.mov",
  "palavras": "palavras.json",
  "semente": 23,
  "segmentos": [
@@ -32,13 +32,8 @@
    320.62
   ]
  ],
- "rosto": [
-  560,
-  700,
-  320
- ],
  "titulo": {
-  "rotulo": "Secretária que converte",
+  "rotulo": "Para médicos",
   "linhas": [
    "Sua secretária desliga",
    "cedo demais"
@@ -62,12 +57,12 @@
  "overlays": [
   {
    "tipo": "prova",
-   "arquivo": "prova 1IYMuItHobM_QW9gJh8yzjMYaZ0hhS8xJ",
+   "arquivo": "prova.jpg",
    "src": [
     186.0,
     190.42
    ],
-   "y": 0.4,
+   "y": 0.42,
    "largura": 880,
    "rotulo": "Agenda cheia"
   }
@@ -472,5 +467,20 @@
     "atendem"
    ]
   }
- ]
+ ],
+ "negrito": [
+  "20",
+  "agendar",
+  "alta",
+  "artificial",
+  "atendem",
+  "chamando",
+  "gritante",
+  "inteligência",
+  "minuto",
+  "segundos",
+  "tocando",
+  "tocar"
+ ],
+ "cards": []
 }

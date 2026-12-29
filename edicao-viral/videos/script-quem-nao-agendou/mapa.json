@@ -1,5 +1,5 @@
 {
- "fonte": "drive 1VyWtukIc1QFvyxK733R4nCiU-8TPWJqj (IMG_9318.MOV, reunião de 10 min; trecho 57-119 s sem nomes de secretária/clínica/cidade/médico)",
+ "fonte": "bruto.mov",
  "palavras": "palavras.json",
  "semente": 17,
  "segmentos": [
@@ -49,7 +49,7 @@
   ]
  ],
  "titulo": {
-  "rotulo": "Secretária que converte",
+  "rotulo": "Para secretárias",
   "linhas": [
    "Script para quem",
    "não agendou"
@@ -567,6 +567,37 @@
    "texto": "em texto",
    "destaque": [
     "texto"
+   ]
+  }
+ ],
+ "negrito": [
+  "15",
+  "200",
+  "500",
+  "agendamento",
+  "bioimpedância",
+  "data",
+  "desistiu",
+  "emagrecer",
+  "exclusiva",
+  "experiência",
+  "plano",
+  "quilos",
+  "texto"
+ ],
+ "cards": [
+  {
+   "src": [
+    75.7,
+    80.72
+   ],
+   "linhas": [
+    "R$ 200",
+    "no lugar de R$ 500,",
+    "com bioimpedância"
+   ],
+   "negrito": [
+    "bioimpedância"
    ]
   }
  ]

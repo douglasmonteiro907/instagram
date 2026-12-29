@@ -1,5 +1,5 @@
 {
- "fonte": "drive 1c0ijku9s2TGPM0O4z4WAN3MMSzmyUgIY (4C32DBFB.MP4)",
+ "fonte": "bruto.mov",
  "palavras": "palavras.json",
  "semente": 53,
  "segmentos": [
@@ -23,8 +23,8 @@
  "titulo": {
   "rotulo": "Pai e filho",
   "linhas": [
-   "A contagem regressiva",
-   "da vida"
+   "A contagem",
+   "regressiva da vida"
   ],
   "destaque": [
    "contagem",
@@ -666,5 +666,21 @@
     "momentos"
    ]
   }
- ]
+ ],
+ "negrito": [
+  "55",
+  "abraço",
+  "barbearia",
+  "beijo",
+  "contagem",
+  "filho",
+  "momentos",
+  "pai",
+  "pequenos",
+  "presente",
+  "regressiva",
+  "valor",
+  "último"
+ ],
+ "cards": []
 }
